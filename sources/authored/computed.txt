@@ -1,0 +1,214 @@
+@ it|Number systems & logic|medium
+Decimal 39 in binary is: | 100111 | 101000 | 100110 | 101001 | 39 = 32 + 4 + 2 + 1 -> 100111.
+Binary 1011010 equals decimal: | 90 | 91 | 89 | 92 | Add the place values of the 1-bits: 64 + 16 + 8 + 2 = 90.
+Decimal 137 in binary is: | 10001001 | 10001010 | 10001000 | 10001011 | 137 = 128 + 8 + 1 -> 10001001.
+Decimal 140 in binary is: | 10001100 | 10001101 | 10001011 | 10001110 | 140 = 128 + 8 + 4 -> 10001100.
+Decimal 174 in binary is: | 10101110 | 10101111 | 10101101 | 10110000 | 174 = 128 + 32 + 8 + 4 + 2 -> 10101110.
+Decimal 229 in binary is: | 11100101 | 11100110 | 11100100 | 11100111 | 229 = 128 + 64 + 32 + 4 + 1 -> 11100101.
+Binary 100011 equals decimal: | 35 | 36 | 34 | 37 | Add the place values of the 1-bits: 32 + 2 + 1 = 35.
+Decimal 235 in binary is: | 11101011 | 11101100 | 11101010 | 11101101 | 235 = 128 + 64 + 32 + 8 + 2 + 1 -> 11101011.
+Decimal 66 in binary is: | 1000010 | 1000011 | 1000001 | 1000100 | 66 = 64 + 2 -> 1000010.
+Binary 11101110 equals decimal: | 238 | 239 | 237 | 240 | Add the place values of the 1-bits: 128 + 64 + 32 + 8 + 4 + 2 = 238.
+Binary 10100010 equals decimal: | 162 | 163 | 161 | 164 | Add the place values of the 1-bits: 128 + 32 + 2 = 162.
+Binary 10101000 equals decimal: | 168 | 169 | 167 | 170 | Add the place values of the 1-bits: 128 + 32 + 8 = 168.
+Decimal 151 in binary is: | 10010111 | 10011000 | 10010110 | 10011001 | 151 = 128 + 16 + 4 + 2 + 1 -> 10010111.
+Binary 1110100 equals decimal: | 116 | 117 | 115 | 118 | Add the place values of the 1-bits: 64 + 32 + 16 + 4 = 116.
+Decimal 209 in binary is: | 11010001 | 11010010 | 11010000 | 11010011 | 209 = 128 + 64 + 16 + 1 -> 11010001.
+Decimal 155 in binary is: | 10011011 | 10011100 | 10011010 | 10011101 | 155 = 128 + 16 + 8 + 2 + 1 -> 10011011.
+Binary 10010101 equals decimal: | 149 | 150 | 148 | 151 | Add the place values of the 1-bits: 128 + 16 + 4 + 1 = 149.
+Binary 11100000 equals decimal: | 224 | 225 | 223 | 226 | Add the place values of the 1-bits: 128 + 64 + 32 = 224.
+Decimal 196 in binary is: | 11000100 | 11000101 | 11000011 | 11000110 | 196 = 128 + 64 + 4 -> 11000100.
+Binary 11001111 equals decimal: | 207 | 208 | 206 | 209 | Add the place values of the 1-bits: 128 + 64 + 8 + 4 + 2 + 1 = 207.
+Decimal 205 in binary is: | 11001101 | 11001110 | 11001100 | 11001111 | 205 = 128 + 64 + 8 + 4 + 1 -> 11001101.
+Decimal 134 in binary is: | 10000110 | 10000111 | 10000101 | 10001000 | 134 = 128 + 4 + 2 -> 10000110.
+Decimal 201 in binary is: | 11001001 | 11001010 | 11001000 | 11001011 | 201 = 128 + 64 + 8 + 1 -> 11001001.
+Binary 11001110 equals decimal: | 206 | 207 | 205 | 208 | Add the place values of the 1-bits: 128 + 64 + 8 + 4 + 2 = 206.
+Binary 10011111 equals decimal: | 159 | 160 | 158 | 161 | Add the place values of the 1-bits: 128 + 16 + 8 + 4 + 2 + 1 = 159.
+Binary 1111001 equals decimal: | 121 | 122 | 120 | 123 | Add the place values of the 1-bits: 64 + 32 + 16 + 8 + 1 = 121.
+Decimal 70 in binary is: | 1000110 | 1000111 | 1000101 | 1001000 | 70 = 64 + 4 + 2 -> 1000110.
+Binary 1001 equals decimal: | 9 | 10 | 8 | 11 | Add the place values of the 1-bits: 8 + 1 = 9.
+Binary 10100110 equals decimal: | 166 | 167 | 165 | 168 | Add the place values of the 1-bits: 128 + 32 + 4 + 2 = 166.
+Binary 11101 equals decimal: | 29 | 30 | 28 | 31 | Add the place values of the 1-bits: 16 + 8 + 4 + 1 = 29.
+Decimal 37 in binary is: | 100101 | 100110 | 100100 | 100111 | 37 = 32 + 4 + 1 -> 100101.
+Binary 1010010 equals decimal: | 82 | 83 | 81 | 84 | Add the place values of the 1-bits: 64 + 16 + 2 = 82.
+Binary 100010 equals decimal: | 34 | 35 | 33 | 36 | Add the place values of the 1-bits: 32 + 2 = 34.
+Binary 1111100 equals decimal: | 124 | 125 | 123 | 126 | Add the place values of the 1-bits: 64 + 32 + 16 + 8 + 4 = 124.
+Decimal 139 in hexadecimal is: | 8B | 9B | 7B | 8C | 139 / 16 = 8 remainder 11 -> 8B.
+Hexadecimal 94 equals decimal: | 148 | 164 | 132 | 149 | 9 x 16 + 4 = 148.
+Hexadecimal 95 equals decimal: | 149 | 165 | 133 | 150 | 9 x 16 + 5 = 149.
+Decimal 223 in hexadecimal is: | DF | EF | CF | E0 | 223 / 16 = 13 remainder 15 -> DF.
+Decimal 23 in hexadecimal is: | 17 | 27 | 7 | 18 | 23 / 16 = 1 remainder 7 -> 17.
+Hexadecimal A4 equals decimal: | 164 | 180 | 148 | 165 | A x 16 + 4 = 164.
+Decimal 74 in hexadecimal is: | 4A | 5A | 3A | 4B | 74 / 16 = 4 remainder 10 -> 4A.
+Decimal 213 in hexadecimal is: | D5 | E5 | C5 | D6 | 213 / 16 = 13 remainder 5 -> D5.
+Decimal 50 in hexadecimal is: | 32 | 42 | 22 | 33 | 50 / 16 = 3 remainder 2 -> 32.
+Decimal 226 in hexadecimal is: | E2 | F2 | D2 | E3 | 226 / 16 = 14 remainder 2 -> E2.
+Decimal 29 in hexadecimal is: | 1D | 2D | D | 1E | 29 / 16 = 1 remainder 13 -> 1D.
+Hexadecimal C5 equals decimal: | 197 | 213 | 181 | 198 | C x 16 + 5 = 197.
+Hexadecimal 96 equals decimal: | 150 | 166 | 134 | 151 | 9 x 16 + 6 = 150.
+Decimal 244 in hexadecimal is: | F4 | 104 | E4 | F5 | 244 / 16 = 15 remainder 4 -> F4.
+Decimal 188 in hexadecimal is: | BC | CC | AC | BD | 188 / 16 = 11 remainder 12 -> BC.
+Decimal 43 in hexadecimal is: | 2B | 3B | 1B | 2C | 43 / 16 = 2 remainder 11 -> 2B.
+Octal 65 equals decimal: | 53 | 61 | 45 | 54 | 6 x 8 + 5 = 53.
+Octal 47 equals decimal: | 39 | 47 | 31 | 40 | 4 x 8 + 7 = 39.
+Octal 74 equals decimal: | 60 | 68 | 52 | 61 | 7 x 8 + 4 = 60.
+Octal 42 equals decimal: | 34 | 42 | 26 | 35 | 4 x 8 + 2 = 34.
+Octal 44 equals decimal: | 36 | 44 | 28 | 37 | 4 x 8 + 4 = 36.
+Octal 25 equals decimal: | 21 | 29 | 13 | 22 | 2 x 8 + 5 = 21.
+Octal 33 equals decimal: | 27 | 35 | 19 | 28 | 3 x 8 + 3 = 27.
+Octal 32 equals decimal: | 26 | 34 | 18 | 27 | 3 x 8 + 2 = 26.
+Octal 11 equals decimal: | 9 | 17 | 1 | 10 | 1 x 8 + 1 = 9.
+Octal 13 equals decimal: | 11 | 19 | 3 | 12 | 1 x 8 + 3 = 11.
+Binary 0111 equals hexadecimal: | 7 | 8 | 6 | 9 | 0111 = 7 = 7 in hex (one hex digit = 4 bits).
+Binary 1100 equals hexadecimal: | C | D | B | E | 1100 = 12 = C in hex (one hex digit = 4 bits).
+Binary 1101 equals hexadecimal: | D | E | C | F | 1101 = 13 = D in hex (one hex digit = 4 bits).
+Binary 1110 equals hexadecimal: | E | F | D | C | 1110 = 14 = E in hex (one hex digit = 4 bits).
+Binary 0110 equals hexadecimal: | 6 | 7 | 5 | 8 | 0110 = 6 = 6 in hex (one hex digit = 4 bits).
+Binary 1011 equals hexadecimal: | B | C | A | D | 1011 = 11 = B in hex (one hex digit = 4 bits).
+@ it|IP addressing|hard
+Number of usable host addresses in a /17 subnet: | 32766 | 32768 | 16383 | 65534 | 2^15 - 2 = 32766 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /18 subnet: | 16382 | 16384 | 8191 | 32766 | 2^14 - 2 = 16382 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /19 subnet: | 8190 | 8192 | 4095 | 16382 | 2^13 - 2 = 8190 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /20 subnet: | 4094 | 4096 | 2047 | 8190 | 2^12 - 2 = 4094 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /21 subnet: | 2046 | 2048 | 1023 | 4094 | 2^11 - 2 = 2046 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /22 subnet: | 1022 | 1024 | 511 | 2046 | 2^10 - 2 = 1022 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /23 subnet: | 510 | 512 | 255 | 1022 | 2^9 - 2 = 510 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /24 subnet: | 254 | 256 | 127 | 510 | 2^8 - 2 = 254 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /25 subnet: | 126 | 128 | 63 | 254 | 2^7 - 2 = 126 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /26 subnet: | 62 | 64 | 31 | 126 | 2^6 - 2 = 62 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /27 subnet: | 30 | 32 | 15 | 62 | 2^5 - 2 = 30 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /28 subnet: | 14 | 16 | 7 | 30 | 2^4 - 2 = 14 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /29 subnet: | 6 | 8 | 3 | 14 | 2^3 - 2 = 6 (network and broadcast addresses are not usable).
+Number of usable host addresses in a /30 subnet: | 2 | 4 | 1 | 6 | 2^2 - 2 = 2 (network and broadcast addresses are not usable).
+Subnet mask for the CIDR prefix /8 is: | 255.0.0.0 | 255.128.0.0 | 254.0.0.0 | 255.192.0.0 | /8 means 8 network bits set to 1.
+Subnet mask for the CIDR prefix /16 is: | 255.255.0.0 | 255.255.128.0 | 255.254.0.0 | 255.255.192.0 | /16 means 16 network bits set to 1.
+Subnet mask for the CIDR prefix /20 is: | 255.255.240.0 | 255.255.248.0 | 255.255.224.0 | 255.255.252.0 | /20 means 20 network bits set to 1.
+Subnet mask for the CIDR prefix /22 is: | 255.255.252.0 | 255.255.254.0 | 255.255.248.0 | 255.255.255.0 | /22 means 22 network bits set to 1.
+Subnet mask for the CIDR prefix /23 is: | 255.255.254.0 | 255.255.255.0 | 255.255.252.0 | 255.255.255.128 | /23 means 23 network bits set to 1.
+Subnet mask for the CIDR prefix /25 is: | 255.255.255.128 | 255.255.255.192 | 255.255.255.0 | 255.255.255.224 | /25 means 25 network bits set to 1.
+Subnet mask for the CIDR prefix /27 is: | 255.255.255.224 | 255.255.255.240 | 255.255.255.192 | 255.255.255.248 | /27 means 27 network bits set to 1.
+Subnet mask for the CIDR prefix /28 is: | 255.255.255.240 | 255.255.255.248 | 255.255.255.224 | 255.255.255.252 | /28 means 28 network bits set to 1.
+Subnet mask for the CIDR prefix /29 is: | 255.255.255.248 | 255.255.255.252 | 255.255.255.240 | 255.255.255.254 | /29 means 29 network bits set to 1.
+Subnet mask for the CIDR prefix /30 is: | 255.255.255.252 | 255.255.255.254 | 255.255.255.248 | 255.255.255.255 | /30 means 30 network bits set to 1.
+Broadcast address of the subnet containing 192.168.29.250/27: | 192.168.29.255 | 192.168.29.254 | 192.168.29.224 | 192.168.30.224 | Block size is 32; the subnet is 192.168.29.224, so the last address 192.168.29.255 is the broadcast.
+Network address of host 192.168.18.118/24: | 192.168.18.0 | 192.168.18.118 | 192.168.18.1 | 192.168.18.255 | Block size is 256; 118 falls in the block starting at 0.
+Network address of host 192.168.28.116/24: | 192.168.28.0 | 192.168.28.116 | 192.168.28.1 | 192.168.28.255 | Block size is 256; 116 falls in the block starting at 0.
+Broadcast address of the subnet containing 192.168.27.249/25: | 192.168.27.255 | 192.168.27.254 | 192.168.27.128 | 192.168.28.128 | Block size is 128; the subnet is 192.168.27.128, so the last address 192.168.27.255 is the broadcast.
+Broadcast address of the subnet containing 192.168.31.135/26: | 192.168.31.191 | 192.168.31.192 | 192.168.31.255 | 192.168.31.128 | Block size is 64; the subnet is 192.168.31.128, so the last address 192.168.31.191 is the broadcast.
+Broadcast address of the subnet containing 192.168.9.254/27: | 192.168.9.255 | 192.168.9.254 | 192.168.9.224 | 192.168.10.224 | Block size is 32; the subnet is 192.168.9.224, so the last address 192.168.9.255 is the broadcast.
+Network address of host 192.168.28.157/24: | 192.168.28.0 | 192.168.28.157 | 192.168.28.1 | 192.168.28.255 | Block size is 256; 157 falls in the block starting at 0.
+Network address of host 192.168.7.97/25: | 192.168.7.0 | 192.168.7.97 | 192.168.7.128 | 192.168.7.1 | Block size is 128; 97 falls in the block starting at 0.
+Broadcast address of the subnet containing 192.168.42.138/26: | 192.168.42.191 | 192.168.42.192 | 192.168.42.255 | 192.168.42.128 | Block size is 64; the subnet is 192.168.42.128, so the last address 192.168.42.191 is the broadcast.
+Network address of host 192.168.36.252/28: | 192.168.36.240 | 192.168.36.252 | 192.168.36.0 | 192.168.36.241 | Block size is 16; 252 falls in the block starting at 240.
+Network address of host 192.168.34.61/25: | 192.168.34.0 | 192.168.34.61 | 192.168.34.128 | 192.168.34.1 | Block size is 128; 61 falls in the block starting at 0.
+Broadcast address of the subnet containing 192.168.44.146/28: | 192.168.44.159 | 192.168.44.160 | 192.168.44.255 | 192.168.44.144 | Block size is 16; the subnet is 192.168.44.144, so the last address 192.168.44.159 is the broadcast.
+Broadcast address of the subnet containing 192.168.8.193/25: | 192.168.8.255 | 192.168.8.254 | 192.168.8.128 | 192.168.9.128 | Block size is 128; the subnet is 192.168.8.128, so the last address 192.168.8.255 is the broadcast.
+Broadcast address of the subnet containing 192.168.33.49/25: | 192.168.33.127 | 192.168.33.128 | 192.168.33.255 | 192.168.33.0 | Block size is 128; the subnet is 192.168.33.0, so the last address 192.168.33.127 is the broadcast.
+@ computer|MS Excel|medium
+=SUM(8,26,58,6) returns: | 98 | 58 | 6 | 24.5 | SUM of 8, 26, 58, 6 = 98.
+=SUM(55,24,43,51) returns: | 173 | 55 | 24 | 43.25 | SUM of 55, 24, 43, 51 = 173.
+=MAX(3,34,32,22) returns: | 34 | 91 | 3 | 22.75 | MAX of 3, 34, 32, 22 = 34.
+=MIN(30,22,9,33) returns: | 9 | 94 | 33 | 23.5 | MIN of 30, 22, 9, 33 = 9.
+=AVERAGE(38,41,53,12) returns: | 36 | 144 | 53 | 12 | AVERAGE of 38, 41, 53, 12 = 36.
+=COUNT(39,35,15,29) returns: | 4 | 118 | 39 | 15 | COUNT of 39, 35, 15, 29 = 4.
+=SUM(23,31,40,16) returns: | 110 | 40 | 16 | 27.5 | SUM of 23, 31, 40, 16 = 110.
+=AVERAGE(37,27,4,14) returns: | 20.5 | 82 | 37 | 4 | AVERAGE of 37, 27, 4, 14 = 20.5.
+=SUM(4,43,36,55) returns: | 138 | 55 | 4 | 34.5 | SUM of 4, 43, 36, 55 = 138.
+=AVERAGE(30,57,50,43) returns: | 45 | 180 | 57 | 30 | AVERAGE of 30, 57, 50, 43 = 45.
+=SUM(32,47,45,58) returns: | 182 | 58 | 32 | 45.5 | SUM of 32, 47, 45, 58 = 182.
+=COUNT(10,43,35,15) returns: | 4 | 103 | 43 | 10 | COUNT of 10, 43, 35, 15 = 4.
+=AVERAGE(59,10,12,44) returns: | 31.25 | 125 | 59 | 10 | AVERAGE of 59, 10, 12, 44 = 31.25.
+=MIN(26,19,29,36) returns: | 19 | 110 | 36 | 27.5 | MIN of 26, 19, 29, 36 = 19.
+=MOD(16,6) returns: | 4 | 2 | 6 | 5 | 16 = 6 x 2 + 4; MOD gives the remainder.
+=MOD(30,4) returns: | 2 | 7 | 4 | 3 | 30 = 4 x 7 + 2; MOD gives the remainder.
+=MOD(33,4) returns: | 1 | 8 | 4 | 2 | 33 = 4 x 8 + 1; MOD gives the remainder.
+=MOD(27,6) returns: | 3 | 4 | 6 | 5 | 27 = 6 x 4 + 3; MOD gives the remainder.
+=MOD(42,9) returns: | 6 | 4 | 9 | 7 | 42 = 9 x 4 + 6; MOD gives the remainder.
+=MOD(37,5) returns: | 2 | 7 | 5 | 3 | 37 = 5 x 7 + 2; MOD gives the remainder.
+=MOD(40,4) returns: | 0 | 10 | 4 | 1 | 40 = 4 x 10 + 0; MOD gives the remainder.
+=MOD(31,7) returns: | 3 | 4 | 7 | 5 | 31 = 7 x 4 + 3; MOD gives the remainder.
+=ROUNDDOWN(48.241,0) returns: | 48 | 49 | 47 | 48.241 | ROUNDDOWN to 0 decimal place(s): 48.241 -> 48.
+=ROUND(79.067,1) returns: | 79.1 | 79.0 | 79.2 | 79.067 | ROUND to 1 decimal place(s): 79.067 -> 79.1.
+=ROUND(84.091,0) returns: | 84 | 85 | 83 | 84.091 | ROUND to 0 decimal place(s): 84.091 -> 84.
+=ROUNDDOWN(94.46,1) returns: | 94.4 | 94.5 | 94.3 | 94.46 | ROUNDDOWN to 1 decimal place(s): 94.46 -> 94.4.
+=ROUNDDOWN(33.383,2) returns: | 33.38 | 33.39 | 33.37 | 33.383 | ROUNDDOWN to 2 decimal place(s): 33.383 -> 33.38.
+=ROUNDUP(18.88,0) returns: | 19 | 18 | 20 | 18.88 | ROUNDUP to 0 decimal place(s): 18.88 -> 19.
+=ROUNDDOWN(83.961,1) returns: | 83.9 | 84.0 | 83.8 | 83.961 | ROUNDDOWN to 1 decimal place(s): 83.961 -> 83.9.
+=ROUND(68.341,2) returns: | 68.34 | 68.35 | 68.33 | 68.341 | ROUND to 2 decimal place(s): 68.341 -> 68.34.
+=RIGHT("PAKISTAN",2) returns: | AN | PA | TA | TAN | RIGHT takes the last 2 characters.
+=RIGHT("LAHORE",3) returns: | ORE | LAH | HOR | HORE | RIGHT takes the last 3 characters.
+=RIGHT("SAFECITY",4) returns: | CITY | SAFE | ECIT | ECITY | RIGHT takes the last 4 characters.
+=LEFT("NETWORK",4) returns: | NETW | WORK | ETWO | NETWO | LEFT takes the first 4 characters.
+=RIGHT("COMPUTER",3) returns: | TER | COM | UTE | UTER | RIGHT takes the last 3 characters.
+=LEFT("PUNJAB",2) returns: | PU | AB | UN | PUN | LEFT takes the first 2 characters.
+=LEFT("POLICE",3) returns: | POL | ICE | OLI | POLI | LEFT takes the first 3 characters.
+=LEFT("EXCEL",3) returns: | EXC | CEL | XCE | EXCE | LEFT takes the first 3 characters.
+=LEFT("RAWALPINDI",4) returns: | RAWA | INDI | AWAL | RAWAL | LEFT takes the first 4 characters.
+=RIGHT("MULTAN",3) returns: | TAN | MUL | LTA | LTAN | RIGHT takes the last 3 characters.
+=MID("SAFECITY",3,3) returns: | FEC | ECI | SAF | AFE | MID starts at character 3 and takes 3 characters.
+=MID("LAHORE",2,3) returns: | AHO | HOR | LAH | ORE | MID starts at character 2 and takes 3 characters.
+=MID("PUNJAB",3,2) returns: | NJ | JA | PU | UN | MID starts at character 3 and takes 2 characters.
+=MID("MULTAN",2,3) returns: | ULT | LTA | MUL | TAN | MID starts at character 2 and takes 3 characters.
+=MID("COMPUTER",3,3) returns: | MPU | PUT | COM | OMP | MID starts at character 3 and takes 3 characters.
+=MID("PAKISTAN",2,2) returns: | AK | KI | PA | AN | MID starts at character 2 and takes 2 characters.
+=LEN("LAHORE") returns: | 6 | 5 | 7 | 8 | LAHORE has 6 characters.
+=LEN("NETWORK") returns: | 7 | 6 | 8 | 9 | NETWORK has 7 characters.
+=LEN("PAKISTAN") returns: | 8 | 7 | 9 | 10 | PAKISTAN has 8 characters.
+=LEN("SAFECITY") returns: | 8 | 7 | 9 | 10 | SAFECITY has 8 characters.
+=LEN("EXCEL") returns: | 5 | 4 | 6 | 7 | EXCEL has 5 characters.
+=LEN("PUNJAB") returns: | 6 | 5 | 7 | 8 | PUNJAB has 6 characters.
+If A1 = 81 and B1 = 83, =IF(A1>=B1,"Yes","No") returns: | No | Yes | TRUE | FALSE | 81 >= 83 is FALSE, so IF returns "No".
+If A1 = 68 and B1 = 87, =IF(A1>B1,"Yes","No") returns: | No | Yes | TRUE | FALSE | 68 > 87 is FALSE, so IF returns "No".
+If A1 = 50 and B1 = 87, =IF(A1<B1,"High","Low") returns: | High | Low | TRUE | FALSE | 50 < 87 is TRUE, so IF returns "High".
+If A1 = 69 and B1 = 64, =IF(A1>B1,"High","Low") returns: | High | Low | TRUE | FALSE | 69 > 64 is TRUE, so IF returns "High".
+If A1 = 57 and B1 = 74, =IF(A1>=B1,"Yes","No") returns: | No | Yes | TRUE | FALSE | 57 >= 74 is FALSE, so IF returns "No".
+If A1 = 47 and B1 = 55, =IF(A1>B1,"High","Low") returns: | Low | High | TRUE | FALSE | 47 > 55 is FALSE, so IF returns "Low".
+If A1 = 65 and B1 = 13, =IF(A1>=B1,"High","Low") returns: | High | Low | TRUE | FALSE | 65 >= 13 is TRUE, so IF returns "High".
+If A1 = 52 and B1 = 47, =IF(A1>B1,"Yes","No") returns: | Yes | No | TRUE | FALSE | 52 > 47 is TRUE, so IF returns "Yes".
+Result of the Excel formula =8^2+7: | 71 | 30 | 22 | 23 | Excel follows BODMAS: brackets, then ^, then * and /, then + and -.
+Result of the Excel formula =(5+2)*3: | 21 | 11 | 12 | -5 | Excel follows BODMAS: brackets, then ^, then * and /, then + and -.
+Result of the Excel formula =(3+3)*2: | 12 | 9 | 3 | 8 | Excel follows BODMAS: brackets, then ^, then * and /, then + and -.
+Result of the Excel formula =7*6-2: | 40 | 26 | 19 | 20 | Excel follows BODMAS: brackets, then ^, then * and /, then + and -.
+Result of the Excel formula =4*7-8: | 20 | 88 | 60 | 15 | Excel follows BODMAS: brackets, then ^, then * and /, then + and -.
+Result of the Excel formula =(8+5)*8: | 104 | 48 | 21 | -24 | Excel follows BODMAS: brackets, then ^, then * and /, then + and -.
+Result of the Excel formula =4*4-2: | 14 | 16 | 12 | 8 | Excel follows BODMAS: brackets, then ^, then * and /, then + and -.
+Result of the Excel formula =6+4*5: | 26 | 50 | 16 | -6 | Excel follows BODMAS: brackets, then ^, then * and /, then + and -.
+@ ds|Statistics|medium
+Median of 31, 17, 35, 18, 27: | 27 | 25.6 | 18 | 31 | Sorted: 17, 18, 27, 31, 35; middle value(s) give 27.
+Median of 17, 33, 3, 22, 36: | 22 | 22.2 | 17 | 33 | Sorted: 3, 17, 22, 33, 36; middle value(s) give 22.
+Median of 16, 4, 26, 33, 10, 15, 31: | 16 | 19.3 | 15 | 29 | Sorted: 4, 10, 15, 16, 26, 31, 33; middle value(s) give 16.
+Median of 30, 36, 20, 31, 38, 23: | 30.5 | 29.7 | 30 | 31 | Sorted: 20, 23, 30, 31, 36, 38; middle value(s) give 30.5.
+Median of 34, 27, 12, 23, 3: | 23 | 19.8 | 12 | 31 | Sorted: 3, 12, 23, 27, 34; middle value(s) give 23.
+Median of 35, 38, 7, 2, 14: | 14 | 19.2 | 7 | 36 | Sorted: 2, 7, 14, 35, 38; middle value(s) give 14.
+Median of 7, 11, 6, 33, 34, 25, 10: | 11 | 18 | 10 | 28 | Sorted: 6, 7, 10, 11, 25, 33, 34; middle value(s) give 11.
+Median of 25, 35, 23, 9, 19: | 23 | 22.2 | 19 | 26 | Sorted: 9, 19, 23, 25, 35; middle value(s) give 23.
+Median of 23, 35, 2, 11, 34, 12: | 17.5 | 19.5 | 12 | 23 | Sorted: 2, 11, 12, 23, 34, 35; middle value(s) give 17.5.
+Median of 24, 1, 20, 33, 5: | 20 | 16.6 | 5 | 32 | Sorted: 1, 5, 20, 24, 33; middle value(s) give 20.
+Median of 7, 5, 25, 32, 21: | 21 | 18 | 7 | 27 | Sorted: 5, 7, 21, 25, 32; middle value(s) give 21.
+Median of 16, 34, 8, 36, 32, 31: | 31.5 | 26.2 | 31 | 32 | Sorted: 8, 16, 31, 32, 34, 36; middle value(s) give 31.5.
+Median of 11, 15, 32, 20, 17: | 17 | 19 | 15 | 21 | Sorted: 11, 15, 17, 20, 32; middle value(s) give 17.
+Median of 12, 26, 32, 30, 21, 13: | 23.5 | 22.3 | 21 | 26 | Sorted: 12, 13, 21, 26, 30, 32; middle value(s) give 23.5.
+Mean of 9, 6, 16, 25: | 14 | 56 | 15 | 13 | Sum 56 / 4 = 14.
+Mean of 22, 23, 25, 6: | 19 | 76 | 20 | 18 | Sum 76 / 4 = 19.
+Mean of 18, 10, 12, 28: | 17 | 68 | 18 | 16 | Sum 68 / 4 = 17.
+Mean of 6, 12, 10, 28: | 14 | 56 | 15 | 13 | Sum 56 / 4 = 14.
+Mean of 32, 16, 10, 6: | 16 | 64 | 17 | 15 | Sum 64 / 4 = 16.
+Mean of 19, 22, 10, 9: | 15 | 60 | 16 | 14 | Sum 60 / 4 = 15.
+Mean of 13, 6, 19, 26: | 16 | 64 | 17 | 15 | Sum 64 / 4 = 16.
+Mean of 7, 10, 11, 20: | 12 | 48 | 13 | 11 | Sum 48 / 4 = 12.
+Mean of 18, 22, 14, 2: | 14 | 56 | 15 | 13 | Sum 56 / 4 = 14.
+Mean of 21, 24, 12, 23: | 20 | 80 | 21 | 19 | Sum 80 / 4 = 20.
+Range of 55, 46, 15, 66, 69: | 54 | 69 | 15 | 50 | Range = max - min = 69 - 15 = 54.
+Range of 29, 57, 48, 45, 10: | 47 | 57 | 10 | 37 | Range = max - min = 57 - 10 = 47.
+Range of 54, 25, 4, 37, 35: | 50 | 54 | 4 | 31 | Range = max - min = 54 - 4 = 50.
+Range of 19, 45, 56, 63, 64: | 45 | 64 | 19 | 49 | Range = max - min = 64 - 19 = 45.
+Range of 46, 4, 7, 31, 18: | 42 | 46 | 4 | 21 | Range = max - min = 46 - 4 = 42.
+Range of 37, 44, 5, 29, 61: | 56 | 61 | 5 | 35 | Range = max - min = 61 - 5 = 56.
+Range of 68, 38, 50, 13, 27: | 55 | 68 | 13 | 39 | Range = max - min = 68 - 13 = 55.
+Range of 4, 15, 22, 45, 31: | 41 | 45 | 4 | 23 | Range = max - min = 45 - 4 = 41.
+Mode of 7, 7, 6, 10, 7, 15: | 7 | 15 | 6 | 10 | 7 appears most often.
+Mode of 1, 9, 14, 1, 1, 4: | 1 | 4 | 9 | 14 | 1 appears most often.
+Mode of 12, 11, 12, 12, 16, 19: | 12 | 11 | 19 | 16 | 12 appears most often.
+Mode of 5, 5, 16, 19, 5, 1: | 5 | 16 | 1 | 19 | 5 appears most often.
+Mode of 13, 10, 17, 9, 17, 17: | 17 | 9 | 13 | 10 | 17 appears most often.
+Mode of 18, 16, 18, 10, 17, 18: | 18 | 17 | 10 | 16 | 18 appears most often.

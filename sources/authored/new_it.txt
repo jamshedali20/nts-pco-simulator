@@ -1,0 +1,186 @@
+@ it|Hardware & architecture|medium
+The von Neumann architecture stores programs and data in: | The same memory | Separate memories always | The CPU registers only | The hard disk only | Harvard architecture uses separate memories.
+The "bottleneck" between CPU and memory in von Neumann design is caused by: | A shared bus for instructions and data | Too many registers | Large disks | Fast RAM | Called the von Neumann bottleneck.
+Memory that the CPU addresses by location number is called: | Random access memory | Sequential memory | Tape memory | Optical memory | Any location can be reached directly.
+Magnetic tape is an example of: | Sequential access storage | Random access storage | Cache | Register | Data must be read in order.
+Pipelining in a CPU means: | Overlapping stages of several instructions | Cooling the processor | Adding more RAM | Using two monitors | Fetch, decode and execute of different instructions overlap.
+A 64-bit processor can handle data of: | 64 bits at a time | 64 bytes at a time | 64 KB at a time | 64 instructions per cycle | Word size = 64 bits.
+Hyper-threading allows one physical core to: | Run two threads at once | Double its clock speed | Use less power always | Store more data | Intel's simultaneous multithreading.
+BIOS settings are opened at startup usually by pressing: | Del, F2 or F10 (varies by maker) | Ctrl + C | Alt + Tab | Windows key | Depends on the motherboard manufacturer.
+Secure Boot, a UEFI feature, prevents: | Unsigned or malicious bootloaders from running | Viruses in e-mail | Overheating | Slow internet | Only trusted signed software can boot.
+An optical mouse detects movement using: | An LED or laser and a sensor | A rubber ball | Magnets | Sound waves | Older mice used a ball.
+Laser printers use powdered ink called: | Toner | Cartridge ink | Ribbon | Wax | Inkjet printers use liquid ink.
+The printer type that prints by striking pins against a ribbon: | Dot-matrix | Laser | Inkjet | Thermal | Used for carbon copies.
+Thermal printers are commonly used for: | Receipts and tokens | Photo albums | Posters | Books | They print with heat on special paper.
+A plotter is mainly used to print: | Large engineering drawings and maps | Receipts | Photos only | Labels | Plotters draw continuous lines.
+A barcode reader is an example of: | Input device | Output device | Storage device | Processing device | It reads codes into the computer.
+MICR, used by banks to read cheques, stands for: | Magnetic Ink Character Recognition | Micro Ink Code Reader | Magnetic Input Card Reader | Main Ink Character Register | Cheque numbers are printed in magnetic ink.
+OMR, used to check MCQ answer sheets, stands for: | Optical Mark Recognition | Optical Media Reader | Online Mark Register | Output Mark Reader | It detects filled bubbles.
+A KVM switch lets one keyboard, monitor and mouse control: | Several computers | Several printers | Several networks | Several UPS units | KVM = Keyboard, Video, Mouse.
+Refresh rate of a monitor is measured in: | Hertz (Hz) | dpi | Pixels | Watts | A 60 Hz monitor redraws 60 times a second.
+The smallest unit of a digital image is a: | Pixel | Bit | Dot pitch | Frame | Pixel = picture element.
+@ it|Operating systems & software|medium
+An operating system that responds within strict time limits, e.g. in traffic signals: | Real-time OS | Batch OS | Single-user OS | Mobile OS only | RTOS gives guaranteed response times.
+Processing jobs in groups without user interaction is: | Batch processing | Real-time processing | Multitasking | Time sharing | Common in old mainframes and payroll runs.
+CPU scheduling where each process gets a fixed time slice in turn: | Round Robin | First Come First Served | Shortest Job First | Priority only | The time slice is called a quantum.
+Dividing memory into fixed-size blocks for virtual memory is: | Paging | Segmentation | Spooling | Caching | Pages map to frames in RAM.
+A page fault occurs when: | A needed page is not in RAM | The printer runs out of paper | The disk is full | A website is missing | The OS then loads the page from disk.
+The macOS operating system is developed by: | Apple | Microsoft | Google | IBM | iOS also comes from Apple.
+Ubuntu is a distribution of: | Linux | Windows | macOS | Unix System V | Others include Fedora and Debian.
+The default Linux shell on most distributions is: | Bash | PowerShell | CMD | Zsh only | Bash = Bourne Again Shell.
+Linux command to copy a file: | cp | mv | rm | cat | mv moves or renames; rm deletes.
+Linux command to display a file's contents: | cat | ls | cd | pwd | cat prints the file to the screen.
+Linux command to create a new directory: | mkdir | rmdir | touch | cd | touch creates an empty file.
+Software licence that allows free use, study and modification, e.g. GPL: | Open-source licence | Proprietary licence | Shareware licence | Trial licence | GNU General Public License.
+Software given free of cost but with closed source code: | Freeware | Open source | Shareware | Malware | e.g. free utilities that cannot be modified.
+A program that has stopped responding is said to: | Hang | Boot | Compile | Spool | Use Task Manager to end it.
+Software that translates and runs code statement by statement at run time: | Interpreter | Compiler | Linker | Loader | Python is usually interpreted.
+The program that combines compiled object files into one executable: | Linker | Loader | Debugger | Editor | The loader then places it into memory.
+Software bug caused by not releasing memory that is no longer needed: | Memory leak | Deadlock | Page fault | Overflow | It gradually consumes RAM.
+Version numbers like 2.1.3 usually mean: | Major.minor.patch | Year.month.day | Size.speed.cost | Users.servers.ports | Semantic versioning.
+@ it|Networking|medium
+A network device's IP, mask and gateway set manually is a: | Static IP configuration | Dynamic configuration | APIPA address | Multicast address | Servers and cameras often use static IPs.
+The most common Ethernet frame error-checking field is: | FCS (CRC) | TTL | SYN | MAC | Frame Check Sequence using a CRC.
+CSMA/CD, used in old Ethernet, deals with: | Collisions on a shared medium | Encryption | IP addressing | Routing | Carrier Sense Multiple Access with Collision Detection.
+Wi-Fi avoids collisions using: | CSMA/CA | CSMA/CD | Token passing | ARP | CA = Collision Avoidance.
+A collision domain is broken up by a: | Switch | Hub | Repeater | Cable | Each switch port is its own collision domain.
+A broadcast domain is broken up by a: | Router | Switch (single VLAN) | Hub | Repeater | Routers do not forward broadcasts.
+The process of forwarding packets based on the best path is: | Routing | Switching | Bridging | Encoding | Routers keep routing tables.
+Administrative distance in routing is used to: | Choose between routes from different sources | Measure cable length | Count hops | Encrypt routes | Lower is preferred (e.g. static = 1).
+Default route in IPv4 is written as: | 0.0.0.0/0 | 255.255.255.255/32 | 127.0.0.1/8 | 192.168.0.0/16 | Matches any destination not otherwise known.
+EIGRP is a routing protocol originally developed by: | Cisco | Microsoft | Juniper | IBM | An advanced distance-vector protocol.
+The port number used by HTTP/3 and QUIC is UDP: | 443 | 80 | 53 | 8080 | QUIC runs over UDP 443.
+The well-known port for NetBIOS name service is: | 137 | 25 | 110 | 993 | NetBIOS uses 137-139.
+A socket is the combination of: | IP address and port number | MAC and IP | Port and protocol name only | Two MAC addresses | e.g. 192.168.1.10:443.
+Port address translation (PAT) is also known as: | NAT overload | Static NAT | DHCP relay | Port forwarding only | Many hosts share one public IP using different ports.
+Port forwarding on a router is used to: | Let outside users reach a service on an internal device | Block all traffic | Speed up Wi-Fi | Assign IPs | e.g. remote access to an NVR.
+A MAC address is written as: | Six pairs of hex digits | Four decimal numbers | Eight groups of hex digits | Binary only | e.g. 00:1A:2B:3C:4D:5E.
+The device in a home that combines router, switch and Wi-Fi access point: | Wireless router | Hub | Repeater | Modem only | Often also includes a modem.
+A mesh Wi-Fi system uses: | Several nodes that work as one network | One very powerful router | Only cables | Satellites | Gives coverage across large buildings.
+A network sniffer tool widely used to capture and analyse packets: | Wireshark | Photoshop | Excel | Notepad | Used for troubleshooting and security analysis.
+Nmap is a tool used for: | Scanning networks for hosts and open ports | Editing images | Writing documents | Backing up files | Network Mapper.
+The "three Ps" of structured cabling include the patch panel, patch cord and: | Punch-down block | Printer | Power plug | Processor | Cables are punched down at the panel.
+The colour of the first wire in the T568B standard is: | White-orange | White-green | Blue | Brown | T568A starts with white-green.
+A wireless link budget mostly depends on transmit power, antenna gain and: | Path loss | Screen size | CPU speed | RAM | Distance and obstacles cause path loss.
+Line of sight is most important for: | Microwave point-to-point links | Bluetooth headphones | USB cables | Fibre inside conduits | Used to connect remote camera poles.
+SFP modules in switches are used to: | Add fibre or copper ports | Store files | Cool the switch | Display video | Small Form-factor Pluggable transceivers.
+A managed switch differs from an unmanaged switch because it: | Can be configured (VLANs, monitoring) | Has no ports | Cannot forward frames | Works only with Wi-Fi | Unmanaged switches are plug-and-play only.
+Spanning Tree Protocol blocks some ports to: | Prevent switching loops | Speed up downloads | Encrypt traffic | Assign IPs | Loops cause broadcast storms.
+A broadcast storm is caused by: | Loops in a switched network | Too few users | A strong password | Slow printers | Frames circulate endlessly.
+802.1X is used for: | Port-based network access control | Wi-Fi speed | Fibre standards | Video compression | Users must authenticate before getting network access.
+RADIUS servers provide: | Centralised authentication | DNS lookup | File storage | E-mail | Used with 802.1X and VPN logins.
+@ it|Cyber security|medium
+The practice of hiding the real network structure using a public address is: | NAT | DNS | ARP | TTL | NAT also gives a basic layer of protection.
+An attack that floods a switch's MAC table so it acts like a hub: | MAC flooding | Phishing | SQL injection | Vishing | Port security can stop it.
+ARP spoofing allows an attacker to: | Intercept traffic on a LAN | Encrypt hard disks | Send SMS | Change monitor settings | A form of man-in-the-middle attack.
+DNS spoofing (cache poisoning) sends users to: | Fake IP addresses | Faster servers | Their own PC | Printers | Similar to pharming.
+A brute-force attack is slowed by: | Account lockout after failed attempts | Shorter passwords | Removing antivirus | Sharing passwords | Also CAPTCHA and MFA.
+Shoulder surfing means: | Watching someone type their PIN or password | Surfing on the sea | Browsing the web | Sharing Wi-Fi | A simple social engineering method.
+Baiting attacks commonly use: | Infected USB drives left for victims to find | Strong passwords | Firewalls | VPNs | Curiosity makes victims plug them in.
+The safest action on receiving a suspicious e-mail link is: | Do not click; report it | Click to check | Forward to everyone | Reply with your password | Verify the sender through another channel.
+Antivirus software finds known malware mainly using: | Signatures | Fonts | Pixels | Port numbers | Newer tools also use behaviour analysis.
+A file's checksum or hash is compared to check: | That it has not been changed | Its size in pixels | Its colour | Its author | Integrity check.
+Data at rest is protected mainly by: | Disk or file encryption | HTTPS only | Wi-Fi passwords | Screen savers | Data in transit is protected by TLS or VPN.
+A digital certificate binds a public key to: | An identity (person, server, organisation) | A password | A MAC address only | A file size | Issued by a Certificate Authority.
+PKI stands for: | Public Key Infrastructure | Private Key Internet | Public Key Interface | Protected Key Index | The system of CAs, certificates and keys.
+The "S" in HTTPS stands for: | Secure | Server | Standard | Simple | HTTP secured by TLS.
+A padlock icon in the browser address bar shows that: | The connection is encrypted with HTTPS | The site is government-owned | The site has no ads | The page is offline | It does not by itself prove the site is honest.
+An access control list (ACL) on a router: | Permits or denies traffic by rules | Stores passwords | Shows web pages | Assigns MAC addresses | Rules check IPs, ports and protocols.
+Biometric, smart card and password are examples of: | Authentication factors | Encryption algorithms | Network topologies | File systems | Something you are, have and know.
+Authorization means: | Deciding what an authenticated user may access | Proving identity | Encrypting data | Logging off | Authentication comes first: who you are.
+Audit logs are important because they: | Record who did what and when | Speed up the network | Encrypt data | Replace backups | Needed for investigations and accountability.
+Air-gapped systems are: | Physically isolated from other networks | Cooled by air | Wireless only | Connected to the internet | Used for highly sensitive systems.
+A cyber crime complaint in Pakistan is handled by the: | National Cyber Crime Investigation Agency (NCCIA) | NADRA | PTA only | SECP | NCCIA took over FIA's cyber crime wing in 2024-25. [verify]
+Under PECA 2016, sharing someone's private images without consent is: | A criminal offence | Allowed | Only a civil matter | Not covered | PECA covers privacy, harassment and unauthorised access.
+@ it|Databases & SQL|medium
+SQL keyword used to sort results in descending order: | DESC | DOWN | REVERSE | LOW | ORDER BY salary DESC.
+SQL operator used to check a value within a range: | BETWEEN | LIKE | IN | EXISTS | e.g. WHERE age BETWEEN 18 AND 25.
+SQL operator used to match any value in a list: | IN | BETWEEN | LIKE | ALL | e.g. WHERE city IN ('Lahore','Multan').
+SQL keyword that checks for empty values: | IS NULL | = NULL | EMPTY | NONE | NULL cannot be compared with =.
+SQL function that returns the average value: | AVG() | MEAN() | AVERAGE() | MID() | Other aggregates: SUM, MIN, MAX, COUNT.
+SQL statement that combines results of two SELECTs and removes duplicates: | UNION | JOIN | MERGE | GROUP | UNION ALL keeps duplicates.
+An alias in SQL is created with the keyword: | AS | ALIAS | NAME | RENAME | e.g. SELECT name AS officer.
+SQL JOIN that returns all rows from both tables, matching where possible: | FULL OUTER JOIN | INNER JOIN | LEFT JOIN | CROSS JOIN | Unmatched columns are NULL.
+A JOIN that returns every combination of rows from two tables: | CROSS JOIN | INNER JOIN | SELF JOIN | NATURAL JOIN | Also called a Cartesian product.
+SQL command to give a user permission on a table: | GRANT | ALLOW | PERMIT | GIVE | REVOKE removes it.
+SQL command that saves all changes of a transaction permanently: | COMMIT | SAVE | ROLLBACK | END | ROLLBACK undoes uncommitted changes.
+In a one-to-many relationship, e.g. one police station to many officers, the foreign key goes in: | The "many" table (officers) | The "one" table | Both tables | Neither table | Each officer row stores its station ID.
+A many-to-many relationship is implemented using a: | Junction (bridge) table | Single column | View only | Index only | e.g. Officers_Shifts with both foreign keys.
+An ER diagram shows: | Entities, attributes and relationships | Network cables | CPU registers | Web pages | ER = Entity-Relationship.
+Microsoft's relational database server product: | SQL Server | Access only | Excel | Oracle | It uses T-SQL.
+SQLite is commonly used: | Inside mobile apps and small programs | Only on supercomputers | To print documents | For e-mail delivery | A serverless file-based database.
+Redis is an example of a: | Key-value (in-memory) store | Relational database | Spreadsheet | Search engine | Often used for caching.
+Database replication means: | Copying data to other servers to keep them in sync | Deleting old data | Compressing data | Encrypting data | Improves availability and read speed.
+@ it|Internet, web & cloud|medium
+The first part of a URL, such as https://, is the: | Protocol (scheme) | Domain | Path | Port | Then comes the domain, e.g. www.nts.org.pk.
+In www.psca.gop.pk, "pk" is the: | Top-level domain | Subdomain | Path | Protocol | "www" is a subdomain.
+A website's homepage is usually named: | index.html | home.exe | main.doc | start.txt | Web servers serve index.html by default.
+A web server software widely used on Linux: | Apache or Nginx | Excel | Outlook | Paint | IIS is Microsoft's web server.
+The language most used for server-side WordPress code: | PHP | Swift | C | Assembly | WordPress is a PHP content management system.
+A content management system (CMS) example: | WordPress | MySQL | Chrome | Windows | A CMS lets non-programmers manage websites.
+A web page that changes content based on user or data is: | Dynamic | Static | Offline | Printed | Static pages show the same HTML to everyone.
+Responsive web design makes a website: | Adjust to different screen sizes | Load only on desktops | Use no images | Work without internet | Important for mobile users.
+A browser extension that blocks ads is an example of a: | Plug-in / add-on | Operating system | Driver | Firmware | Extensions add features to browsers.
+Incognito or private mode in a browser: | Does not save history and cookies after closing | Hides you from your ISP | Encrypts your hard disk | Blocks all viruses | Your ISP and employer can still see traffic.
+A cache in the browser stores: | Copies of web files to load pages faster | Passwords only | E-mails | Viruses | Clearing it can fix display problems.
+E-mail address format is: | username@domain | domain@username | username#domain | www.username.com | e.g. query@nts.org.pk.
+CC in e-mail stands for: | Carbon copy | Computer copy | Central copy | Closed copy | CC recipients are visible to others.
+The e-mail feature that sends replies to all original recipients: | Reply All | Forward | BCC | Draft | Forward sends the message to new people.
+Spam refers to: | Unwanted bulk e-mail | Encrypted e-mail | Important e-mail | Attachments | Filters move spam to a junk folder.
+An e-mail attachment with the extension .exe from an unknown sender is: | Potentially dangerous | Always safe | A picture | A text note | Executables can install malware.
+Google Drive, OneDrive and Dropbox are examples of: | Cloud storage | Web browsers | Antivirus | Operating systems | Files sync across devices.
+Video conferencing tools like Zoom and Teams mainly use: | VoIP and video over the internet | Fax lines | Radio waves only | Satellite TV | Real-time audio and video.
+The "Internet of Things" device that can be controlled remotely, e.g. a smart camera, needs: | Network connectivity and an IP address | A printer | A floppy disk | A DVD drive | IoT devices must be secured (change default passwords).
+The cloud's "pay-as-you-go" model means: | You pay only for resources you use | You pay a fixed lifetime fee | It is always free | You buy servers upfront | A key cloud benefit.
+Scalability in cloud computing means: | Adding or removing resources as demand changes | Fixing bugs | Encrypting data | Deleting files | Elasticity is automatic scaling.
+High availability means a system: | Stays up with very little downtime | Is cheap | Is fast only | Has many users | Achieved with redundancy and failover.
+Failover means: | Automatically switching to a backup system on failure | Deleting data | Upgrading software | Turning off servers | Keeps services like Emergency 15 running.
+Uptime of 99.9% allows roughly how much downtime per year? | About 8.8 hours | About 1 hour | About 3 days | About 1 minute | 0.1% of 8,760 hours = 8.76 hours.
+@ it|Programming & software engineering|medium
+A variable is: | A named storage location for data | A fixed value that cannot change | A type of loop | A hardware part | Constants cannot change.
+A loop that repeats while a condition is true: | While loop | If statement | Function | Comment | A for loop repeats a set number of times.
+In programming, "if-else" is used for: | Decision making | Repetition | Storing data | Printing only | It chooses between two paths.
+Data type that stores true or false: | Boolean | Integer | String | Float | Named after George Boole.
+Data type that stores text: | String | Integer | Boolean | Float | e.g. "Lahore".
+Data type that stores decimal numbers: | Float (real) | Integer | Boolean | Character | e.g. 3.14.
+An array index in most languages starts at: | 0 | 1 | -1 | 10 | The first element is a[0].
+Comments in Python start with: | # | // | /* | -- | // is used in C, Java and JavaScript.
+The output of print(3 + 4 * 2) in Python is: | 11 | 14 | 10 | 24 | Multiplication first: 4 x 2 = 8, then 3 + 8.
+The output of print(10 // 3) in Python is: | 3 | 3.33 | 1 | 4 | // is integer (floor) division.
+The output of print(10 % 3) in Python is: | 1 | 3 | 0 | 3.3 | % gives the remainder.
+The output of print(len("NTS")) in Python is: | 3 | 2 | 4 | NTS | len counts characters.
+A syntax error is: | A mistake in the rules of the language, e.g. a missing bracket | A wrong answer from correct code | A hardware fault | A slow program | Logic errors give wrong results but run.
+A logic error is: | Code runs but gives the wrong result | Code will not compile | The computer crashes | A virus | e.g. using + instead of -.
+An API lets: | Programs communicate with each other | Users type faster | Printers print colour | Monitors show HD | API = Application Programming Interface.
+JSON data is written as: | Key-value pairs in braces | Tags in angle brackets | Comma-separated rows only | Binary only | e.g. {"city": "Lahore"}.
+XML data uses: | Custom tags like <name></name> | Curly braces only | Pipes | Tabs only | XML = eXtensible Markup Language.
+Open-source code hosting platform owned by Microsoft: | GitHub | GitLab | Bitbucket | SourceForge | Acquired by Microsoft in 2018.
+In Git, saving a snapshot of changes is called a: | Commit | Push | Pull | Clone | Push sends commits to a remote repository.
+Copying a remote Git repository to your computer is: | Clone | Commit | Merge | Push | git clone <url>.
+DevOps aims to: | Combine development and operations for faster, reliable releases | Replace hardware | Remove testing | Stop updates | Uses automation and CI/CD.
+CI/CD stands for: | Continuous Integration / Continuous Delivery | Computer Input / Computer Display | Central Intelligence / Central Data | Code Inspection / Code Debugging | Automates building, testing and deploying.
+Low-code platforms let users: | Build apps with little hand-written code | Write assembly | Repair hardware | Design chips | Using visual drag-and-drop tools.
+UML is used to: | Model software designs with diagrams | Encrypt data | Route packets | Store files | Unified Modelling Language.
+A use case diagram shows: | How users (actors) interact with a system | Network cables | CPU parts | Database rows | Part of UML.
+Requirement that describes what the system must do, e.g. "record a 15 call": | Functional requirement | Non-functional requirement | Hardware requirement | Budget requirement | Non-functional covers speed, security, availability.
+Maintenance that fixes bugs found after release is: | Corrective maintenance | Adaptive maintenance | Perfective maintenance | Preventive maintenance | Adaptive = changes for new environments.
+The phase of SDLC that collects user needs: | Requirement analysis | Testing | Deployment | Maintenance | Mistakes here are costly later.
+Regression testing checks that: | New changes have not broken existing features | Speed is fast | Users like the colours | Hardware works | Run after every update.
+Load testing checks: | Performance under expected and heavy use | Spelling | Colours | Font sizes | e.g. thousands of 15 calls at once.
+@ it|Emerging tech & e-governance|medium
+Smart city systems mainly combine IoT sensors, cameras and: | Data analytics and command centres | Fax machines | Typewriters | Floppy disks | PSCA runs one of Pakistan's largest smart city command systems.
+A Geographic Information System (GIS) is used to: | Capture, store and analyse location-based data | Type letters | Make slideshows | Edit audio | Used to map incidents and patrol routes.
+Automatic Vehicle Location (AVL) for police vehicles uses: | GPS tracking | Barcodes | Fax | Radio broadcasts only | Helps dispatch the nearest vehicle.
+Computer-Aided Dispatch (CAD) software in emergency centres is used to: | Log calls and assign the nearest response units | Draw buildings | Edit photos | Play music | Core tool for Emergency 15 call handling.
+A video wall in a control room is: | Many screens tiled to show multiple feeds | A wall made of TVs for sale | A projector screen only | A firewall | Used to monitor many CCTV cameras.
+Video Management Software (VMS) is used to: | View, record and search CCTV footage centrally | Write reports | Build websites | Calculate salaries | Connects many cameras and recorders.
+The main benefit of IP cameras over analogue cameras is: | Higher resolution and network access | They need no power | They never fail | They are always cheaper | IP cameras stream over Ethernet or Wi-Fi.
+Night vision in CCTV cameras usually uses: | Infrared (IR) illumination | Ultraviolet light | X-rays | Microwaves | IR LEDs light the scene invisibly.
+WDR (Wide Dynamic Range) in cameras helps with: | Scenes with both bright and dark areas | Audio quality | Network speed | Storage | e.g. a gate with bright sunlight behind it.
+Storage needed for CCTV increases when you increase: | Resolution, frame rate and days of retention | Screen brightness | Number of keyboards | Room temperature | Compression like H.265 reduces it.
+The 5G technology feature that splits one network into virtual networks for different uses: | Network slicing | Packet sniffing | Port forwarding | Subnetting | e.g. a dedicated slice for emergency services.
+Starlink provides internet using: | Low Earth Orbit satellites | Undersea cables only | Radio towers only | Telephone lines | Run by SpaceX.
+Pakistan's main undersea cable landing station city is: | Karachi | Lahore | Gwadar only | Quetta | Several international cables land in Karachi.
+Pakistan's IT and telecom ministry is called: | Ministry of IT & Telecommunication (MoITT) | Ministry of Science only | PTA | NADRA | MoITT sets national digital policy.
+The Punjab government's citizen service centres offering many services in one place: | e-Khidmat Markaz | Rescue 1122 | Sasta Bazaar | Ehsaas Centre | Services include CNIC, licences and certificates. [verify]
+Robotic Process Automation (RPA) automates: | Repetitive rule-based computer tasks | Car manufacturing only | Network cabling | Chip design | e.g. copying data between forms.

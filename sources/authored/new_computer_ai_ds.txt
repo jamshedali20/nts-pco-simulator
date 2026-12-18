@@ -1,0 +1,132 @@
+@ computer|MS Word|medium
+In MS Word, the default font in Office 2016-2021 is: | Calibri | Times New Roman | Arial | Aptos | Office 365 switched to Aptos in 2023-24.
+In MS Word, the default font size in Office 2016-2021 is: | 11 | 12 | 10 | 14 | Older Word versions used 12 pt Times New Roman.
+In Word, Ctrl + Shift + K applies: | Small caps | Bold | Strikethrough | Double underline | Small caps show lowercase as small capitals.
+In Word, Ctrl + Shift + W applies: | Word-only underline (no spaces) | Wrap text | Word count | Watermark | Underlines words but not spaces.
+In Word, Ctrl + Shift + F opens: | The Font dialog / font box | Find | Footnote | File menu | Ctrl + D also opens the Font dialog.
+In Word, Ctrl + Shift + M: | Decreases the indent | Inserts a comment | Opens Mail Merge | Inserts a new slide | Ctrl + M increases it.
+In Word, Ctrl + Alt + C inserts the: | Copyright symbol | Comment | Caption | Chart | Ctrl + Alt + R inserts the registered symbol.
+In Word, Ctrl + Alt + T inserts the: | Trademark symbol | Table | Time | Text box | (TM).
+In Word, F4 repeats: | The last action | Find | Save | Print | Works like Ctrl + Y.
+In Word, Alt + Ctrl + P switches to: | Print Layout view | Print Preview | Paste Special | Page Setup | Ctrl + Alt + O switches to Outline view.
+In Word, the feature that shows the document as headings you can drag to reorganise: | Navigation Pane | Mail Merge | Track Changes | Read Mode | View > Navigation Pane (Ctrl + F).
+Word feature that limits who can edit parts of a document: | Restrict Editing | AutoCorrect | Thesaurus | Word Count | Review tab > Restrict Editing.
+Word feature that lists all the words and pages where they appear at the end of a book: | Index | Table of contents | Bibliography | Footnote | References tab > Insert Index.
+Word feature that refers to another place in the document, like "see Table 2": | Cross-reference | Hyperlink only | Footnote | Comment | Updates automatically when numbering changes.
+In Word, endnotes appear: | At the end of the document or section | At the bottom of each page | In the margin | In the header | Footnotes appear at the bottom of the page.
+Hanging indent means: | The first line starts further left than the following lines | All lines are centred | The first line is indented further right | The text is justified | Used in reference lists.
+Word option to break a page into two or three text columns: | Columns (Layout tab) | Tables | Text box | SmartArt | Newspaper-style columns.
+Word's Envelopes and Labels feature is on the tab: | Mailings | Insert | Review | Design | Same tab as Mail Merge.
+In Word, double-clicking a word: | Selects the word | Selects the paragraph | Deletes the word | Bolds the word | Triple-click selects the paragraph.
+Word file format readable by almost any word processor, keeping basic formatting: | .rtf | .xlsx | .pptx | .exe | RTF = Rich Text Format.
+@ computer|MS Excel|medium
+In Excel, = A1 & " " & B1 is used to: | Join two cells with a space | Add two numbers | Compare two cells | Multiply cells | & joins text.
+In Excel, the Name Box shows: | The address or name of the selected cell | The formula result | The sheet name | The file name | It is left of the formula bar.
+In Excel, the Formula Bar shows: | The contents or formula of the active cell | Only the cell address | The chart title | Page numbers | Click it to edit long formulas.
+Excel's AutoFit feature: | Adjusts column width to fit content | Fits the sheet on one page | Fills a series | Fits a chart | Double-click a column border to AutoFit.
+In Excel, Merge & Center: | Joins cells and centres the content | Joins two workbooks | Combines two sheets | Merges formulas | Often used for titles.
+Excel's "Paste Values" pastes: | Only results, not formulas | Only formatting | Only comments | Only column widths | Useful to freeze formula results.
+Excel's chart type best for comparing values of a few categories: | Column chart | Line chart | Scatter chart | Area chart | Column and bar charts compare categories.
+In Excel, a pie chart can show: | Only one data series | Many series at once | Trends over time best | Correlations | Doughnut charts can show more than one series.
+Excel feature that hides rows that do not meet criteria: | Filter | Sort | Freeze | Group | Data > Filter.
+In Excel, sorting A to Z means: | Ascending order | Descending order | Random order | By colour only | Z to A is descending.
+Excel's maximum number of worksheets in a workbook is limited by: | Available memory | 255 | 16 | 3 | New workbooks start with 1 sheet in Excel 2013+.
+In Excel, F12 opens: | Save As | Print | Help | Spell check | Same as in Word.
+In Excel, Ctrl + Home moves to: | Cell A1 | The last cell | The next sheet | The formula bar | Ctrl + End goes to the last used cell.
+In Excel, Ctrl + Shift + # applies: | Date format | Time format | Currency format | Percent format | Ctrl + Shift + @ applies time format.
+In Excel, Ctrl + Shift + ~ applies: | General number format | Currency | Percent | Scientific | Removes special formatting.
+=COUNTIF(B2:B20,">=50") counts: | Cells with values 50 or more | Cells below 50 | All cells | Blank cells | Criteria are written in quotes.
+=SUMIF(A2:A10,"Lahore",C2:C10) adds: | Values in C where A is Lahore | All values in A | Values in A where C is Lahore | Count of Lahore | SUMIF(range, criteria, sum_range).
+=IF(AND(A1>=40,B1>=40),"Pass","Fail") returns "Pass" when: | Both A1 and B1 are 40 or more | Either one is 40 or more | Both are below 40 | A1 equals B1 | AND needs every condition true.
+=VLOOKUP(101,A2:D50,4,FALSE) returns: | The value in the 4th column of the row where 101 is found in column A | The 101st row | The 4th row | The sum of column D | Column index counts from the table's first column.
+Relative reference A1 copied from B2 to C3 becomes: | B2 | A1 | C3 | A2 | Moved one row and one column, so A1 becomes B2.
+Absolute reference $A$1 copied anywhere: | Stays $A$1 | Becomes B2 | Becomes A2 | Shows an error | Dollar signs lock both column and row.
+In Excel, which is a valid cell reference? | AB12 | 12AB | A-12 | 1A2 | Column letters come first, then row number.
+In Excel, typing 1 and 2 in two cells and dragging the fill handle creates: | A series 3, 4, 5... | Copies of 1 and 2 only | An error | A chart | AutoFill continues the pattern.
+In Excel, the shortcut to insert a new line within a cell is: | Alt + Enter | Ctrl + Enter | Shift + Enter | Tab | Ctrl + Enter fills the selection with the same entry.
+In Excel, Ctrl + Enter after typing: | Enters the same data in all selected cells | Adds a new line | Inserts a page break | Saves the workbook | Handy for filling many cells at once.
+In Excel, the Status Bar can show: | Sum, average and count of selected cells | The file name | The ribbon | Chart titles | Right-click it to choose what to display.
+A function inside another function, like =ROUND(AVERAGE(A1:A5),0), is called: | A nested function | An array | A macro | A pivot | Excel allows up to 64 nesting levels.
+Excel's IFERROR(A1/B1,0) returns 0 when: | The division gives an error | A1 is 0 | B1 is positive | Always | e.g. when B1 is 0 (#DIV/0!).
+In Excel, data validation can create: | A drop-down list in a cell | A chart | A macro | A new sheet | Data > Data Validation > List.
+In Excel, the shortcut to select the current region around the active cell is: | Ctrl + * (Ctrl + Shift + 8) | Ctrl + R | Alt + A | Shift + Home | Selects the block of data.
+@ computer|MS PowerPoint|medium
+In PowerPoint, Home during a slideshow goes to: | The first slide | The last slide | The previous slide | Edit mode | End goes to the last slide.
+In PowerPoint, N, Space or Right Arrow during a slideshow: | Goes to the next slide or animation | Ends the show | Blacks the screen | Opens notes | P or Backspace goes back.
+In PowerPoint, Ctrl + P during a slideshow: | Changes the pointer to a pen | Prints | Pauses | Opens presenter view | Ctrl + A returns to the arrow.
+In PowerPoint, E during a slideshow: | Erases pen drawings on the slide | Ends the show | Edits text | Exports | Removes ink annotations.
+PowerPoint view that shows slides with notes for printing: | Notes Page | Slide Sorter | Reading View | Outline | View > Notes Page.
+PowerPoint view showing only the text of slides as an outline: | Outline View | Normal | Slide Sorter | Slide Master | Good for editing text quickly.
+PowerPoint feature that suggests professional layouts automatically: | Designer (Design Ideas) | Morph | Zoom | Rehearse | Available in Microsoft 365.
+A placeholder in PowerPoint is: | A dotted box for title, text or pictures | A transition | A theme colour | A chart type | Defined by the slide layout.
+PowerPoint option to run a show in a loop, e.g. on a lobby screen: | Loop continuously until Esc | Hide Slide | Morph | Rehearse Timings | Slide Show > Set Up Slide Show.
+PowerPoint can save a presentation as a video in format: | .mp4 | .docx | .xlsx | .csv | File > Export > Create a Video.
+To add a slide number to all slides in PowerPoint, use: | Insert > Slide Number / Header & Footer | Design > Variants | Review > Compare | View > Zoom | Tick "Slide number".
+@ computer|General computer use|easy
+Windows key + Tab opens: | Task View | Settings | Run | Search | Shows open windows and virtual desktops.
+Windows key + M: | Minimises all windows | Opens mail | Opens the Start menu | Locks the PC | Windows key + Shift + M restores them.
+Windows key + Print Screen: | Saves a screenshot to the Pictures folder | Prints the screen | Opens Paint | Locks the PC | Print Screen alone copies to the clipboard.
+Alt + Print Screen copies: | Only the active window | The whole screen | Nothing | The clipboard history | Then paste with Ctrl + V.
+Ctrl + Shift + N in File Explorer: | Creates a new folder | Opens a new window | Renames a file | Deletes a folder | Ctrl + N opens a new Explorer window.
+Alt + Enter on a selected file in Windows: | Opens its Properties | Opens the file | Deletes the file | Renames the file | Shows size, location and attributes.
+Windows key + . (period) opens: | The emoji panel | Settings | File Explorer | Task Manager | Also gives symbols.
+Windows key + P is used to: | Choose display/projector mode | Print | Pause | Open Paint | Duplicate, extend or second screen only.
+Ctrl + mouse wheel in most programs: | Zooms in or out | Scrolls sideways | Selects text | Closes the tab | Works in browsers and Office.
+The Windows Control Panel feature to uninstall software is: | Programs and Features | Device Manager | Disk Cleanup | Event Viewer | Also in Settings > Apps.
+Device Manager in Windows is used to: | View and manage hardware and drivers | Write documents | Browse the web | Send e-mail | Yellow warning icons show driver problems.
+Typing speed is commonly measured in: | Words per minute (wpm) | Characters per day | Pages per hour | Keys per second only | The PCO post requires at least 30 wpm.
+Touch typing means: | Typing without looking at the keyboard | Typing on a touchscreen | Typing with one finger | Typing slowly | Uses all fingers from the home row.
+The home row keys for the left hand on a keyboard are: | A S D F | Q W E R | Z X C V | 1 2 3 4 | Right hand: J K L ;.
+The key that switches between capital and small letters permanently: | Caps Lock | Shift | Tab | Num Lock | Shift changes case only while held.
+@ ai|AI concepts|medium
+The term "machine learning" was popularised in 1959 by: | Arthur Samuel | Alan Turing | Bill Gates | Tim Berners-Lee | He built a checkers program that learned.
+A chatbot that follows only fixed if-then rules is: | Rule-based | Generative | Self-learning | Super AI | Generative chatbots produce new text.
+AI that can understand text, images and audio together is called: | Multimodal AI | Narrow AI only | Expert system | Rule engine | e.g. models that describe a photo.
+The "black box" problem in AI refers to: | Difficulty explaining how a model reached its decision | A broken camera | Lost data | Slow internet | Explainable AI tries to solve this.
+"Garbage in, garbage out" means: | Poor-quality data gives poor results | Deleting files | Recycling computers | Spam filtering | Data quality decides model quality.
+Facial recognition accuracy can drop because of: | Poor lighting, angle and low resolution | Fast internet | Strong passwords | Large screens | Camera placement matters.
+A "watchlist alert" in a safe city face recognition system means: | A camera may have spotted a listed person; a human should verify | The person is guilty | The camera is broken | The network is down | AI matches must be confirmed by operators.
+Number plate recognition accuracy is affected by: | Dirty or non-standard plates and poor light | Wi-Fi password | Keyboard type | Printer ink | Standard plates improve ANPR.
+AI used to detect a person loitering for a long time in a restricted area: | Behaviour/loitering detection | OCR | Spell check | Data entry | A video analytics rule.
+AI that converts a 15 call's audio into text for the record: | Speech-to-text | Text-to-speech | OCR | Image recognition | Helps search and review calls.
+Machine translation between Urdu and English is an application of: | NLP | Computer vision | Robotics | Data warehousing | Neural machine translation.
+Sentiment analysis of social media can help police: | Gauge public mood and spot possible unrest | Print challans | Repair cameras | Type faster | Must respect privacy laws.
+A model trained mostly on one group's faces may: | Perform worse on other groups (bias) | Work equally on everyone | Need no testing | Delete data | Diverse training data reduces bias.
+Human-in-the-loop AI means: | A person reviews or approves AI decisions | AI runs with no humans | Humans are replaced | The AI is offline | Important for policing decisions.
+Synthetic data is: | Artificially generated data used for training | Stolen data | Data from a census | Paper records | Protects privacy and fills gaps.
+Federated learning trains models: | On many devices without collecting raw data centrally | Only on one computer | Without any data | Only with paper | Improves privacy.
+Precision is more important than recall when: | False alarms are costly | Missing cases is costly | Data is small | The model is fast | e.g. avoid wrongly flagging innocent people.
+Recall is more important than precision when: | Missing a real case is costly | False alarms are costly | Data is clean | Training is slow | e.g. detecting weapons in a crowd.
+A neural network with no hidden layers can only learn: | Linearly separable patterns | Every pattern | Images | Speech | A single perceptron can't solve XOR.
+Gradient vanishing makes deep networks: | Hard to train in early layers | Faster | Smaller | Cheaper | ReLU and better designs reduce it.
+Batch normalisation in deep learning helps: | Stabilise and speed up training | Store images | Encrypt data | Compress files | It normalises layer inputs.
+A large language model predicts: | The next token based on context | The weather only | Stock prices only | Network faults | Text is generated one token at a time.
+"Temperature" in a generative AI model controls: | How random or creative its output is | The GPU heat | The screen brightness | Its training speed | Low temperature = more predictable.
+Grounding an AI answer means: | Linking it to trusted sources or data | Turning off the computer | Earthing the power supply | Deleting it | Reduces hallucinations.
+An AI policy principle requiring that people can find out when AI was used: | Transparency | Secrecy | Speed | Profit | Also accountability and fairness.
+Computer vision task of reading text from shop signs or number plates in a scene: | Scene text recognition (OCR) | Pose estimation | Clustering | Sentiment analysis | A key part of ANPR.
+Optical flow in video analysis measures: | Motion of pixels between frames | Light brightness only | Audio volume | Network speed | Used to detect movement and direction.
+Re-identification (Re-ID) in CCTV analytics means: | Recognising the same person or vehicle on different cameras | Taking a new photo | Restarting a camera | Renaming files | Used to track movement across a city.
+An AI accelerator chip built into phones and laptops is called an: | NPU (Neural Processing Unit) | PSU | NIC | HDD | Runs AI tasks efficiently on device.
+The Pakistani body that runs national-level AI and IT training programmes such as DigiSkills is under: | Ministry of IT & Telecom | Ministry of Defence | Ministry of Railways | Ministry of Food | DigiSkills.pk offers free online courses. [verify]
+@ ds|Data science concepts|medium
+The data science step that turns findings into charts and a story for decision makers: | Communication / reporting | Data collection | Data cleaning | Model training | Results must be understood to be used.
+A "long" data format compared with a "wide" format has: | More rows and fewer columns | More columns and fewer rows | No rows | No columns | Pivoting converts between them.
+In Excel, a quick way to see the frequency of each value in a list is a: | Pivot table with Count | VLOOKUP | Chart title | Macro | Drag the field to Rows and Values (Count).
+Duplicate records in a dataset can cause: | Overcounting and wrong totals | Better accuracy | Faster charts | Smaller files | Remove duplicates during cleaning.
+Inconsistent spellings like "Lhr", "Lahore" and "LAHORE" are fixed by: | Standardisation in data cleaning | Encryption | Compression | Sampling | Map all variants to one value.
+A dataset where 95% of records are "normal" and 5% are "fraud" is called: | Imbalanced | Balanced | Normalised | Uniform | Accuracy alone can be misleading here.
+Data granularity refers to: | The level of detail of data | Its file size | Its colour | Its encryption | e.g. hourly vs daily call counts.
+A time series showing more 15 calls every Friday evening shows: | Seasonality (a repeating pattern) | An outlier | Random noise only | Missing data | Repeating weekly or yearly patterns.
+A moving average is used to: | Smooth short-term changes and show the trend | Delete data | Encrypt data | Sort data | e.g. a 7-day average of incidents.
+Data lineage shows: | Where data came from and how it changed | The colour of charts | The file size | Network speed | Supports trust and audits.
+A data dictionary describes: | Each field's name, type and meaning | Spelling of English words | Chart colours | User passwords | Helps everyone understand the data.
+Primary key duplication in a table indicates: | A data quality problem | Good normalisation | A chart error | Fast performance | Keys must be unique.
+Personally identifiable information (PII) includes: | Name, CNIC and phone number | Average temperature | Total calls per day | Chart titles | PII must be protected.
+Aggregated data like "calls per district" is usually: | Less sensitive than individual records | More sensitive | Identical to raw data | Illegal | But small groups can still reveal people.
+Data retention policy decides: | How long data is kept before deletion | Data colour | Network speed | Who types data | e.g. CCTV footage kept for a fixed number of days.
+In a scatter plot, points rising from left to right show: | Positive correlation | Negative correlation | No correlation | Outliers only | Falling points show negative correlation.
+The interquartile range (IQR) equals: | Q3 - Q1 | Q2 - Q1 | Max - Min | Mean - Median | Spread of the middle 50% of data.
+An outlier by the IQR rule lies beyond: | 1.5 x IQR from Q1 or Q3 | One standard deviation | The median | The mean | Common rule used in box plots.
+A KPI for an emergency call centre could be: | Average call answer time | Number of chairs | Wall colour | Printer model | KPIs measure performance against goals.
+A dashboard should show: | The most important metrics clearly at a glance | Every raw record | Only text | Decorative images | Keep it simple and focused.

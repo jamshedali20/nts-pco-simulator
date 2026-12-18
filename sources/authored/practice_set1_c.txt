@@ -1,0 +1,119 @@
+@ Information Technology & Networking
+The CPU fetches, decodes and executes instructions in a repeating loop called the: | Machine (instruction) cycle | Boot cycle | Duty cycle | Refresh cycle | Fetch -> Decode -> Execute -> Store.
+CPU register that holds the instruction currently being executed: | Instruction Register (IR) | Program Counter | Accumulator | Stack Pointer | The PC holds the address of the next instruction.
+CPU register that stores intermediate results of arithmetic: | Accumulator | Instruction Register | Memory Address Register | Flag register | Often written as AC or A.
+Level 1 (L1) cache compared with L3 cache is: | Smaller and faster | Larger and slower | Slower but bigger | Stored on the hard disk | L1 sits inside each core; L3 is shared by cores.
+RISC processors use: | A small set of simple instructions | Very complex instructions only | No registers | Vacuum tubes | ARM chips in phones are RISC; Intel x86 is CISC.
+Moore's Law says the number of transistors on a chip roughly doubles every: | Two years | Ten years | Six months | Twenty years | Observed by Gordon Moore (Intel) in 1965/1975.
+NVMe SSDs connect through the: | PCIe bus | IDE cable | Floppy port | VGA port | NVMe is much faster than SATA SSDs.
+Thunderbolt and USB-C share the same: | Connector shape | Speed always | Colour code | Wi-Fi band | Thunderbolt 3/4 use the USB-C connector.
+Standard USB 3.0 ports are usually coloured: | Blue | Black | Red | Green | USB 3.0 (5 Gbps) ports are blue inside.
+A UPS is used to: | Provide backup power during outages | Speed up the CPU | Print documents | Cool the processor | UPS = Uninterruptible Power Supply; vital for control rooms.
+GPT and MBR are: | Disk partitioning schemes | File formats | Network protocols | Printer types | GPT (with UEFI) supports disks over 2 TB; MBR is older.
+Windows Disk Defragmenter is useful mainly for: | Hard disk drives (HDDs) | SSDs | RAM | USB keyboards | Defrag places file pieces together; SSDs do not need it.
+Windows feature that encrypts a whole drive: | BitLocker | Defender | Paint | OneDrive | BitLocker uses TPM chip and a recovery key.
+TPM chip on a motherboard stores: | Encryption keys securely | Music files | Wi-Fi drivers | Printer settings | TPM = Trusted Platform Module; Windows 11 requires TPM 2.0.
+In Linux, the command that shows the current directory path: | pwd | cd | path | where | pwd = print working directory.
+Linux command that shows IP address details on modern systems: | ip addr | ipconfig /all | getmac | showip | Older systems use ifconfig.
+Network device type that combines firewall, antivirus, VPN and content filtering in one box: | UTM appliance | Hub | Repeater | Modem | UTM = Unified Threat Management.
+Firewall that tracks the state of active connections is a: | Stateful firewall | Stateless filter | Hub firewall | Print firewall | It allows return traffic for connections started inside.
+Next-generation firewalls (NGFW) can filter traffic by: | Application and user, not only port | Colour only | Cable length | Screen size | NGFWs add deep packet inspection.
+A hop in networking is: | One pass through a router on the way to the destination | A broken cable | A Wi-Fi password | A kind of virus | tracert lists each hop.
+TTL field in an IP packet stops: | Packets looping forever | E-mail spam | Viruses | Power failures | Each router decreases TTL by 1; at 0 the packet is dropped.
+MTU of standard Ethernet is: | 1500 bytes | 64 bytes | 9000 bits | 512 KB | MTU = Maximum Transmission Unit.
+Trunk port on a switch carries: | Traffic of multiple VLANs | Only power | Only one VLAN | Only fibre traffic | 802.1Q adds VLAN tags on trunks.
+Protocol that gives a backup default gateway if the main router fails: | HSRP / VRRP | DHCP | ARP | ICMP | First Hop Redundancy Protocols.
+Bundling several physical links into one logical link is: | Link aggregation (EtherChannel/LACP) | Subnetting | NAT | Tunnelling | Gives more bandwidth and redundancy.
+Cisco command-line mode prompt "Router#" means: | Privileged EXEC mode | User mode | Global config mode | Interface mode | "Router>" = user mode; "Router(config)#" = global config.
+Cisco command that saves the running configuration: | copy running-config startup-config | save all | write erase | reload | Also "write memory".
+Cisco command that shows interface IP addresses and status briefly: | show ip interface brief | ping all | show clock | dir | A favourite in CCNA labs.
+Wireless attack that sets up a fake access point with the same SSID: | Evil twin | Worm | Tailgating | SQL injection | Users connect thinking it is the real Wi-Fi.
+Wi-Fi feature that lets devices join with a PIN or button and is known to be weak: | WPS | WPA3 | SSID | MIMO | WPS should be disabled on routers.
+MIMO in Wi-Fi means: | Multiple antennas send and receive at the same time | Single antenna only | Fibre to Wi-Fi conversion | Encryption method | Increases speed and reliability.
+@ Basic Computer & MS Office
+=SUMIFS(C:C,A:A,"Lahore",B:B,"2026") adds values in column C when: | Both conditions are met | Either condition is met | Column C is blank | Column A is a number | SUMIFS puts the sum range first, then criteria pairs.
+=AVERAGEIF(A1:A10,">50") returns: | Average of the values greater than 50 | Count of values above 50 | Sum of values above 50 | Largest value above 50 | AVERAGEIF(range, criteria, [average_range]).
+=LARGE(A1:A10,2) returns: | The second largest value | The two largest values | The largest value twice | The second cell | SMALL(range,k) gives the k-th smallest.
+=RANK(A2,A$2:A$20) shows: | The position of A2 when the list is sorted | The total of the list | The average | The row number | Used for merit lists.
+=AND(A1>40,B1>40) returns TRUE when: | Both conditions are true | Any one is true | Both are false | A1 equals B1 | OR returns TRUE if at least one condition is true.
+=SUBSTITUTE("2026-12-18","-","/") returns: | 2026/12/18 | 2026-12-18 | 20261218 | An error | Replaces every "-" with "/".
+FIND and SEARCH in Excel differ because: | FIND is case-sensitive; SEARCH is not | SEARCH is case-sensitive; FIND is not | FIND works only on numbers | They are identical | Both return the position of text inside text.
+=TEXTJOIN(", ",TRUE,A1:A3) does what? | Joins A1:A3 with ", " and skips blanks | Splits text | Counts text cells | Converts text to numbers | TRUE = ignore empty cells.
+=ROUNDUP(4.12,0) returns: | 5 | 4 | 4.1 | 4.2 | ROUNDUP always rounds away from zero; ROUNDDOWN toward zero.
+=EOMONTH("15-Feb-2026",0) returns: | 28-Feb-2026 | 1-Feb-2026 | 15-Mar-2026 | 31-Jan-2026 | EOMONTH = last day of the month; 2026 is not a leap year.
+=YEAR(TODAY()) returns: | The current year as a number | Today's full date | The number of days in the year | The current month | MONTH() and DAY() work the same way.
+=RANDBETWEEN(1,6) returns: | A random whole number from 1 to 6 | Always 6 | Always 1 | A random decimal | It recalculates every time the sheet changes (or on F9).
+Error #NUM! appears when: | A formula has an invalid number, e.g. =SQRT(-4) | A name is misspelt | A cell is deleted | Text is divided | SQRT of a negative number is not a real number.
+Error #SPILL! in Excel 365 means: | A dynamic array result is blocked by non-empty cells | Division by zero | A missing function | A circular reference | Clear the cells in the spill range.
+A formula that refers to its own cell creates a: | Circular reference | Mixed reference | Absolute reference | Named range | Excel shows a warning and may return 0.
+In Excel, Ctrl + D: | Fills the cell above down into the selection | Deletes the row | Duplicates the sheet | Opens the Font dialog | Ctrl + R fills right from the left cell.
+In Excel, Ctrl + Space selects: | The entire column | The entire row | The whole sheet | One cell | Shift + Space selects the entire row.
+In Excel, Ctrl + 9: | Hides the selected rows | Hides columns | Inserts 9 rows | Zooms to 90% | Ctrl + 0 hides the selected columns.
+In Excel, Ctrl + Shift + $ applies: | Currency format | Percentage format | Date format | Time format | Ctrl + Shift + % applies percentage format.
+In Excel, Ctrl + - (minus): | Opens the Delete cells dialog | Zooms out | Subtracts | Inserts a column | Ctrl + Shift + + opens the Insert dialog.
+In Excel, F9: | Recalculates all formulas | Saves the file | Spell checks | Creates a chart | Useful when calculation is set to Manual.
+Excel's Trace Precedents tool shows: | Cells that feed into the selected formula | Cells that use the selected cell | Spelling mistakes | Hidden sheets | Trace Dependents shows the opposite (Formulas tab).
+Excel feature to add clickable filter buttons to a pivot table or table: | Slicer | Sparkline | Scenario | Macro | Insert > Slicer.
+Excel feature that inserts automatic subtotals for each group of sorted data: | Subtotal (Data tab) | AutoFit | Flash Fill | Spell Check | Sort the data first by the grouping column.
+To print column headings on every page in Excel, use: | Print Titles (Page Layout tab) | Freeze Panes | Header | Page Break | Rows to repeat at top, e.g. $1:$1.
+In Word, Ctrl + Shift + C and Ctrl + Shift + V: | Copy and paste formatting only | Copy and paste text only | Change case | Insert comments | Keyboard version of Format Painter.
+In Word, Ctrl + Shift + A: | Formats text as ALL CAPS | Selects all | Aligns text | Adds a comment | Ctrl + Shift + K formats Small Caps.
+In Word, Ctrl + Alt + 1: | Applies Heading 1 style | Single spacing | Inserts a footnote | Inserts the number 1 | Ctrl + Alt + 2 = Heading 2; headings build the table of contents.
+In Word, Ctrl + 1: | Sets single line spacing | Applies Heading 1 | Inserts page 1 | Zooms 100% | Ctrl + 2 double, Ctrl + 5 for 1.5 spacing.
+In Word, Ctrl + Shift + 8 (Ctrl + *): | Shows or hides formatting marks | Inserts a bullet | Multiplies | Inserts an asterisk | Displays paragraph marks and spaces.
+In Word, Alt + Shift + D: | Inserts the current date | Duplicates a line | Opens the Design tab | Deletes a word | Alt + Shift + T inserts the current time.
+In PowerPoint during a slideshow, typing a slide number and pressing Enter: | Jumps to that slide | Adds a new slide | Ends the show | Prints the slide | e.g. 7 + Enter goes to slide 7.
+@ Artificial Intelligence
+Generative AI tool developed by Google: | Gemini | ChatGPT | Copilot only | Siri | Formerly called Bard.
+Microsoft's AI assistant built into Windows and Microsoft 365 is: | Copilot | Cortana Pro | Gemini | Claude | Copilot works in Word, Excel and PowerPoint.
+AI that turns text prompts into images, such as DALL-E or Midjourney, is: | Text-to-image generation | OCR | Speech recognition | Data mining | A type of generative AI.
+A unit of text that an LLM reads and produces is a: | Token | Pixel | Packet | Frame | One token is roughly 3/4 of an English word.
+Maximum amount of text an LLM can consider at once is its: | Context window | Clock speed | Bandwidth | Cache line | Measured in tokens.
+Further training a pre-trained model on a specific dataset is: | Fine-tuning | Pre-training | Tokenising | Compiling | e.g. tuning an LLM on police report formats.
+Representing words or images as lists of numbers that capture meaning: | Embeddings | Hashes | Macros | Cookies | Similar meanings get nearby vectors.
+Tricking an AI system with a specially crafted input or instruction: | Adversarial attack / prompt injection | Data cleaning | Load balancing | Defragmentation | A security risk for AI chatbots.
+AI system that can plan and take actions using tools to complete tasks: | AI agent (agentic AI) | Spreadsheet | Compiler | Database index | Agents can browse, call APIs and run code.
+In image AI, "pooling" layers in a CNN are used to: | Reduce the size of feature maps | Add colours | Store passwords | Encrypt images | Max pooling keeps the strongest signal.
+The person often called the "godfather of deep learning" who shared the 2018 Turing Award: | Geoffrey Hinton | Bill Gates | Tim Berners-Lee | Linus Torvalds | Shared with Yann LeCun and Yoshua Bengio; also won the 2024 Nobel Prize in Physics.
+A model that predicts too often that a person is guilty when they are not is producing many: | False positives | True negatives | False negatives | True positives | False positive = wrongly flagged; false negative = missed case.
+@ Data Sciences
+Precision of a model is: | True positives / (true positives + false positives) | True positives / all data | False negatives / total | Accuracy x 2 | Precision = how many flagged cases were really positive.
+Recall (sensitivity) of a model is: | True positives / (true positives + false negatives) | True negatives / total | False positives / total | Precision squared | Recall = how many real positives were caught.
+Harmonic mean of precision and recall is the: | F1 score | Mean squared error | R-squared | P-value | Useful when classes are unbalanced.
+Bar chart and histogram differ because: | A histogram shows continuous ranges with no gaps between bars | Bar charts show only time | Histograms use slices | They are identical | Bar charts compare separate categories.
+Data stored in key-value pairs within braces { } is usually: | JSON | CSV | TXT | BMP | JSON = JavaScript Object Notation.
+A primary key in a data table guarantees: | Each record is unique | All values are numbers | Data is encrypted | Rows are sorted | Duplicate records break analysis.
+Combining two tables in pandas using a common column uses: | merge (join) | split | pivot only | drop | Similar to SQL JOIN.
+Mean of 10, 20, 30 and 100 is pulled up by the outlier 100. Which measure is more robust here? | Median | Mean | Sum | Maximum | Median (25) is less affected than mean (40).
+In a dataset, a z-score of +2 means the value is: | Two standard deviations above the mean | Two units above zero | Twice the mean | At the median | z = (x - mean) / SD.
+In a normal distribution, about what percent of values lie within one standard deviation of the mean? | 68% | 50% | 95% | 99.7% | 68-95-99.7 rule.
+A p-value below 0.05 usually means: | The result is statistically significant | The data is wrong | The sample is too large | There is no effect | Commonly used significance level.
+Turning text like "Lahore" or "Multan" into numbers for a model is: | Encoding categorical data | Normalising images | Hashing passwords | Compressing files | e.g. label encoding or one-hot encoding.
+Keeping a copy of how data was changed and by whom is called: | Data lineage / audit trail | Data loss | Data masking | Data mining | Important for evidence and accountability.
+Splitting data into k parts and testing on each part in turn is: | k-fold cross-validation | k-means clustering | Bootstrapping a PC | Normalisation | Gives a more reliable performance estimate.
+@ English
+Synonym of FEASIBLE: | Practicable | Impossible | Costly | Lazy | Feasible = possible to do easily.
+Synonym of INTEGRITY: | Honesty | Weakness | Pride | Deceit | Integrity = being honest and having strong moral principles.
+Antonym of COMPULSORY: | Optional | Mandatory | Required | Necessary | Compulsory = must be done.
+Antonym of RIGID: | Flexible | Stiff | Firm | Strict | Rigid = unable to bend.
+Choose the correctly spelled word: | Embarrass | Embarass | Embarras | Emberrass | Double r, double s.
+Choose the correctly spelled word: | Privilege | Privilage | Priviledge | Previlege | No "d" in privilege.
+The thief was caught ___ the police. | by | from | with | of | Agent in a passive sentence takes "by".
+She prefers tea ___ coffee. | to | than | over from | then | Prefer A to B.
+The plural of CRITERION is: | Criteria | Criterions | Criterias | Criterion | Similar: phenomenon -> phenomena.
+Meaning of the idiom "to call it a day": | To stop working for now | To name a date | To start a job | To telephone someone | e.g. After 10 hours, we called it a day.
+Meaning of the idiom "to beat around the bush": | To avoid the main point | To work in a garden | To win easily | To hit someone | Opposite: get to the point.
+One word for "a speech made without preparation": | Extempore | Rehearsed | Verbatim | Monologue | Also called impromptu.
+"The committee has submitted its report." Here "committee" is a: | Collective noun | Proper noun | Abstract noun | Material noun | A collective noun names a group.
+@ Pakistan, Current Affairs & PSCA
+The Punjab Safe Cities Authority's main control room monitors cameras and dispatches responses to calls on: | 15 | 1122 | 1717 | 911 | PCOs handle Emergency 15 calls and CCTV monitoring.
+Pakistan's first motorway (M-2) connects: | Lahore and Islamabad | Karachi and Hyderabad | Peshawar and Islamabad | Multan and Sukkur | Opened in 1997.
+Pakistan's Constitution of 1973 was passed during the government of: | Zulfikar Ali Bhutto | Ayub Khan | Liaquat Ali Khan | Zia-ul-Haq | Passed by the National Assembly on 10 April 1973.
+Number of articles in the original 1973 Constitution of Pakistan: | 280 | 250 | 234 | 300 | It also has schedules; articles were later added by amendments.
+@ IQ & Analytical Reasoning
+Next number: 2, 6, 18, 54, ? | 162 | 108 | 72 | 160 | Each term x 3.
+Next number: 1, 8, 27, 64, ? | 125 | 100 | 81 | 216 | Cubes: 5 x 5 x 5 = 125.
+Next letter: Y, W, U, S, ? | Q | R | P | O | Move back two letters each time.
+A train 200 m long passes a pole in 10 seconds. Its speed is: | 20 m/s | 10 m/s | 200 m/s | 2 m/s | Speed = 200 / 10.
+If 3x + 5 = 20, then x = | 5 | 15 | 25 / 3 | 3 | 3x = 15.
+Hamid is older than Bilal; Bilal is older than Zain; Zain is older than Omer. Who is the youngest? | Omer | Zain | Bilal | Hamid | Order: Hamid > Bilal > Zain > Omer.

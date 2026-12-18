@@ -1,0 +1,229 @@
+@ english|Synonyms|medium
+Synonym of AMBIGUOUS: | Unclear | Obvious | Precise | Simple | Ambiguous = open to more than one meaning.
+Synonym of ARDUOUS: | Difficult | Easy | Pleasant | Short | Arduous = needing great effort.
+Synonym of ASTUTE: | Shrewd | Foolish | Slow | Careless | Astute = quick to judge situations well.
+Synonym of BENIGN: | Harmless | Dangerous | Angry | Hostile | Benign = gentle, not harmful.
+Synonym of CANDOUR: | Frankness | Secrecy | Pride | Fear | Candour = openness and honesty.
+Synonym of COHERENT: | Logical | Confused | Silent | Broken | Coherent = clear and consistent.
+Synonym of COMPETENT: | Capable | Unskilled | Lazy | Weak | Competent = having the needed skill.
+Synonym of CONCUR: | Agree | Differ | Argue | Refuse | Concur = agree.
+Synonym of CURTAIL: | Reduce | Extend | Increase | Repeat | Curtail = cut short.
+Synonym of DEFER: | Postpone | Advance | Cancel | Hurry | Defer = put off to a later time.
+Synonym of DETER: | Discourage | Encourage | Invite | Permit | Deter = prevent by causing fear or doubt.
+Synonym of DILAPIDATED: | Ruined | New | Repaired | Strong | Dilapidated = in a bad condition from neglect.
+Synonym of ELUCIDATE: | Explain | Confuse | Hide | Ignore | Elucidate = make clear.
+Synonym of ENORMOUS: | Huge | Tiny | Average | Narrow | Enormous = very large.
+Synonym of ERADICATE: | Eliminate | Grow | Protect | Plant | Eradicate = destroy completely.
+Synonym of EVIDENT: | Clear | Hidden | Doubtful | Rare | Evident = plainly seen.
+Synonym of FEROCIOUS: | Fierce | Gentle | Calm | Tame | Ferocious = savagely fierce.
+Synonym of FRUGAL: | Thrifty | Wasteful | Generous | Rich | Frugal = careful with money.
+Synonym of HAUGHTY: | Arrogant | Humble | Kind | Modest | Haughty = proud and looking down on others.
+Synonym of IMPARTIAL: | Unbiased | Unfair | Partial | Selfish | Impartial = treating all equally.
+Synonym of INEVITABLE: | Unavoidable | Uncertain | Preventable | Rare | Inevitable = certain to happen.
+Synonym of LETHARGIC: | Sluggish | Energetic | Active | Alert | Lethargic = lacking energy.
+Synonym of LUCID: | Clear | Vague | Dark | Muddled | Lucid = easy to understand.
+Synonym of MALICE: | Ill will | Kindness | Love | Pity | Malice = desire to harm others.
+Synonym of MANDATORY: | Compulsory | Optional | Voluntary | Free | Mandatory = required by rule.
+Synonym of NOVICE: | Beginner | Expert | Master | Veteran | A novice is new to a skill.
+Synonym of OBSTINATE: | Stubborn | Flexible | Obedient | Gentle | Obstinate = refusing to change.
+Synonym of OMINOUS: | Threatening | Hopeful | Bright | Promising | Ominous = suggesting something bad.
+Synonym of PERILOUS: | Dangerous | Safe | Secure | Easy | Perilous = full of danger.
+Synonym of PLAUSIBLE: | Believable | Absurd | Impossible | False | Plausible = seeming reasonable.
+Synonym of PRECARIOUS: | Unstable | Secure | Firm | Safe | Precarious = likely to fall or fail.
+Synonym of PRUDENCE: | Caution | Rashness | Haste | Folly | Prudence = careful good judgement.
+Synonym of RECTIFY: | Correct | Damage | Spoil | Ignore | Rectify = put right.
+Synonym of RELINQUISH: | Give up | Keep | Seize | Hold | Relinquish = let go of.
+Synonym of RESILIENT: | Tough | Fragile | Weak | Soft | Resilient = recovers quickly.
+Synonym of SCRUTINY: | Close examination | Neglect | Glance | Ignorance | Scrutiny = careful inspection.
+Synonym of SPONTANEOUS: | Unplanned | Rehearsed | Forced | Deliberate | Spontaneous = happening naturally without planning.
+Synonym of SUBSTANTIAL: | Considerable | Minor | Weak | Tiny | Substantial = large in amount.
+Synonym of TEDIOUS: | Boring | Exciting | Short | Lively | Tedious = long and dull.
+Synonym of TENACIOUS: | Persistent | Weak | Lazy | Careless | Tenacious = not giving up easily.
+Synonym of TRANQUIL: | Peaceful | Noisy | Busy | Stormy | Tranquil = calm and quiet.
+Synonym of VERSATILE: | Adaptable | Limited | Rigid | Narrow | Versatile = able to do many things.
+Synonym of VINDICATE: | Clear of blame | Accuse | Punish | Condemn | Vindicate = prove someone right or innocent.
+Synonym of ZEAL: | Enthusiasm | Apathy | Laziness | Fear | Zeal = great energy for a cause.
+Synonym of ADVERSITY: | Hardship | Fortune | Comfort | Success | Adversity = difficult conditions.
+Synonym of COMMENCE: | Begin | End | Halt | Delay | Commence = start.
+Synonym of DISCREET: | Careful in speech | Loud | Careless | Talkative | Discreet = careful not to reveal secrets.
+Synonym of FALLACY: | False belief | Truth | Fact | Proof | A fallacy is a mistaken idea.
+Synonym of GENUINE: | Real | Fake | Copied | False | Genuine = truly what it is said to be.
+Synonym of HAMPER: | Hinder | Help | Assist | Speed up | Hamper = obstruct progress.
+@ english|Antonyms|medium
+Antonym of ABUNDANCE: | Scarcity | Plenty | Wealth | Excess | Abundance = large quantity.
+Antonym of ACCEPT: | Reject | Receive | Admit | Approve | Accept = agree to take.
+Antonym of AFFLUENT: | Poor | Rich | Wealthy | Prosperous | Affluent = wealthy.
+Antonym of AMATEUR: | Professional | Beginner | Learner | Novice | Amateur = not paid, non-professional.
+Antonym of ATTRACT: | Repel | Pull | Draw | Invite | Attract = pull towards.
+Antonym of BOLD: | Timid | Brave | Daring | Fearless | Bold = confident and daring.
+Antonym of CAPTURE: | Release | Seize | Arrest | Catch | Capture = take by force.
+Antonym of CONFIDENT: | Diffident | Sure | Certain | Bold | Diffident = shy, lacking confidence.
+Antonym of CREDIBLE: | Unbelievable | Reliable | Trustworthy | Likely | Credible = believable.
+Antonym of DEFICIT: | Surplus | Loss | Shortage | Debt | Deficit = shortage; surplus = excess.
+Antonym of DILIGENT: | Lazy | Hardworking | Careful | Busy | Diligent = hardworking.
+Antonym of ENCOURAGE: | Discourage | Support | Inspire | Urge | Encourage = give support.
+Antonym of EXPLICIT: | Implicit | Clear | Plain | Direct | Explicit = stated clearly; implicit = implied.
+Antonym of EXTERNAL: | Internal | Outer | Foreign | Outside | External = outside.
+Antonym of FAMOUS: | Unknown | Renowned | Popular | Celebrated | Famous = widely known.
+Antonym of FERTILE: | Barren | Productive | Rich | Fruitful | Fertile = able to produce crops.
+Antonym of FRUGAL: | Extravagant | Thrifty | Careful | Economical | Frugal = careful with money.
+Antonym of GENUINE: | Counterfeit | Real | Authentic | True | Counterfeit = fake.
+Antonym of HARMONY: | Discord | Peace | Agreement | Unity | Harmony = agreement.
+Antonym of IMMENSE: | Minute | Vast | Huge | Giant | Immense = extremely large.
+Antonym of INCREASE: | Decrease | Raise | Grow | Expand | Increase = become larger.
+Antonym of INFERIOR: | Superior | Lower | Weaker | Lesser | Inferior = lower in quality.
+Antonym of LENIENT: | Strict | Mild | Soft | Kind | Lenient = not strict.
+Antonym of LIBERATE: | Enslave | Free | Release | Rescue | Liberate = set free.
+Antonym of MAJORITY: | Minority | Most | Bulk | Mass | Majority = the greater number.
+Antonym of NEGLIGENT: | Careful | Careless | Lazy | Slack | Negligent = failing to take care.
+Antonym of OBEDIENT: | Rebellious | Dutiful | Loyal | Docile | Obedient = willing to obey.
+Antonym of PROFIT: | Loss | Gain | Income | Benefit | Profit = financial gain.
+Antonym of RARE: | Common | Scarce | Unusual | Unique | Rare = not often found.
+Antonym of SHALLOW: | Deep | Thin | Flat | Low | Shallow = not deep.
+Antonym of SINCERE: | Hypocritical | Honest | Frank | Genuine | Sincere = genuine in feeling.
+Antonym of SUPERFICIAL: | Profound | Shallow | Surface | Slight | Superficial = on the surface only.
+Antonym of TIMID: | Bold | Shy | Fearful | Nervous | Timid = shy and nervous.
+Antonym of TRIVIAL: | Significant | Minor | Petty | Small | Trivial = of little importance.
+Antonym of VOLUNTARY: | Compulsory | Willing | Optional | Free | Voluntary = done by choice.
+Antonym of WISDOM: | Folly | Knowledge | Sense | Insight | Folly = lack of good sense.
+Antonym of ZENITH: | Nadir | Peak | Top | Summit | Zenith = highest point; nadir = lowest point.
+Antonym of DYNAMIC: | Static | Active | Lively | Energetic | Dynamic = constantly changing; static = unchanging.
+Antonym of BRAVERY: | Cowardice | Courage | Valour | Boldness | Bravery = courage.
+Antonym of ADMIT: | Deny | Confess | Accept | Allow | Admit = confess to be true.
+@ english|Prepositions|easy
+He was born ___ 2001. | in | on | at | by | "In" with years, months and seasons.
+The exam is ___ Sunday. | on | in | at | by | "On" with days and dates.
+She is afraid ___ dogs. | of | from | with | by | Afraid of something.
+I am interested ___ computer networks. | in | on | at | for | Interested in something.
+He apologised ___ being late. | for | about | of | on | Apologise for something.
+The cat jumped ___ the wall. | over | above | upon of | across of | "Over" for movement from one side to the other above something.
+We will meet ___ noon. | at | in | on | by | "At" with exact times (noon, midnight).
+She is good ___ typing. | at | in | on | with | Good at a skill.
+He congratulated me ___ my success. | on | for | at | with | Congratulate someone on something.
+The officer is responsible ___ the control room. | for | of | to | at | Responsible for a task.
+They have been friends ___ ten years. | for | since | from | by | "For" + period of time.
+The file was sent ___ e-mail. | by | with | from | in | "By" for means of transport or communication.
+He is suffering ___ fever. | from | with | of | by | Suffer from an illness.
+She divided the cake ___ the children. | among | between | within | along | "Among" for more than two; "between" for two.
+The road runs ___ the river. | along | among | between | upon | Along = following the length.
+He depends ___ his parents. | on | of | from | with | Depend on someone.
+The book consists ___ ten chapters. | of | in | with | from | Consist of parts.
+I prefer working ___ the morning. | in | on | at | by | "In the morning/afternoon/evening".
+He was angry ___ me. | with | on | at about | of | Angry with a person; angry about a thing.
+The meeting was postponed ___ next week. | till | since | from | for until | Postponed till (until) a later time.
+She has a strong command ___ English. | of | on | in | over | Command of a language.
+Write ___ ink, not pencil. | in | with | by | on | Write in ink.
+He is junior ___ me. | to | than | from | of | Junior to, senior to, superior to.
+The train left ___ Karachi. | for | to | towards to | at | Leave for a destination.
+He insisted ___ seeing the manager. | on | at | in | for | Insist on doing something.
+@ english|Grammar & tenses|medium
+She ___ in Lahore since 2020. | has lived | lives | lived | is living | Present perfect with "since" for an action continuing to now.
+They ___ football when it started raining. | were playing | played | are playing | have played | Past continuous for an action in progress when another happened.
+I ___ my homework already. | have done | did | do | had do | "Already" usually goes with present perfect.
+He ___ to the office every day. | goes | go | going | is go | Present simple with he/she/it adds -es.
+By next year, she ___ her degree. | will have completed | will complete | completes | has completed | Future perfect for an action completed before a future time.
+If it rains, we ___ at home. | will stay | would stay | stayed | stay will | First conditional: if + present, will + verb.
+If I had known, I ___ you. | would have told | will tell | would tell | had told | Third conditional.
+She has two ___. | sisters-in-law | sister-in-laws | sisters-in-laws | sister-in-law | Pluralise the main noun in compound nouns.
+The police ___ arrived. | have | has | is | was | "Police" is a plural noun.
+Mathematics ___ my favourite subject. | is | are | were | have | Subjects ending in -s (mathematics, physics) are singular.
+One of the cameras ___ not working. | is | are | were | have | "One of" takes a singular verb.
+The news ___ very good today. | is | are | were | have been | "News" is uncountable and singular.
+He is ___ than his brother. | taller | more tall | tallest | most tall | One-syllable adjectives add -er.
+This is the ___ book I have ever read. | most interesting | more interesting | interestingest | interesting | Long adjectives use "most" in the superlative.
+Hardly ___ he left when the phone rang. | had | has | did | was | Hardly + had + subject (inversion).
+No sooner had he arrived ___ the meeting began. | than | then | when | that | "No sooner ... than".
+He works hard ___ he may succeed. | so that | because | although | unless | "So that" shows purpose.
+___ he was tired, he kept working. | Although | Because | Unless | Since then | "Although" shows contrast.
+You must work hard, ___ you will fail. | otherwise | unless | although | because | "Otherwise" = if not.
+Neither Ali nor his friends ___ present. | were | was | is | has | Verb agrees with the nearer subject (friends).
+She asked me ___ I was ready. | whether | that | what | which | Reported yes/no questions use if/whether.
+The man ___ car was stolen called 15. | whose | who | whom | which | "Whose" shows possession.
+This is the officer ___ helped me. | who | whom | whose | which | "Who" for the subject of the clause.
+Let him ___ the report. | write | writes | to write | writing | "Let" is followed by a bare infinitive.
+He is used to ___ late. | working | work | worked | works | "Be used to" + -ing.
+I look forward to ___ from you. | hearing | hear | heard | be hearing | "Look forward to" + -ing.
+He made me ___ the form again. | fill | to fill | filling | filled | "Make someone do".
+There ___ many applicants for this post. | are | is | was | has | "Many applicants" is plural.
+The jury ___ divided in their opinions. | were | was | is | has | A collective noun acting as individuals takes a plural verb.
+I would rather ___ at home. | stay | to stay | staying | stayed | "Would rather" + bare infinitive.
+@ english|Voice & narration|medium
+Passive of "The engineer is fixing the camera.": | The camera is being fixed by the engineer. | The camera was fixed by the engineer. | The camera is fixed by the engineer. | The camera has been fixing by the engineer. | Present continuous passive: is being + past participle.
+Passive of "They had completed the work.": | The work had been completed by them. | The work was completed by them. | The work has been completed by them. | The work had completed by them. | Past perfect passive: had been + past participle.
+Passive of "Do not touch the wire.": | Let the wire not be touched. | The wire is not touched. | The wire was not touched. | Do not the wire be touched. | Negative imperative: Let ... not be + past participle.
+Passive of "Can you solve this?": | Can this be solved by you? | Is this solved by you? | Can this solved by you? | Could this be solve by you? | Modal passive: can be + past participle.
+Active of "The report was submitted by the officer.": | The officer submitted the report. | The officer submits the report. | The officer has submitted the report. | The report submitted the officer. | Past simple active.
+Active of "The thieves will be caught by the police.": | The police will catch the thieves. | The police caught the thieves. | The police would catch the thieves. | The thieves will catch the police. | Future active: will + verb.
+Indirect: He said, "I am going to Multan.": | He said that he was going to Multan. | He said that he is going to Multan. | He said that I was going to Multan. | He says he went to Multan. | Present continuous becomes past continuous.
+Indirect: She said, "I have finished the task.": | She said that she had finished the task. | She said that she has finished the task. | She said that she finished the task already. | She told that she had finish the task. | Present perfect becomes past perfect.
+Indirect: The officer said to me, "Show your CNIC.": | The officer ordered me to show my CNIC. | The officer said me to show my CNIC. | The officer told that I show my CNIC. | The officer ordered me that show your CNIC. | Commands use ordered/told + to-infinitive.
+Indirect: He said to me, "Are you a candidate?": | He asked me if I was a candidate. | He asked me are you a candidate. | He said me if I am a candidate. | He told me was I a candidate. | Yes/no questions: asked + if/whether + statement order.
+Indirect: She said, "I can type fast.": | She said that she could type fast. | She said that she can typed fast. | She said she can type fast yesterday. | She told that she could types fast. | can becomes could.
+Indirect: He said, "We will win.": | He said that they would win. | He said that we will win. | He said that they will won. | He says they would win. | will becomes would; we becomes they.
+Indirect: She said, "Please help me.": | She requested me to help her. | She said please help her. | She ordered me help her. | She requested to help me. | Requests use requested + to-infinitive.
+Indirect: He said, "The earth moves round the sun.": | He said that the earth moves round the sun. | He said that the earth moved round the sun. | He said that the earth had moved round the sun. | He said that the earth was moving round the sun. | Universal truths keep the present tense.
+Passive of "People speak Urdu in Pakistan.": | Urdu is spoken in Pakistan. | Urdu was spoken in Pakistan. | Urdu is speaking in Pakistan. | Urdu has spoken in Pakistan. | Present simple passive; "by people" is usually dropped.
+@ english|Idioms|medium
+"At the eleventh hour" means: | At the last moment | Early morning | At 11 o'clock | Too early | e.g. He submitted the form at the eleventh hour.
+"To let the cat out of the bag" means: | To reveal a secret | To free an animal | To cause trouble | To lose something | e.g. She let the cat out of the bag about the result.
+"A bolt from the blue" means: | A sudden surprise | A bright day | A lightning storm | A planned event | Something completely unexpected.
+"To bite the bullet" means: | To face a difficult situation bravely | To eat quickly | To be shot | To refuse | e.g. He bit the bullet and retook the test.
+"To keep an eye on" means: | To watch carefully | To ignore | To close one's eyes | To blink | e.g. CCTV operators keep an eye on traffic.
+"Red-handed" means: | In the act of doing wrong | Very angry | Wounded | Shy | e.g. The thief was caught red-handed.
+"To pull someone's leg" means: | To joke with someone | To hurt someone | To help someone walk | To insult | Light-hearted teasing.
+"To see eye to eye" means: | To agree fully | To stare | To argue | To be equal in height | e.g. They don't see eye to eye on this.
+"Cost an arm and a leg" means: | Very expensive | Very cheap | Dangerous | Painful | e.g. The new phone cost an arm and a leg.
+"Back to square one" means: | Starting again from the beginning | Winning | Finishing | Going home | After a failure you return to the start.
+"To spill the beans" means: | To reveal secret information | To waste food | To cook | To make a mess | Similar to "let the cat out of the bag".
+"To add fuel to the fire" means: | To make a bad situation worse | To cook food | To calm down | To light a lamp | e.g. His remarks added fuel to the fire.
+"To be on cloud nine" means: | To be extremely happy | To be confused | To be travelling | To be sad | e.g. She was on cloud nine after passing.
+"A white elephant" means: | A costly but useless possession | A rare animal | A big success | A gift of luck | Expensive to keep and of little use.
+"To burn one's boats" means: | To make retreat impossible | To travel by sea | To destroy evidence | To waste money | Committing fully to a course of action.
+"In black and white" means: | In writing | In colour | Unclear | Secretly | e.g. Get the offer in black and white.
+"To face the music" means: | To accept the consequences | To enjoy a concert | To sing | To dance | e.g. He had to face the music for his mistake.
+"A wild goose chase" means: | A useless search | A hunting trip | A fast race | A happy event | Searching for something that can't be found.
+"By hook or by crook" means: | By any means | Honestly only | By fishing | Slowly | e.g. He wanted the job by hook or by crook.
+"To hit the sack" means: | To go to bed | To fight | To start work | To lose | Informal for going to sleep.
+@ english|One-word substitution|medium
+One who looks after a building or museum: | Curator | Janitor only | Visitor | Architect | A curator manages collections in a museum.
+A person who walks on foot: | Pedestrian | Passenger | Pilot | Driver | Pedestrians use footpaths and zebra crossings.
+A place where dead bodies are kept: | Mortuary | Cemetery | Museum | Hospital ward | A mortuary keeps bodies before burial; a cemetery is for burial.
+Government by the people: | Democracy | Monarchy | Autocracy | Theocracy | Democracy = rule by elected representatives.
+Rule by a single person with total power: | Autocracy | Democracy | Oligarchy | Anarchy | Oligarchy = rule by a few.
+A person who gives money for a cause: | Donor | Borrower | Debtor | Miser | A donor gives; a miser hoards money.
+Murder of one's own father: | Patricide | Homicide | Suicide | Genocide | Matricide = murder of one's mother.
+A statement that cannot be challenged: | Indisputable | Debatable | Doubtful | Arguable | Indisputable = beyond doubt.
+A life history of a person written by someone else: | Biography | Autobiography | Memoir only | Diary | Autobiography is written by the person themself.
+One who knows everything: | Omniscient | Omnipotent | Omnipresent | Ignorant | Omnipotent = all-powerful; omnipresent = everywhere.
+Animals that eat only plants: | Herbivores | Carnivores | Omnivores | Insectivores | Carnivores eat meat; omnivores eat both.
+A person who is new to a profession: | Novice | Veteran | Expert | Mentor | A veteran has long experience.
+Fear of heights: | Acrophobia | Claustrophobia | Hydrophobia | Xenophobia | Claustrophobia = fear of closed spaces.
+A speech delivered by one actor alone on stage: | Soliloquy | Dialogue | Chorus | Prologue | e.g. Hamlet's "To be or not to be".
+That which is easily broken: | Brittle | Flexible | Durable | Elastic | Brittle = hard but easily broken.
+@ english|Spelling & usage|easy
+Choose the correctly spelled word: | Receipt | Reciept | Receit | Recipt | "i before e except after c": receipt.
+Choose the correctly spelled word: | Separate | Seperate | Separete | Seperete | Remember "a rat" in sep-a-rate.
+Choose the correctly spelled word: | Conscience | Concience | Conscence | Consience | Con-science.
+Choose the correctly spelled word: | Millennium | Millenium | Milennium | Milenium | Double l, double n.
+Choose the correctly spelled word: | Personnel | Personel | Personnell | Persennel | Personnel = staff; personal = private.
+Choose the correctly spelled word: | Guarantee | Gaurantee | Guarante | Garantee | Gu-ar-an-tee.
+Choose the correctly spelled word: | Colleague | Collegue | Colleage | Coleague | Col-league.
+Choose the correctly spelled word: | Recommend | Recomend | Reccomend | Reccommend | One c, double m.
+Choose the correctly spelled word: | Achievement | Acheivement | Achievment | Acheivment | i before e: achieve.
+Choose the correctly spelled word: | Analysis | Analisys | Anallysis | Analysys | A-na-ly-sis.
+Choose the correct word: The new rule will ___ all employees. | affect | effect | afect | effects | Affect is the verb; effect is usually the noun.
+Choose the correct word: Please ___ the attached file. | see | sea | cee | seee | Homophones: see (look) and sea (ocean).
+Choose the correct word: The officers did ___ duty well. | their | there | they're | thier | Their = belonging to them.
+Choose the correct word: Keep the CNIC in a safe ___. | place | plaice | plase | palace | Place = location.
+Choose the correct word: He gave me good ___. | advice | advise | advices | advise's | Advice is the noun; advise is the verb.
+@ english|Sentence correction|medium
+Choose the correct sentence: | He has been working here for five years. | He is working here since five years. | He has been working here since five years. | He works here for five years. | Present perfect continuous + for + period.
+Choose the correct sentence: | I have a lot of information. | I have many informations. | I have an information. | I have a lot of informations. | "Information" is uncountable.
+Choose the correct sentence: | She is one of the best officers in the team. | She is one of the best officer in the team. | She is one of best officers in team. | She is one the best officers in the team. | "One of the" + plural noun.
+Choose the correct sentence: | Neither of the answers is correct. | Neither of the answers are correct. | Neither of answer is correct. | Neither of the answer are correct. | "Neither of" takes a singular verb.
+Choose the correct sentence: | He did not go to the office yesterday. | He did not went to the office yesterday. | He not went to the office yesterday. | He didn't goes to the office yesterday. | did not + base verb.
+Choose the correct sentence: | Please send me the details. | Please send me the detail's. | Please send to me the details's. | Please sended me the details. | Plural "details" needs no apostrophe.
+Choose the correct sentence: | Each candidate must bring his or her own pen. | Each candidates must bring their pens. | Each candidate must brings his pen. | Each of candidate must bring pen. | "Each" + singular noun and verb.
+Choose the correct sentence: | The furniture in the room is new. | The furnitures in the room are new. | The furniture in the room are new. | The furnitures in the room is new. | "Furniture" is uncountable.
+Choose the correct sentence: | I am looking forward to meeting you. | I am looking forward to meet you. | I look forward to meet you. | I am looking forward meeting you. | "Look forward to" + -ing.
+Choose the correct sentence: | He is senior to me. | He is senior than me. | He is senior from me. | He is more senior than to me. | Latin comparatives (senior, junior, superior) take "to".

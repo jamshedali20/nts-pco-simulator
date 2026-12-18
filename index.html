@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PCO Test Simulator - PSCA Safe City (NTS pattern)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230f4c81%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-size=%2716%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27 font-weight=%27bold%27%3EPCO%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Practice simulator for the NTS test for Police Communication Officer, Punjab Safe City Authority: 120 MCQs, 150 minutes, official subject weightage.">
+<style>
+:root{
+  --bg:#f3f5f9;--card:#fff;--ink:#1c2433;--muted:#5d6779;--line:#dde2ea;
+  --brand:#0f4c81;--brand-2:#e8f0f8;--ok:#1a7f4b;--ok-bg:#e6f4ec;--bad:#b42318;--bad-bg:#fdecea;
+  --mark:#6941c6;--mark-bg:#efe9fb;--warn:#b54708;--radius:10px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+button{font:inherit;cursor:pointer}
+.hidden{display:none!important}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+header.top{background:var(--brand);color:#fff}
+header.top .wrap{display:flex;align-items:center;gap:12px;padding:12px 16px}
+header.top h1{font-size:17px;margin:0;font-weight:600;letter-spacing:.2px}
+header.top .sub{font-size:13px;opacity:.85}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin:14px 0}
+h2{font-size:20px;margin:0 0 10px}
+h3{font-size:16px;margin:16px 0 8px}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);font-size:14px}
+th{color:var(--muted);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.flag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;background:#fff4e5;color:var(--warn);border:1px solid #f7d9b0;white-space:nowrap}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:8px}
+.mode{border:1px solid var(--line);border-radius:var(--radius);padding:14px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.mode h4{margin:0;font-size:16px}
+.mode p{margin:0;font-size:14px;color:var(--muted);flex:1}
+.btn{border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:8px;padding:10px 14px;font-weight:600;min-height:44px}
+.btn.alt{background:#fff;color:var(--brand)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--ink);font-weight:500}
+.btn.mark{background:var(--mark);border-color:var(--mark)}
+.btn.danger{background:var(--bad);border-color:var(--bad)}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=text]{font:inherit;padding:10px;border:1px solid var(--line);border-radius:8px;width:100%;max-width:340px}
+label.toggle{display:flex;gap:8px;align-items:center;font-size:14px}
+.banner{background:var(--brand-2);border:1px solid #c9dbee;border-radius:var(--radius);padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+
+/* exam */
+.exambar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.exambar .wrap{display:flex;align-items:center;gap:10px;padding:8px 16px;flex-wrap:wrap}
+.timer{font:700 20px/1 ui-monospace,SFMono-Regular,Menlo,monospace;padding:6px 10px;border-radius:8px;background:var(--brand-2);color:var(--brand);font-variant-numeric:tabular-nums}
+.timer.low{background:var(--bad-bg);color:var(--bad)}
+.exambar .title{font-weight:600;font-size:15px;flex:1;min-width:140px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:8px 16px;max-width:1100px;margin:0 auto;scrollbar-width:thin}
+.tab{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;white-space:nowrap}
+.tab.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.layout{display:grid;grid-template-columns:1fr 300px;gap:14px;align-items:start}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-bottom:12px}
+.qhead{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--muted);margin-bottom:8px}
+.qtext{font-size:17px;font-weight:600;margin:0 0 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.opt{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:8px;padding:11px 12px;margin:8px 0;cursor:pointer;background:#fff;width:100%;text-align:left;min-height:46px}
+.opt:hover{border-color:#9fb6cf}
+.opt .key{flex:0 0 26px;height:26px;border-radius:50%;border:1px solid #9aa5b5;display:grid;place-items:center;font-size:13px;font-weight:700;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand-2)}
+.opt.sel .key{background:var(--brand);border-color:var(--brand);color:#fff}
+.opt .txt{overflow-wrap:anywhere}
+.qactions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.qactions .spacer{flex:1}
+.nav{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px;position:sticky;top:120px;max-height:calc(100vh - 140px);overflow:auto}
+.nav h4{margin:6px 0;font-size:13px;color:var(--muted);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin-bottom:8px}
+.cell{aspect-ratio:1;border:1px solid var(--line);background:#f6f7f9;border-radius:6px;font-size:12px;font-weight:600;color:var(--muted);padding:0;position:relative}
+.cell.ans{background:var(--ok);border-color:var(--ok);color:#fff}
+.cell.mk{background:var(--mark);border-color:var(--mark);color:#fff}
+.cell.mk.ans::after{content:"";position:absolute;right:2px;bottom:2px;width:6px;height:6px;border-radius:50%;background:#7ee2a8}
+.cell.vis{background:#fff;border-color:#e0a4a0;color:var(--bad)}
+.cell.cur{outline:2px solid var(--ink);outline-offset:1px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:12px;color:var(--muted);margin:8px 0}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:13px;height:13px;border-radius:3px;display:inline-block;border:1px solid var(--line)}
+.counts{font-size:13px;margin:6px 0 10px}
+.fab{display:none}
+@media (max-width:860px){
+  .layout{grid-template-columns:1fr}
+  .nav{position:fixed;inset:auto 0 0 0;top:auto;max-height:70vh;border-radius:14px 14px 0 0;z-index:40;box-shadow:0 -8px 30px rgba(0,0,0,.18);transform:translateY(105%);transition:transform .2s}
+  .nav.open{transform:none}
+  .fab{display:inline-flex}
+  .grid{grid-template-columns:repeat(8,1fr)}
+  .qtext{font-size:16px}
+  .exambar .title{font-size:14px}
+}
+.scrim{position:fixed;inset:0;background:rgba(15,23,42,.45);z-index:30}
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;border-radius:12px;padding:20px;z-index:50;width:min(440px,92vw)}
+
+/* results */
+.score{display:flex;gap:14px;flex-wrap:wrap;align-items:stretch}
+.stat{flex:1;min-width:140px;border:1px solid var(--line);border-radius:var(--radius);padding:12px;background:#fff}
+.stat .v{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
+.stat .l{font-size:13px;color:var(--muted)}
+.pass{color:var(--ok)} .fail{color:var(--bad)}
+.bar{height:8px;background:#edf0f4;border-radius:99px;overflow:hidden;min-width:60px}
+.bar b{display:block;height:100%;background:var(--brand)}
+.rv .opt{cursor:default}
+.rv .opt.right{border-color:var(--ok);background:var(--ok-bg)}
+.rv .opt.right .key{background:var(--ok);border-color:var(--ok);color:#fff}
+.rv .opt.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.rv .opt.wrong .key{background:var(--bad);border-color:var(--bad);color:#fff}
+.expl{background:#f7f9fc;border-left:3px solid var(--brand);padding:8px 12px;border-radius:0 8px 8px 0;font-size:14px;margin-top:8px}
+.tag{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.tag.ok{color:var(--ok);border-color:#a6d9bb}.tag.bad{color:var(--bad);border-color:#f1b3ad}.tag.skip{color:var(--warn);border-color:#f7d9b0}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:24px 16px}
+@media print{.exambar,.tabs,.nav,.fab,.noprint,header.top{display:none!important}.qcard{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div><h1>Police Communication Officer - Test Simulator</h1><div class="sub">Punjab Safe City Authority (PSCA) &middot; NTS computer-based test pattern</div></div></div></header>
+
+<!-- START -->
+<main id="start" class="wrap">
+  <div id="resume" class="banner hidden"></div>
+  <section class="card">
+    <h2>Exam pattern</h2>
+    <p class="muted small" id="patternNote"></p>
+    <table id="patternTable"></table>
+    <p class="small" id="markingNote"></p>
+  </section>
+  <section class="card">
+    <h2>Start a session</h2>
+    <div class="row" style="margin-bottom:10px">
+      <input type="text" id="cname" placeholder="Your name (optional)" maxlength="40" aria-label="Your name">
+      <label class="toggle"><input type="checkbox" id="allOnPage"> Show all questions of a section on one page</label>
+    </div>
+    <div class="modes">
+      <div class="mode"><h4>Real mock exam</h4><p>A fresh random paper every time: 120 questions with the official subject split, a 150-minute timer and auto-submit. Drawn from the whole bank of <span id="bankN"></span> questions; questions you've already seen come later.</p><button class="btn" data-mode="mock">Start mock exam</button></div>
+      <div class="mode"><h4>Instructor Paper A</h4><p>A fixed, balanced paper made to the same pattern. Every topic is covered, and the answer key and explanations are available.</p><div class="row"><button class="btn" data-mode="A">Start Paper A</button><button class="btn ghost" data-key="A">Answer key</button></div></div>
+      <div class="mode"><h4>Instructor Paper B</h4><p>A second fixed paper that doesn't repeat any question from Paper A. Same pattern and timing.</p><div class="row"><button class="btn" data-mode="B">Start Paper B</button><button class="btn ghost" data-key="B">Answer key</button></div></div>
+      <div class="mode"><h4>Fresh paper</h4><p>Only new questions written for this bank. No past-paper items and nothing from Papers A or B, so it tests understanding rather than memory.</p><button class="btn" data-mode="fresh">Start fresh paper</button></div>
+    </div>
+  </section>
+  <section class="card small muted">
+    <b>How it works.</b> Choose an option to answer it. Use <i>Mark for review</i> to flag a question you want to come back to. The question grid shows <span style="color:var(--ok)">answered</span>, <span style="color:var(--mark)">marked</span>, <span style="color:var(--bad)">seen but not answered</span> and not yet seen. Your progress is saved on this device, so a page refresh will not lose your attempt. The timer keeps running.
+  </section>
+</main>
+
+<!-- EXAM -->
+<div id="exam" class="hidden">
+  <div class="exambar"><div class="wrap">
+    <div class="title" id="examTitle"></div>
+    <button class="btn ghost fab" id="openNav" aria-label="Show question grid">Questions</button>
+    <div class="timer" id="timer" aria-live="off">150:00</div>
+    <button class="btn danger" id="submitBtn">Submit</button>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Sections"></nav></div>
+  <div class="wrap">
+    <div class="layout">
+      <div id="qarea"></div>
+      <aside class="nav" id="nav" aria-label="Question navigator">
+        <div class="row" style="justify-content:space-between"><b>Questions</b><button class="btn ghost fab" id="closeNav" style="min-height:34px;padding:4px 10px">Close</button></div>
+        <div class="counts" id="counts"></div>
+        <div class="legend"><span><i style="background:var(--ok)"></i>Answered</span><span><i style="background:var(--mark)"></i>Marked</span><span><i style="background:#fff;border-color:#e0a4a0"></i>Not answered</span><span><i style="background:#f6f7f9"></i>Not visited</span></div>
+        <div id="navGrids"></div>
+        <label class="toggle"><input type="checkbox" id="allOnPage2"> All questions of a section on one page</label>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<!-- RESULT / REVIEW / KEY -->
+<main id="result" class="wrap hidden"></main>
+
+<div id="scrim" class="scrim hidden"></div>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true"></div>
+
+<footer>Unofficial practice tool. The pattern follows NTS's published content weightages for this post (Feb 2026 test). Values marked <span class="flag">assumed - verify</span> are not stated by NTS.</footer>
+
+<script>
+"use strict";
+const $ = s => document.querySelector(s);
+const el = (tag, attrs = {}, ...kids) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (v == null) continue;
+    if (k === "class") n.className = v; else if (k === "text") n.textContent = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v);
+  }
+  for (const c of kids.flat()) if (c != null) n.append(c.nodeType ? c : document.createTextNode(String(c)));
+  return n;
+};
+const KEY = "pco-sim-session-v1", SEEN = "pco-sim-seen-v1";
+let CFG, BANK, BYID, PAPERS, S = null, tick = null;
+
+const MODES = { mock: "Real mock exam", A: "Instructor Paper A", B: "Instructor Paper B", fresh: "Fresh paper" };
+const fmt = s => { s = Math.max(0, Math.round(s)); const m = Math.floor(s / 60), x = s % 60; return `${m}:${String(x).padStart(2, "0")}`; };
+const shuffle = (a, r = Math.random) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const subjName = id => CFG.subjects.find(s => s.id === id).name.replace(/\s*\(.*\)$/, "");
+
+async function load() {
+  const [c, b, p] = await Promise.all(["data/config.json", "data/mcqs.json", "data/papers.json"].map(u => fetch(u, { cache: "no-cache" }).then(r => r.json())));
+  CFG = c; BANK = b; PAPERS = p; BYID = Object.fromEntries(b.map(q => [q.id, q]));
+  renderStart();
+}
+
+/* ---------- start screen ---------- */
+function renderStart() {
+  $("#bankN").textContent = BANK.length.toLocaleString();
+  $("#patternNote").textContent = `Source: ${CFG.pattern_source}.`;
+  const t = $("#patternTable"); t.replaceChildren();
+  t.append(el("tr", {}, el("th", { text: "Subject" }), el("th", { class: "num", text: "Questions" }), el("th", { class: "num", text: "In bank" })));
+  for (const s of CFG.subjects) t.append(el("tr", {}, el("td", { text: s.name }), el("td", { class: "num", text: s.questions }), el("td", { class: "num", text: BANK.filter(q => q.subject === s.id).length })));
+  t.append(el("tr", {}, el("th", { text: `Total: ${CFG.total_questions} MCQs in ${CFG.total_time_minutes} minutes` }), el("th", { class: "num", text: CFG.total_questions }), el("th", { class: "num", text: BANK.length })));
+  const m = CFG.marking;
+  $("#markingNote").replaceChildren(
+    `Marking: ${m.marks_per_question} mark per question (${m.mcq_total_marks} marks), no negative marking `, el("span", { class: "flag", text: "assumed - verify" }),
+    `. Pass mark used here: ${CFG.pass_cutoff_percent}% `, el("span", { class: "flag", text: "assumed - verify" }),
+    `. The ${m.typing_test_marks}-mark typing test is taken separately and isn't simulated here.`);
+  const saved = readSession();
+  const r = $("#resume");
+  if (saved && !saved.submitted && saved.endTs > Date.now()) {
+    r.classList.remove("hidden");
+    r.replaceChildren(el("span", { text: `You have an unfinished ${MODES[saved.mode]} with ${fmt((saved.endTs - Date.now()) / 1000)} left.` }),
+      el("button", { class: "btn", text: "Resume", onclick: () => { S = saved; startExamUI(); } }),
+      el("button", { class: "btn ghost", text: "Discard", onclick: () => { localStorage.removeItem(KEY); r.classList.add("hidden"); } }));
+  } else if (saved && !saved.submitted) { S = saved; submit(true); return; }
+  else r.classList.add("hidden");
+  show("start");
+}
+document.addEventListener("click", e => {
+  const m = e.target.closest("[data-mode]"); if (m) return begin(m.dataset.mode);
+  const k = e.target.closest("[data-key]"); if (k) return renderKey(k.dataset.key);
+});
+
+function pick(mode) {
+  if (mode === "A" || mode === "B") return PAPERS[mode].slice();
+  const exclude = new Set(mode === "fresh" ? [...PAPERS.A, ...PAPERS.B] : []);
+  const seen = new Set(JSON.parse(localStorage.getItem(SEEN) || "[]"));
+  const ids = [];
+  for (const s of CFG.subjects) {
+    let pool = BANK.filter(q => q.subject === s.id && !exclude.has(q.id) && (mode !== "fresh" || q.source_tag.startsWith("authored:")));
+    const unseen = shuffle(pool.filter(q => !seen.has(q.id))), old = shuffle(pool.filter(q => seen.has(q.id)));
+    // spread across topics: round-robin by topic over the unseen-first list
+    const ordered = [...unseen, ...old], byTopic = {};
+    for (const q of ordered) (byTopic[q.topic] ||= []).push(q);
+    const topics = shuffle(Object.keys(byTopic)), chosen = [];
+    while (chosen.length < s.questions && topics.some(t => byTopic[t].length)) {
+      for (const t of topics) { if (chosen.length >= s.questions) break; const q = byTopic[t].shift(); if (q) chosen.push(q); }
+    }
+    ids.push(...shuffle(chosen).map(q => q.id));
+  }
+  return ids;
+}
+
+function begin(mode) {
+  const ids = pick(mode), now = Date.now();
+  S = { mode, ids, answers: {}, marked: {}, visited: {}, cur: 0, startTs: now, endTs: now + CFG.total_time_minutes * 60000,
+        name: $("#cname").value.trim(), allOnPage: $("#allOnPage").checked, submitted: false };
+  save(); startExamUI();
+}
+
+/* ---------- exam ---------- */
+function sectionOf(i) { return BYID[S.ids[i]].subject; }
+function sectionRange(subj) { const idx = S.ids.map((id, i) => [id, i]).filter(([id]) => BYID[id].subject === subj).map(x => x[1]); return [idx[0], idx[idx.length - 1]]; }
+function startExamUI() {
+  show("exam");
+  $("#examTitle").textContent = `${MODES[S.mode]}${S.name ? " - " + S.name : ""}`;
+  $("#allOnPage2").checked = S.allOnPage;
+  renderTabs(); renderQ(); renderNav();
+  clearInterval(tick); tick = setInterval(updateTimer, 1000); updateTimer();
+}
+function updateTimer() {
+  const left = (S.endTs - Date.now()) / 1000, t = $("#timer");
+  t.textContent = fmt(left); t.classList.toggle("low", left <= 300);
+  if (left <= 0) { clearInterval(tick); submit(true); }
+}
+function renderTabs() {
+  const tabs = $("#tabs"); tabs.replaceChildren();
+  const curS = sectionOf(S.cur);
+  for (const s of CFG.subjects) {
+    const [a, b] = sectionRange(s.id); const done = S.ids.slice(a, b + 1).filter(id => S.answers[id] != null).length;
+    tabs.append(el("button", { class: "tab" + (s.id === curS ? " on" : ""), onclick: () => go(a) }, `${subjName(s.id)} ${done}/${b - a + 1}`));
+  }
+}
+function optButton(q, i, k) {
+  const sel = S.answers[q.id] === k;
+  return el("button", { class: "opt" + (sel ? " sel" : ""), role: "radio", "aria-checked": sel ? "true" : "false",
+    onclick: () => { S.answers[q.id] = k; save(); S.allOnPage ? refreshCard(i) : renderQ(); renderNav(); renderTabs(); } },
+    el("span", { class: "key", text: "ABCD"[k] }), el("span", { class: "txt", text: q.options[k] }));
+}
+function qCard(i) {
+  const q = BYID[S.ids[i]];
+  S.visited[q.id] = true;
+  const card = el("article", { class: "qcard", id: "q" + i },
+    el("div", { class: "qhead" }, el("span", { text: `Question ${i + 1} of ${S.ids.length}` }), el("span", { text: subjName(q.subject) + (S.marked[q.id] ? "  ·  marked for review" : "") })),
+    el("p", { class: "qtext", text: q.question }),
+    el("div", { role: "radiogroup" }, q.options.map((_, k) => optButton(q, i, k))));
+  const acts = el("div", { class: "qactions" },
+    el("button", { class: "btn ghost", text: S.marked[q.id] ? "Unmark" : "Mark for review", onclick: () => { S.marked[q.id] = !S.marked[q.id]; save(); S.allOnPage ? refreshCard(i) : renderQ(); renderNav(); } }),
+    el("button", { class: "btn ghost", text: "Clear", onclick: () => { delete S.answers[q.id]; save(); S.allOnPage ? refreshCard(i) : renderQ(); renderNav(); renderTabs(); } }));
+  if (!S.allOnPage) {
+    acts.append(el("span", { class: "spacer" }),
+      el("button", { class: "btn alt", text: "Previous", disabled: i === 0 ? "" : null, onclick: () => go(i - 1) }),
+      el("button", { class: "btn", text: i === S.ids.length - 1 ? "Finish" : "Next", onclick: () => i === S.ids.length - 1 ? confirmSubmit() : go(i + 1) }));
+  }
+  card.append(acts);
+  return card;
+}
+function refreshCard(i) { const old = $("#q" + i); if (old) old.replaceWith(qCard(i)); }
+function renderQ() {
+  const area = $("#qarea"); area.replaceChildren();
+  if (S.allOnPage) {
+    const subj = sectionOf(S.cur), [a, b] = sectionRange(subj);
+    for (let i = a; i <= b; i++) area.append(qCard(i));
+    const nextS = CFG.subjects[CFG.subjects.findIndex(s => s.id === subj) + 1];
+    area.append(el("div", { class: "row", style: "justify-content:flex-end;margin-bottom:20px" },
+      nextS ? el("button", { class: "btn", text: `Next section: ${subjName(nextS.id)}`, onclick: () => go(sectionRange(nextS.id)[0]) })
+            : el("button", { class: "btn danger", text: "Finish and submit", onclick: confirmSubmit })));
+  } else area.append(qCard(S.cur));
+  save();
+}
+function go(i) {
+  const prevS = sectionOf(S.cur); S.cur = Math.max(0, Math.min(S.ids.length - 1, i));
+  if (!S.allOnPage || sectionOf(S.cur) !== prevS) { renderQ(); window.scrollTo({ top: 0 }); }
+  if (S.allOnPage) { const n = $("#q" + S.cur); if (n) n.scrollIntoView({ block: "start", behavior: "smooth" }); }
+  renderTabs(); renderNav(); $("#nav").classList.remove("open"); save();
+}
+function renderNav() {
+  const g = $("#navGrids"); g.replaceChildren();
+  let ans = 0, mk = 0, vis = 0;
+  for (const s of CFG.subjects) {
+    const [a, b] = sectionRange(s.id); g.append(el("h4", { text: `${subjName(s.id)} (${a + 1}-${b + 1})` }));
+    const grid = el("div", { class: "grid" });
+    for (let i = a; i <= b; i++) {
+      const id = S.ids[i], A = S.answers[id] != null, M = !!S.marked[id], V = !!S.visited[id];
+      ans += A; mk += M; vis += V;
+      grid.append(el("button", { class: "cell" + (A ? " ans" : "") + (M ? " mk" : "") + (!A && !M && V ? " vis" : "") + (i === S.cur ? " cur" : ""),
+        "aria-label": `Question ${i + 1}${A ? ", answered" : ""}${M ? ", marked" : ""}`, onclick: () => go(i), text: i + 1 }));
+    }
+    g.append(grid);
+  }
+  $("#counts").textContent = `${ans} answered · ${mk} marked · ${S.ids.length - ans} unanswered`;
+}
+$("#openNav").onclick = () => $("#nav").classList.add("open");
+$("#closeNav").onclick = () => $("#nav").classList.remove("open");
+$("#allOnPage2").onchange = e => { S.allOnPage = e.target.checked; renderQ(); };
+$("#submitBtn").onclick = () => confirmSubmit();
+
+function confirmSubmit() {
+  const ans = S.ids.filter(id => S.answers[id] != null).length, mk = S.ids.filter(id => S.marked[id]).length;
+  modal(el("div", {}, el("h3", { text: "Submit your paper?" }),
+    el("p", { text: `Answered ${ans} of ${S.ids.length}. Unanswered: ${S.ids.length - ans}. Marked for review: ${mk}.` }),
+    el("p", { class: "muted small", text: `Time left: ${fmt((S.endTs - Date.now()) / 1000)}. You can't change answers after submitting.` }),
+    el("div", { class: "row", style: "justify-content:flex-end" },
+      el("button", { class: "btn ghost", text: "Keep working", onclick: closeModal }),
+      el("button", { class: "btn danger", text: "Submit", onclick: () => { closeModal(); submit(false); } }))));
+}
+function modal(content) { $("#modal").replaceChildren(content); $("#modal").classList.remove("hidden"); $("#scrim").classList.remove("hidden"); }
+function closeModal() { $("#modal").classList.add("hidden"); $("#scrim").classList.add("hidden"); }
+$("#scrim").onclick = () => { closeModal(); $("#nav").classList.remove("open"); };
+
+function submit(auto) {
+  clearInterval(tick);
+  S.submitted = true; S.submitTs = Math.min(Date.now(), S.endTs); S.auto = auto;
+  const seen = new Set(JSON.parse(localStorage.getItem(SEEN) || "[]")); S.ids.forEach(id => seen.add(id));
+  localStorage.setItem(SEEN, JSON.stringify([...seen]));
+  save(); renderResult();
+}
+
+/* ---------- results & review ---------- */
+function score() {
+  const per = {}; let right = 0, wrong = 0, skip = 0;
+  for (const s of CFG.subjects) per[s.id] = { n: 0, right: 0, wrong: 0, skip: 0 };
+  for (const id of S.ids) {
+    const q = BYID[id], a = S.answers[id], p = per[q.subject]; p.n++;
+    if (a == null) { p.skip++; skip++; } else if (a === q.correct_index) { p.right++; right++; } else { p.wrong++; wrong++; }
+  }
+  const neg = CFG.marking.negative_marking ? (CFG.marking.negative_per_wrong || 0) : 0;
+  const marks = right * CFG.marking.marks_per_question - wrong * neg;
+  return { per, right, wrong, skip, marks, total: S.ids.length * CFG.marking.marks_per_question };
+}
+function renderResult(filter = "all", subj = "all") {
+  show("result");
+  const R = score(), pct = 100 * R.marks / R.total, pass = pct >= CFG.pass_cutoff_percent;
+  const used = (S.submitTs - S.startTs) / 1000;
+  const box = $("#result"); box.replaceChildren();
+  box.append(el("section", { class: "card" },
+    el("h2", { text: `Result - ${MODES[S.mode]}${S.name ? " - " + S.name : ""}` }),
+    S.auto ? el("p", { class: "muted small", text: "Time ran out, so the paper was submitted automatically." }) : null,
+    el("div", { class: "score" },
+      el("div", { class: "stat" }, el("div", { class: "v", text: `${R.marks} / ${R.total}` }), el("div", { class: "l", text: "MCQ score" })),
+      el("div", { class: "stat" }, el("div", { class: "v", text: `${pct.toFixed(1)}%` }), el("div", { class: "l", text: "Percentage" })),
+      el("div", { class: "stat" }, el("div", { class: "v " + (pass ? "pass" : "fail"), text: pass ? "PASS" : "FAIL" }), el("div", { class: "l" }, `vs ${CFG.pass_cutoff_percent}% cut-off `, el("span", { class: "flag", text: "assumed" }))),
+      el("div", { class: "stat" }, el("div", { class: "v", text: fmt(used) }), el("div", { class: "l", text: `time used of ${CFG.total_time_minutes}:00` }))),
+    el("p", { class: "small muted", text: `Correct ${R.right} · Wrong ${R.wrong} · Unanswered ${R.skip}. No negative marking (assumed). The ${CFG.marking.typing_test_marks}-mark typing test isn't included.` })));
+  const t = el("table", {}, el("tr", {}, ...["Subject", "Qs", "Correct", "Wrong", "Skipped", "Score", ""].map((h, i) => el("th", { class: i && i < 6 ? "num" : "", text: h }))));
+  for (const s of CFG.subjects) {
+    const p = R.per[s.id], sp = p.n ? 100 * p.right / p.n : 0;
+    t.append(el("tr", {}, el("td", { text: subjName(s.id) }), el("td", { class: "num", text: p.n }), el("td", { class: "num", text: p.right }),
+      el("td", { class: "num", text: p.wrong }), el("td", { class: "num", text: p.skip }), el("td", { class: "num", text: `${sp.toFixed(0)}%` }),
+      el("td", {}, el("div", { class: "bar" }, el("b", { style: `width:${sp}%` })))));
+  }
+  box.append(el("section", { class: "card" }, el("h2", { text: "By subject" }), t,
+    el("div", { class: "row noprint", style: "margin-top:14px" },
+      el("button", { class: "btn", text: "New session", onclick: () => { localStorage.removeItem(KEY); S = null; renderStart(); } }),
+      el("button", { class: "btn alt", text: "Retake this paper", onclick: () => begin(S.mode) }),
+      el("button", { class: "btn ghost", text: "Print", onclick: () => print() }))));
+  box.append(reviewList(S.ids, filter, subj, (f, s) => renderResult(f, s)));
+}
+function reviewList(ids, filter, subj, rerender, keyOnly = false) {
+  const sec = el("section", {});
+  if (!keyOnly) {
+    const fb = (v, label) => el("button", { class: "tab" + (filter === v ? " on" : ""), text: label, onclick: () => rerender(v, subj) });
+    const sb = (v, label) => el("button", { class: "tab" + (subj === v ? " on" : ""), text: label, onclick: () => rerender(filter, v) });
+    sec.append(el("h2", { style: "margin-top:20px", text: "Review answers" }),
+      el("div", { class: "row noprint", style: "margin-bottom:6px" }, fb("all", "All"), fb("wrong", "Wrong"), fb("skip", "Unanswered"), fb("marked", "Marked"), fb("right", "Correct")),
+      el("div", { class: "row noprint", style: "margin-bottom:10px" }, sb("all", "All subjects"), ...CFG.subjects.map(s => sb(s.id, subjName(s.id)))));
+  }
+  let shown = 0;
+  ids.forEach((id, i) => {
+    const q = BYID[id], a = keyOnly ? null : S.answers[id];
+    const st = a == null ? "skip" : a === q.correct_index ? "right" : "wrong";
+    if (subj !== "all" && q.subject !== subj) return;
+    if (!keyOnly && filter !== "all" && !(filter === st || (filter === "marked" && S.marked[id]))) return;
+    shown++;
+    const tag = keyOnly ? null : el("span", { class: "tag " + (st === "right" ? "ok" : st === "wrong" ? "bad" : "skip"), text: st === "right" ? "Correct" : st === "wrong" ? "Wrong" : "Unanswered" });
+    sec.append(el("article", { class: "qcard rv" },
+      el("div", { class: "qhead" }, el("span", { text: `Q${i + 1} · ${subjName(q.subject)} · ${q.topic}` }), tag),
+      el("p", { class: "qtext", text: q.question }),
+      q.options.map((o, k) => el("div", { class: "opt" + (k === q.correct_index ? " right" : "") + (k === a && a !== q.correct_index ? " wrong" : "") },
+        el("span", { class: "key", text: "ABCD"[k] }), el("span", { class: "txt", text: o + (k === a ? "  (your answer)" : "") }))),
+      el("div", { class: "expl" }, el("b", { text: `Answer: ${"ABCD"[q.correct_index]}. ` }), q.explanation)));
+  });
+  if (!shown) sec.append(el("p", { class: "muted", text: "No questions match this filter." }));
+  return sec;
+}
+function renderKey(name, subj = "all") {
+  show("result");
+  const box = $("#result"); box.replaceChildren();
+  const sb = v => el("button", { class: "tab" + (subj === v ? " on" : ""), text: v === "all" ? "All subjects" : subjName(v), onclick: () => renderKey(name, v) });
+  box.append(el("section", { class: "card" },
+    el("h2", { text: `Instructor Paper ${name} - answer key with explanations` }),
+    el("p", { class: "muted small", text: `${PAPERS[name].length} questions, in the same order as the paper. Try the paper before reading the key.` }),
+    el("div", { class: "row noprint" }, el("button", { class: "btn", text: "Back", onclick: () => renderStart() }), el("button", { class: "btn alt", text: `Start Paper ${name}`, onclick: () => begin(name) }), el("button", { class: "btn ghost", text: "Print", onclick: () => print() })),
+    el("div", { class: "row noprint", style: "margin-top:10px" }, sb("all"), ...CFG.subjects.map(s => sb(s.id)))));
+  box.append(reviewList(PAPERS[name], "all", subj, null, true));
+  window.scrollTo({ top: 0 });
+}
+
+/* ---------- helpers ---------- */
+function show(id) { for (const s of ["start", "exam", "result"]) $("#" + s).classList.toggle("hidden", s !== id); if (id !== "exam") clearInterval(tick); }
+function save() { if (S) localStorage.setItem(KEY, JSON.stringify(S)); }
+function readSession() { try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; } }
+window.addEventListener("beforeunload", e => { if (S && !S.submitted && !$("#exam").classList.contains("hidden")) { e.preventDefault(); e.returnValue = ""; } });
+
+load().catch(err => { document.body.append(el("p", { class: "wrap", text: "Could not load the question bank: " + err })); });
+</script>
+</body>
+</html>

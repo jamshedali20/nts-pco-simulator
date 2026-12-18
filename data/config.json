@@ -1,0 +1,26 @@
+{
+  "exam": "NTS - Punjab Safe City Authority (PSCA) - Police Communication Officer",
+  "pattern_source": "NTS 'Approved Content Weightages for Police Communication Officer in Punjab Safe City Authority' (ContentWeightagesPSCA 2026.docx, linked from the NTS PSCA Feb 2026 test page)",
+  "total_questions": 120,
+  "total_time_minutes": 150,
+  "subjects": [
+    { "id": "english",  "name": "English (Grammar, Vocabulary, Comprehension)",          "questions": 20, "status": "confirmed" },
+    { "id": "gk",       "name": "General Knowledge (Current Affairs & Pakistan Affairs)", "questions": 10, "status": "confirmed" },
+    { "id": "computer", "name": "Basic Computer Knowledge (MS Office etc.)",              "questions": 30, "status": "confirmed" },
+    { "id": "ai",       "name": "Artificial Intelligence",                                "questions": 10, "status": "confirmed" },
+    { "id": "ds",       "name": "Data Sciences",                                          "questions": 10, "status": "confirmed" },
+    { "id": "it",       "name": "Information Technology",                                 "questions": 40, "status": "confirmed" }
+  ],
+  "distribution_note": "The NTS table prints 20%, 10%, 30%, 10%, 10%, 40% (sum 120) next to '120 MCQs', so each figure is read as a question count. Interpretation - verify.",
+  "marking": {
+    "marks_per_question": 1,
+    "mcq_total_marks": 120,
+    "typing_test_marks": 30,
+    "typing_test_simulated": false,
+    "negative_marking": false,
+    "negative_marking_status": "assumed - verify (not in the NTS document; Testpoint 2026 pattern says 'Negative Marking: No'; NTS recruitment tests normally have none)"
+  },
+  "pass_cutoff_percent": 50,
+  "pass_cutoff_status": "assumed - verify (no qualifying mark published; 50% is the common NTS benchmark)",
+  "applies_to_dec_2026_recruitment": "assumed - verify (weightages were published for the Feb 2026 test; the Dec 2026 ad does not print a new pattern)"
+}

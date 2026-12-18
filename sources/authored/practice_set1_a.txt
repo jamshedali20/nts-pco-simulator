@@ -1,0 +1,116 @@
+# Format: stem | correct | wrong | wrong | wrong | explanation
+@ Information Technology & Networking
+Which component converts AC mains power into the DC voltages a PC uses? | SMPS (power supply unit) | UPS | Heat sink | Chipset | SMPS = Switched-Mode Power Supply; it outputs 3.3V, 5V and 12V DC.
+A series of beeps at startup usually means: | A hardware fault found during POST | A virus attack | The OS is updating | The network is down | Beep codes report POST errors, e.g. faulty RAM.
+CMOS battery on the motherboard keeps: | BIOS settings and the system clock | Files on the hard disk | The RAM contents | The Wi-Fi password | Without it, date/time resets when the PC is unplugged.
+The bus that carries memory locations from the CPU is the: | Address bus | Data bus | Control bus | USB bus | Address bus = where; data bus = what; control bus = read/write signals.
+A 32-bit address bus can address at most: | 4 GB of memory | 2 GB | 16 GB | 64 GB | 2^32 bytes = 4,294,967,296 bytes = 4 GB.
+A quad-core processor has: | Four processing units on one chip | Four CPUs on four boards | Four GB of cache | Four fans | Each core can run its own instruction stream.
+RAID 1 is also called: | Mirroring | Striping | Parity | Spanning | RAID 1 writes the same data to two disks; RAID 0 is striping with no redundancy.
+RAID 5 needs a minimum of: | 3 disks | 1 disk | 2 disks | 6 disks | RAID 5 stripes data with distributed parity across at least 3 disks.
+Storage attached directly to a network and shared as files is: | NAS | SAN | DAS | ROM | NAS = Network Attached Storage (file level); SAN gives block-level storage.
+FAT32 cannot store a single file larger than: | 4 GB | 2 TB | 512 MB | 16 GB | FAT32 file limit is 4 GB minus 1 byte; exFAT removes this limit.
+A program in execution is called a: | Process | Thread | File | Driver | A process may contain several threads sharing its memory.
+Two processes each waiting for a resource held by the other is: | Deadlock | Paging | Thrashing | Spooling | Deadlock conditions: mutual exclusion, hold and wait, no preemption, circular wait.
+Excessive swapping between RAM and disk that slows the system is: | Thrashing | Caching | Booting | Buffering | Thrashing happens when RAM is too small for running programs.
+Sending print jobs to a queue on disk so the CPU can continue is: | Spooling | Paging | Polling | Pipelining | SPOOL = Simultaneous Peripheral Operations On-Line.
+In Linux, the command to list files in a directory is: | ls | dir /w | list | show | ls -l shows details; pwd shows the current directory.
+Linux command to change file permissions: | chmod | chown | cd | mkdir | chmod 755 file gives rwx to owner, r-x to others.
+The Linux superuser account is named: | root | admin | system | guest | sudo runs a single command with root privileges.
+Windows command to check and repair disk errors: | chkdsk | ipconfig | format | tasklist | chkdsk /f fixes file system errors.
+Windows command that verifies and repairs protected system files: | sfc /scannow | diskpart | netstat | arp -a | SFC = System File Checker.
+Windows command that shows the route table: | route print | tracert | getmac | hostname | route print lists destinations, gateways and metrics.
+The four steps of DHCP in order are: | Discover, Offer, Request, Acknowledge | Request, Offer, Accept, Done | Offer, Discover, Ack, Request | Hello, Ack, Data, Close | Remembered as DORA.
+CIDR notation /24 equals subnet mask: | 255.255.255.0 | 255.255.0.0 | 255.255.255.128 | 255.0.0.0 | 24 ones = three octets of 255.
+Number of usable hosts in a /27 subnet: | 30 | 32 | 62 | 14 | 2^5 = 32 addresses minus network and broadcast = 30.
+In IPv6, a double colon (::) is used to: | Replace one run of consecutive zero groups | Mark a port number | Show a broadcast | Separate network and host | It may appear only once in an address.
+SIP, used to set up VoIP calls, normally uses port: | 5060 | 25 | 110 | 3389 | SIP = Session Initiation Protocol; 5061 for SIP over TLS.
+QoS in networking means: | Prioritising important traffic such as voice and video | Quality of Software | Querying a server | Quick operating system | QoS reduces delay and jitter for real-time traffic.
+PoE allows a cable to carry: | Data and electrical power together | Only fibre signals | Only telephone signals | Wireless signals | Power over Ethernet powers IP cameras and access points over one Cat6 cable.
+A network that is used to watch and manage network health 24/7 is a: | NOC (Network Operations Centre) | DMZ | VLAN | WAN | PSCA offers career paths to NOC, network and AI/ML teams.
+Protocol used to stream live video from IP cameras: | RTSP | SMTP | POP3 | DHCP | RTSP = Real Time Streaming Protocol, default port 554.
+H.265 (HEVC) compared with H.264 gives: | About the same quality at roughly half the bitrate | Lower quality always | No compression | Audio only | Saves storage and bandwidth for CCTV recording.
+Device that records video from IP cameras over the network: | NVR | DVR | KVM | UPS | NVR = Network Video Recorder; DVR records from analogue cameras.
+A PTZ camera can: | Pan, tilt and zoom on command | Only record audio | Only take still photos | Work without power | Operators move PTZ cameras to follow an incident.
+ONVIF is a standard that: | Lets IP cameras and recorders from different makers work together | Encrypts e-mail | Compresses images to JPEG | Measures typing speed | Open Network Video Interface Forum.
+Frame rate of a camera is measured in: | Frames per second (fps) | Pixels per inch | Bits per byte | Hertz per pixel | 25-30 fps gives smooth video.
+Resolution 1920 x 1080 is called: | Full HD (1080p) | 4K | HD Ready (720p) | VGA | 4K UHD is 3840 x 2160.
+Total pixels in a 1920 x 1080 image is about: | 2 megapixels | 8 megapixels | 1 megapixel | 4 megapixels | 1920 x 1080 = 2,073,600 pixels.
+GSM is a standard for: | 2G mobile communication | Fibre optics | Bluetooth | Satellite TV | Global System for Mobile communications.
+LTE is commonly marketed as: | 4G | 2G | 3G | 6G | Long Term Evolution.
+Latency of 5G networks can be as low as about: | 1 millisecond | 1 second | 100 milliseconds | 10 seconds | Low latency supports real-time video and IoT.
+Software-defined control of WAN links over internet and MPLS is: | SD-WAN | VLAN | VPN client | DHCP relay | SD-WAN picks the best link per application.
+A decoy system set up to attract and study attackers is a: | Honeypot | Sandbox | Proxy | Firewall | Honeypots record attacker methods safely.
+Running suspicious software in an isolated environment is called: | Sandboxing | Phishing | Spoofing | Patching | The sandbox stops it harming the real system.
+Phishing that targets senior executives is called: | Whaling | Spear phishing of staff | Baiting | Tailgating | Whales = the big targets.
+Redirecting users from a real website to a fake one by poisoning DNS is: | Pharming | Vishing | Tailgating | Sniffing | Users type the right URL but land on a fake site.
+Following an authorised person through a secure door without a badge is: | Tailgating (piggybacking) | Shoulder surfing | Baiting | Spoofing | A physical social engineering attack.
+Faking the sender address of an e-mail or IP packet is: | Spoofing | Sniffing | Hashing | Salting | Sniffing means capturing traffic on a network.
+Adding random data to a password before hashing is called: | Salting | Peppering the CPU | Padding | Encoding | Salts defeat precomputed rainbow-table attacks.
+SHA-256 produces a hash of length: | 256 bits | 128 bits | 512 bytes | 64 bits | MD5 gives 128 bits and is now considered broken.
+A trusted body that issues digital certificates is a: | Certificate Authority (CA) | DNS server | ISP | Domain registrar | CAs underpin PKI and HTTPS.
+Authorised simulated attacks to find weaknesses is: | Penetration testing | Phishing | Cracking | Defacing | Done with written permission by ethical hackers.
+Public list of known security vulnerabilities with IDs is: | CVE | CVV | CPU | CAD | e.g. CVE-2021-44228 (Log4Shell).
+Principle of giving users only the access they need: | Least privilege | Full access | Open policy | Single sign-on | Limits damage if an account is compromised.
+A database key made of two or more columns is a: | Composite key | Foreign key | Super user | Alternate table | e.g. (OrderID, ProductID) together.
+Any column that could serve as the primary key is a: | Candidate key | Foreign key | Composite index | Default key | One candidate key is chosen as the primary key.
+Code that runs automatically when a row is inserted, updated or deleted: | Trigger | View | Cursor | Synonym | Used for audit logs and validation.
+HTTP status code 404 means: | Not Found | Server Error | OK | Forbidden | 200 OK, 403 Forbidden, 500 Internal Server Error.
+HTTP method normally used to send form data to a server: | POST | GET | HEAD | TRACE | GET puts data in the URL; POST sends it in the body.
+A web API style that uses HTTP methods and URLs for resources: | REST | FTP | SMTP | SNMP | REST APIs often exchange JSON.
+CDN stands for: | Content Delivery Network | Central Data Node | Cloud Domain Name | Computer Data Network | CDNs cache content close to users.
+@ Basic Computer & MS Office
+Excel function that returns a custom value when a formula gives an error: | IFERROR | ISBLANK | IFS | ERROR.TYPE | e.g. =IFERROR(VLOOKUP(...),"Not found").
+=INDEX(B1:B10,3) returns: | The third value in B1:B10 | The sum of B1:B10 | The value 3 | The address B3 as text | INDEX + MATCH is a flexible lookup combo.
+=COUNTIFS(A:A,"Lahore",B:B,">50") counts rows where: | Both conditions are true | Either condition is true | Column A is blank | B is less than 50 | COUNTIFS accepts multiple criteria pairs.
+=MID("PAKISTAN",4,3) returns: | IST | KIS | PAK | STA | Starts at character 4 (I) and takes 3 characters.
+=MOD(17,5) returns: | 2 | 3 | 3.4 | 5 | MOD gives the remainder: 17 = 5 x 3 + 2.
+=INT(7.9) returns: | 7 | 8 | 7.9 | 0.9 | INT rounds down to the nearest integer.
+=ABS(-25) returns: | 25 | -25 | 0 | 5 | ABS gives the absolute (positive) value.
+=POWER(2,5) returns: | 32 | 10 | 25 | 7 | Same as =2^5.
+=AVERAGE(10,20,30,40) returns: | 25 | 100 | 20 | 30 | 100 / 4 = 25.
+=DATEDIF(A1,B1,"Y") calculates: | Complete years between two dates | Days in a month | Current date | Day name | Used for age calculation.
+=NETWORKDAYS(start,end) returns: | Working days excluding weekends | All calendar days | Hours worked | Number of weeks | Optional third argument excludes holidays.
+=WEEKDAY(date) returns: | A number for the day of the week | The week number | The month name | The year | By default 1 = Sunday, 7 = Saturday.
+=TEXT(A1,"dd-mmm-yyyy") is used to: | Display a value in a chosen format as text | Count characters | Change font | Sort data | e.g. 18-Dec-2026.
+Excel tool that saves and compares different sets of input values: | Scenario Manager | Goal Seek | AutoSum | Text to Columns | Also under What-If Analysis.
+Paste Special > Transpose is used to: | Switch rows into columns and columns into rows | Paste only formulas | Delete blank rows | Add borders | Ctrl+Alt+V opens Paste Special.
+Giving a cell range a name like "Sales" is called a: | Named range | Pivot | Macro | Theme | Names make formulas readable: =SUM(Sales).
+A recorded set of steps that can be replayed in Excel is a: | Macro | Template | Chart | Slicer | Macros are saved in .xlsm workbooks using VBA.
+Word feature that tags references and builds a list of sources automatically: | Citations & Bibliography | Mail Merge | Watermark | Drop Cap | References tab > Insert Citation.
+@ Artificial Intelligence
+John McCarthy is also known for creating the programming language: | LISP | Python | C | Java | LISP became the main AI language for decades.
+Periods of reduced funding and interest in AI are called: | AI winters | AI summers | AI storms | AI gaps | Major AI winters came in the 1970s and late 1980s.
+The values a neural network learns during training are: | Weights and biases | Labels | Pixels | Hyperlinks | Training adjusts weights to reduce the loss.
+A setting chosen before training, such as learning rate, is a: | Hyperparameter | Parameter learned from data | Label | Feature | Weights are parameters; learning rate is a hyperparameter.
+Optimisation method that updates weights in the direction that reduces loss: | Gradient descent | Binary search | Bubble sort | Hashing | Learning rate controls step size.
+One complete pass of the whole training dataset through the model is: | An epoch | A batch | A neuron | A token | Training usually runs for many epochs.
+The function that measures how wrong a model's predictions are: | Loss function | Activation function | Hash function | Lookup function | e.g. mean squared error, cross-entropy.
+Technique that randomly switches off neurons during training to reduce overfitting: | Dropout | Pooling | Padding | Boosting | Dropout improves generalisation.
+Using a model trained on one task as a starting point for another: | Transfer learning | Reinforcement learning | Clustering | Data entry | Saves data and training time.
+Algorithm that finds the best boundary (hyperplane) separating classes: | Support Vector Machine (SVM) | Apriori | K-Means | PCA | Support vectors are the closest points to the boundary.
+Learning from a small labelled set plus a large unlabelled set is: | Semi-supervised learning | Supervised learning | Reinforcement learning | Rote learning | Useful when labelling is expensive.
+YOLO in computer vision stands for: | You Only Look Once | Your Own Learning Output | Yield Of Linear Optimisation | Year Of Learning Objects | Detects objects in one pass, suitable for live CCTV.
+Using AI to follow a person or vehicle across several cameras is: | Multi-camera tracking (re-identification) | OCR | Data entry | Compression | Helps safe city operators trace movement.
+A large AI model trained on broad data and adapted to many tasks: | Foundation model | Expert system | Decision tree | Spreadsheet model | LLMs like GPT are foundation models.
+Giving an LLM relevant documents from a search step before it answers: | Retrieval-Augmented Generation (RAG) | Reinforcement learning | Data mining | Overfitting | RAG reduces hallucinations by grounding answers.
+AI that can explain the reasons behind its decisions is called: | Explainable AI (XAI) | Narrow AI | Weak AI | Super AI | Important for trust in policing and courts.
+Running AI on a camera or local device instead of a remote server: | Edge AI | Cloud AI | Batch AI | Super AI | Reduces latency and bandwidth use.
+Sound-based AI that detects gunshots or screams in public spaces is: | Audio analytics | OCR | ANPR | Data warehousing | Can alert control rooms automatically.
+@ Data Sciences
+Data recorded with a date or time sequence, like hourly calls to 15, is: | Time-series data | Cross-sectional data | Categorical data | Binary data | Used to find trends and peak hours.
+Data with a true zero, like weight or income, is: | Ratio data | Interval data | Nominal data | Ordinal data | Temperature in Celsius is interval (no true zero).
+If the standard deviation of a dataset is 0, then: | All values are the same | Values are very spread out | The mean is 0 | Data is missing | No variation means SD = 0.
+A correlation coefficient of -1 means: | Perfect negative relationship | No relationship | Perfect positive relationship | Data error | Values range from -1 to +1.
+A distribution with a long tail on the right is: | Positively skewed | Negatively skewed | Symmetric | Uniform | In positive skew, mean > median.
+Middle 50% of data in a box plot lies between: | Q1 and Q3 | Minimum and maximum | Mean and mode | Q2 and Q4 | IQR = Q3 - Q1.
+Probability of getting a head on a fair coin toss is: | 0.5 | 1 | 0.25 | 0 | One favourable outcome out of two.
+Selecting a sample so that every member has an equal chance is: | Simple random sampling | Convenience sampling | Quota sampling | Snowball sampling | Reduces selection bias.
+Dividing a population into groups and sampling from each group is: | Stratified sampling | Random guessing | Cluster deletion | Census | e.g. sampling from each district separately.
+Collecting data about every member of a population is a: | Census | Sample | Survey sample | Pilot | Pakistan held its first digital census in 2023.
+Testing two versions of a web page to see which performs better is: | A/B testing | Unit testing | Regression testing | Load testing | Users are randomly split between versions.
+Chart that shows parts of a whole using nested rectangles: | Treemap | Line chart | Scatter plot | Histogram | Rectangle size shows each part's share.
+Chart best for showing a cumulative effect of positive and negative values: | Waterfall chart | Pie chart | Radar chart | Map | Often used for budget changes.
+Map where areas are shaded by value, e.g. crime rate per district: | Choropleth map | Scatter plot | Gantt chart | Bubble sort | Darker shading = higher value.
+Chart showing project tasks along a timeline: | Gantt chart | Pie chart | Histogram | Box plot | Used in project management.
+Reducing many variables into fewer while keeping most information: | Dimensionality reduction (e.g. PCA) | Data duplication | Encryption | Indexing | PCA = Principal Component Analysis.

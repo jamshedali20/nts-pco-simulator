@@ -1,0 +1,204 @@
+@ Information Technology & Networking
+Hexadecimal 2F equals decimal: | 47 | 32 | 215 | 42 | 2 x 16 + 15 = 47.
+Binary 1001 + 0110 equals: | 1111 | 1001 | 10000 | 1100 | 9 + 6 = 15 = 1111.
+Decimal 100 in hexadecimal is: | 64 | 100 | A0 | 4F | 6 x 16 + 4 = 100.
+Octal 64 equals decimal: | 52 | 64 | 48 | 46 | 6 x 8 + 4 = 52.
+Two's complement is used in computers to represent: | Negative numbers | Colours | Characters | Floating images | Invert all bits and add 1.
+XNOR gate output is 1 when: | Both inputs are the same | Inputs are different | Both inputs are 1 only | Any input is 0 | XNOR is the inverse of XOR.
+A half adder produces: | Sum and carry | Only the sum | Only a borrow | A clock signal | Sum = XOR, Carry = AND.
+A flip-flop stores: | One bit | One byte | One kilobyte | One word | Flip-flops are the building blocks of registers.
+The number of different values that can be stored in 8 bits is: | 256 | 255 | 128 | 512 | 2^8 = 256 (0 to 255).
+Data structure that works on First-In-First-Out (FIFO): | Queue | Stack | Tree | Graph | e.g. print jobs waiting in order.
+Searching a sorted list by repeatedly halving it is: | Binary search | Linear search | Bubble sort | Hashing | Time complexity O(log n).
+Simple sorting method that repeatedly swaps adjacent items: | Bubble sort | Quick sort | Binary search | Merge tree | Bubble sort is O(n^2).
+Linear search on n items takes in the worst case: | n comparisons | log n comparisons | 1 comparison | n^2 comparisons | It checks items one by one.
+A collection of elements of the same type stored in consecutive memory: | Array | Linked list | Tree | Queue only | Accessed by index, usually starting at 0.
+Hierarchical data structure with a root and child nodes: | Tree | Stack | Queue | Array | Folder structures are trees.
+In object-oriented programming, a blueprint for objects is a: | Class | Variable | Loop | Function call | An object is an instance of a class.
+OOP principle of hiding internal data behind methods: | Encapsulation | Inheritance | Compilation | Iteration | The four pillars: encapsulation, abstraction, inheritance, polymorphism.
+OOP principle where a child class reuses features of a parent class: | Inheritance | Encapsulation | Recursion | Iteration | e.g. class Car inherits from Vehicle.
+A function that calls itself is: | Recursive | Iterative only | Static | Virtual | Needs a base case to stop.
+A flowchart symbol shaped like a diamond represents: | A decision | Start/End | Input/Output | A process | Oval = start/end; rectangle = process; parallelogram = input/output.
+Writing program logic in plain English-like steps before coding is: | Pseudocode | Machine code | Bytecode | Object code | Helps plan algorithms.
+SDLC stands for: | Software Development Life Cycle | System Data Link Control | Secure Digital Logic Circuit | Software Design Language Code | Phases: planning, analysis, design, coding, testing, deployment, maintenance.
+Software development model where each phase finishes before the next starts: | Waterfall | Agile | Spiral | Scrum | Agile works in short iterations called sprints.
+In Scrum, a short fixed work period (usually 2-4 weeks) is a: | Sprint | Milestone | Release | Epic | Daily stand-up meetings track progress.
+Testing individual functions or modules separately is: | Unit testing | System testing | Acceptance testing | Beta testing | Integration testing checks modules working together.
+Testing done by real users before final release: | Beta testing | Alpha testing by developers | Unit testing | White-box testing | Alpha testing is done in-house.
+Testing without knowing the internal code: | Black-box testing | White-box testing | Unit testing | Code review | White-box testing checks internal logic.
+Git is a: | Version control system | Database | Web browser | Operating system | GitHub hosts Git repositories online.
+Python is a(n): | Interpreted high-level language | Assembly language | Markup language | Machine language | Created by Guido van Rossum (1991).
+HTML is a: | Markup language | Programming language with loops | Database | Operating system | HTML structures web content with tags.
+The HTML tag for the largest heading is: | <h1> | <h6> | <head> | <title> | Headings go from <h1> (largest) to <h6>.
+The HTML tag used to create a hyperlink: | <a> | <link> | <href> | <url> | e.g. <a href="https://psca.gop.pk">.
+Java programs compile into platform-independent: | Bytecode | Machine code for one CPU | HTML | SQL | Bytecode runs on the Java Virtual Machine (JVM).
+Domain name psca.gop.pk ends with the country code for: | Pakistan | Punjab | Police | Portugal | .pk is Pakistan's ccTLD; .gop.pk is used by Punjab government.
+Fully qualified domain name (FQDN) example: | www.nts.org.pk | 192.168.1.1 | C:\\Windows | admin | FQDN includes hostname and full domain.
+DNS record that maps a domain name to an IPv4 address: | A record | MX record | CNAME record | PTR record | AAAA maps to IPv6.
+DNS record that tells where e-mail for a domain should be delivered: | MX record | A record | TXT record | NS record | MX = Mail Exchanger.
+DNS record that gives an alias of one domain name to another: | CNAME | MX | A | SOA | Canonical Name record.
+A reverse DNS lookup maps: | An IP address to a domain name | A domain to an IP | A MAC to an IP | A port to a service | Uses PTR records.
+Port number used by MySQL databases by default: | 3306 | 1433 | 8080 | 5432 | SQL Server 1433, PostgreSQL 5432.
+Port 8080 is commonly used for: | Alternative HTTP / web proxy | E-mail | DNS | SSH | Often used by test web servers.
+Secure version of IMAP uses port: | 993 | 143 | 110 | 25 | POP3S uses 995; SMTP submission 587.
+LDAP, used for directory services like Active Directory, uses port: | 389 | 3389 | 443 | 21 | LDAPS uses 636.
+Microsoft's directory service that manages users and computers in a domain: | Active Directory | Excel | Outlook | OneDrive | Uses domain controllers.
+Protocol used by Windows for file and printer sharing: | SMB | SMTP | SNMP | SIP | SMB uses port 445.
+ARP table can be viewed in Windows with: | arp -a | ipconfig /arp | netstat -r | getmac -a | Shows IP to MAC mappings.
+Command that tests both path and packet loss at each hop in Windows: | pathping | ping | hostname | ver | pathping combines ping and tracert.
+Windows command that shows the computer's Windows version: | winver (or ver) | ipconfig | regedit | msconfig | winver opens a dialog; ver prints it in cmd.
+Windows tool for selecting startup programs and boot options: | msconfig | regedit | mspaint | notepad | System Configuration utility.
+Windows tool to view system events, errors and logs: | Event Viewer | Task Scheduler | Paint | Disk Management | Run eventvwr.msc.
+Windows command that shows running tasks in Command Prompt: | tasklist | taskkill | netstat | ping | taskkill ends a process by name or PID.
+The 4-layer TCP/IP model's top layer is the: | Application layer | Transport layer | Internet layer | Network access layer | It merges OSI's top three layers.
+Device that works at OSI Layer 3 and also switches at wire speed: | Layer 3 switch | Hub | Repeater | Patch panel | Routes between VLANs inside a LAN.
+Panel where many network cables end for neat connection to switches: | Patch panel | Motherboard | Breadboard | Switchboard of a PC | Found in network racks.
+Standard network rack equipment height unit "1U" equals: | 1.75 inches | 1 inch | 1 foot | 10 cm | A 42U rack holds 42 units.
+Wiring standards for RJ-45 straight-through cables are: | T568A and T568B | Cat3 and Cat4 | RS-232 and RS-485 | HDMI and VGA | Same standard both ends = straight; A on one end and B on other = crossover.
+Device that tests fibre optic cables and finds breaks: | OTDR | Multimeter only | Crimper | Punch-down tool | Optical Time-Domain Reflectometer.
+Tool used to attach RJ-45 connectors to UTP cable: | Crimping tool | Soldering iron | Screwdriver | OTDR | Punch-down tools terminate cable on patch panels.
+Wireless technology used to link two buildings over a clear line of sight: | Point-to-point radio link | Bluetooth | NFC | Infrared remote | Common for connecting remote camera sites.
+Signal strength in Wi-Fi is commonly measured in: | dBm | GHz | Mbps | Ohms | -50 dBm is strong; -90 dBm is very weak.
+SIM card technology built into a device instead of a removable card: | eSIM | microSD | NFC tag | RFID card | Supported by many new phones.
+RFID technology is used in: | M-Tag toll payments and stock tracking | Printing | Sound recording | Typing | Radio Frequency Identification.
+GPS determines location using signals from: | Satellites | Mobile towers only | Wi-Fi only | Radio stations | Needs at least four satellites for a 3D fix.
+Public cloud provider owned by Amazon: | AWS | Azure | GCP | Oracle Cloud | Azure is Microsoft's; GCP is Google's.
+Cloud model mixing private and public clouds: | Hybrid cloud | Community cloud | Personal cloud | Edge cloud | Sensitive data can stay private.
+Running code without managing servers, billed per execution: | Serverless computing (e.g. AWS Lambda) | Mainframe | Bare-metal hosting | Colocation | Also called Function as a Service (FaaS).
+Lightweight packaging of an application with its libraries, e.g. Docker: | Container | Virtual machine | ZIP file | Partition | Containers share the host OS kernel.
+Platform that manages and scales containers: | Kubernetes | Excel | Photoshop | WordPress | Often written K8s.
+A copy of a VM's state at a point in time: | Snapshot | Cookie | Partition | Thumbnail | Allows rollback after a failed update.
+Recovery Point Objective (RPO) is: | Maximum data loss allowed, measured in time | Time to buy new servers | Number of backups | Speed of the internet | RTO is the maximum downtime allowed.
+The 3-2-1 backup rule means: | 3 copies, 2 different media, 1 copy off-site | 3 servers, 2 users, 1 password | 3 days, 2 weeks, 1 month | 3 files per folder | A widely used backup practice.
+Backup that copies only data changed since the last full backup: | Differential backup | Incremental backup since any backup | Full backup | Mirror only | Incremental copies changes since the last backup of any type.
+Blockchain is best described as: | A distributed, tamper-resistant ledger | A type of RAM | A video codec | A firewall rule | Each block links to the previous block by its hash.
+Bitcoin was introduced in 2009 by: | Satoshi Nakamoto (pseudonym) | Elon Musk | Bill Gates | Vitalik Buterin | Ethereum was proposed by Vitalik Buterin.
+Technology that overlays digital information on the real world, e.g. through a phone camera: | Augmented Reality (AR) | Virtual Reality (VR) | OCR | NAS | VR fully replaces the real view.
+A virtual model of a real city or system updated with live data is a: | Digital twin | Deepfake | Botnet | Honeypot | Used to plan traffic and emergency response.
+Quantum computers use: | Qubits that can be in superposition | Vacuum tubes | Only binary punch cards | Optical discs | Superposition and entanglement are key ideas.
+Malware that stays dormant until a date or condition triggers it: | Logic bomb | Adware | Cookie | Patch | e.g. deletes files on a set date.
+Hidden way of bypassing normal login to access a system: | Backdoor | Firewall | Gateway | Proxy | Often left by malware or careless developers.
+Malware that uses a computer's power to mine cryptocurrency secretly: | Cryptojacking | Ransomware | Adware | Phishing | Signs: high CPU use and heat.
+Security model that trusts no user or device by default, even inside the network: | Zero Trust | Open trust | Perimeter only | Guest mode | "Never trust, always verify."
+SIEM tools are used to: | Collect and analyse security logs in one place | Edit photos | Design slides | Speed up Wi-Fi | Security Information and Event Management; used in SOCs.
+Team that monitors and responds to cyber threats 24/7: | SOC (Security Operations Centre) | HR department | Help desk only | Print room | PSCA also runs operations centres around the clock.
+CAPTCHA is used on websites to: | Tell humans apart from bots | Speed up pages | Store passwords | Translate text | Completely Automated Public Turing test to tell Computers and Humans Apart.
+OTP stands for: | One-Time Password | Open Transfer Protocol | Online Text Page | Optical Transmission Port | Usually sent by SMS or generated by an app.
+Biometric attendance systems verify identity using: | Fingerprint or face | Username only | Barcode only | Wi-Fi signal | NTS also uses biometric verification at test centres.
+SQL constraint that prevents NULL values in a column: | NOT NULL | UNIQUE | DEFAULT | CHECK | UNIQUE prevents duplicate values.
+SQL JOIN that returns all rows of the left table plus matching rows from the right: | LEFT JOIN | INNER JOIN | CROSS JOIN | SELF JOIN | Non-matching right columns show NULL.
+In SQL, SELECT * FROM staff means: | Select all columns from table staff | Delete staff | Count staff | Create table staff | * means all columns.
+A relation is in First Normal Form (1NF) when: | Each cell holds a single (atomic) value | It has no primary key | It has a foreign key | Every column is numeric | 2NF removes partial dependency; 3NF removes transitive dependency.
+@ Basic Computer & MS Office
+Excel function that checks several conditions in order and returns the first true result: | IFS | IFERROR | SWITCHX | CHOOSE | e.g. =IFS(A1>=80,"A",A1>=60,"B",TRUE,"C").
+=OR(A1>90,B1>90) returns TRUE when: | At least one condition is true | Both conditions are true only | Neither is true | A1 equals B1 | AND needs all conditions true.
+=SUMPRODUCT(A1:A3,B1:B3) returns: | Sum of A1*B1 + A2*B2 + A3*B3 | Product of all values | Sum of A1:A3 only | Count of cells | Useful for weighted totals.
+=SMALL(A1:A10,1) returns: | The smallest value | The first cell | The second smallest | The count | Same as MIN when k = 1.
+=COUNTIF(A1:A10,"Lahore") counts: | Cells exactly equal to "Lahore" | All non-empty cells | Cells containing numbers | Blank cells | Criteria are not case-sensitive.
+=REPT("*",5) returns: | ***** | *5 | 5* | An error | REPT repeats text a given number of times.
+=RIGHT("PUNJAB",2) returns: | AB | PU | JA | B | Takes characters from the end.
+=LOWER("NTS") returns: | nts | NTS | Nts | nTS | Converts all letters to lowercase.
+=VALUE("125") returns: | The number 125 | The text "125" | An error | 0 | Converts text that looks like a number into a number.
+=CONCAT("PSCA","-","2026") returns: | PSCA-2026 | PSCA 2026 | PSCA2026- | An error | Same as ="PSCA"&"-"&"2026".
+=EDATE("1-Jan-2026",3) returns: | 1-Apr-2026 | 4-Jan-2026 | 1-Mar-2026 | 3-Jan-2026 | Adds whole months to a date.
+=DAY("25-Dec-2026") returns: | 25 | 12 | 2026 | Friday | DAY returns the day of the month.
+=SQRT(81) returns: | 9 | 81 | 40.5 | 3 | Square root.
+=MAX(4,9,2)-MIN(4,9,2) returns: | 7 | 9 | 2 | 15 | 9 - 2 = 7.
+=CHOOSE(2,"Red","Green","Blue") returns: | Green | Red | Blue | 2 | CHOOSE picks the item at the given position.
+=PMT(rate,nper,pv) calculates: | The periodic payment of a loan | The present date | The percentage | The number of months | e.g. monthly instalment of a car loan.
+=UNIQUE(A2:A100) in Excel 365 returns: | A list with duplicates removed | The first value only | A count | Random values | A dynamic array function.
+=SORT(A2:A20) in Excel 365: | Returns the range sorted, without changing the original data | Deletes data | Filters blanks only | Sorts the sheet tabs | Dynamic array result spills down.
+=FILTER(A2:C50,B2:B50="Lahore") returns: | Only the rows where column B is Lahore | A count of Lahore | The first Lahore row only | An error always | Excel 365 dynamic array function.
+Error #NULL! appears when: | Two ranges that do not intersect are referenced with a space | A value is not found | A name is wrong | A number is too big | The space is the intersection operator.
+In Excel, Ctrl + Shift + % applies: | Percentage format | Currency format | General format | Scientific format | 0.25 shows as 25%.
+In Excel, Ctrl + 0 (zero): | Hides the selected columns | Hides rows | Inserts zero | Resets zoom | Ctrl + 9 hides rows.
+In Excel, Shift + Space selects: | The entire row | The entire column | The whole sheet | Nothing | Ctrl + Space selects the column.
+In Excel, Ctrl + A pressed twice in a data region: | Selects the whole worksheet | Selects one cell | Sorts data | Opens AutoSum | First press selects the current region.
+In Excel, Shift + F2: | Inserts or edits a note/comment | Saves as | Renames the sheet | Opens Help | F2 edits the cell itself.
+In Excel, Ctrl + F3: | Opens Name Manager | Inserts a function | Opens Find | Closes the workbook | Used to manage named ranges.
+In Excel, Shift + F3: | Opens the Insert Function dialog | Changes case | Inserts a chart | Hides rows | Same as clicking fx.
+In Excel, Ctrl + 5: | Applies strikethrough | Sets 1.5 spacing | Zooms 50% | Inserts 5 rows | In Word, Ctrl + 5 sets 1.5 line spacing instead.
+In Excel, Alt + H + O + I: | AutoFits column width | Inserts a row | Opens Help | Saves the file | Double-clicking the column border also AutoFits.
+Excel feature that groups rows so they can be collapsed and expanded: | Group / Outline | Merge cells | Wrap text | Freeze panes | Data tab > Group.
+Excel feature that combines data from several sheets into one summary: | Consolidate | Flash Fill | Subtotal | Hyperlink | Data tab > Consolidate.
+Excel view that shows where pages will break when printed: | Page Break Preview | Normal | Custom Views | Full Screen | View tab > Page Break Preview.
+Excel feature that lets you watch values of selected cells from any sheet: | Watch Window | Freeze Panes | Split | Zoom | Formulas tab > Watch Window.
+Excel tool to step through a formula's calculation: | Evaluate Formula | Goal Seek | Spell Check | Flash Fill | Formulas tab > Evaluate Formula.
+Chart in Excel that combines columns and a line in one chart: | Combo chart | Pie of pie | Doughnut | Radar | Useful for values and percentages together.
+In Word, Ctrl + Q: | Removes paragraph formatting | Quits Word | Inserts a quote | Opens Quick Parts | Ctrl + Space removes character formatting.
+In Word, Ctrl + T: | Creates a hanging indent | Inserts a table | Inserts a text box | Opens the Thesaurus | Ctrl + Shift + T removes it.
+In Word, Ctrl + Shift + N: | Applies the Normal style | Opens a new document | Inserts a footnote | Numbers the list | Removes heading styles.
+In Word, Ctrl + Backspace: | Deletes the previous word | Deletes the line | Undoes | Deletes the page | Ctrl + Delete removes the next word.
+In Word, Alt + Ctrl + D: | Inserts an endnote | Inserts the date | Opens Draft view | Duplicates text | Ctrl + Alt + F inserts a footnote.
+In Word, Alt + F9: | Shows or hides field codes | Saves the file | Inserts a field | Updates spelling | F9 updates the selected field (e.g. table of contents).
+In Word, F8: | Turns on extend selection mode | Opens spelling | Saves as | Starts a macro | Pressing F8 repeatedly selects word, sentence, paragraph.
+Word option that stops a single line of a paragraph appearing alone at the top or bottom of a page: | Widow/Orphan control | Keep lines together | Hyphenation | Line numbers | Paragraph dialog > Line and Page Breaks.
+Word feature that marks a location so you can jump to it later: | Bookmark | Comment | Footnote | Watermark | Insert > Bookmark; works with hyperlinks.
+Word feature that compares two versions and shows differences: | Compare (Review tab) | Mail Merge | Word Count | Translate | Results appear as tracked changes.
+Word option that makes a document read-only and tells readers it is complete: | Mark as Final | Track Changes | Inspect Document | Compress Pictures | File > Info > Protect Document.
+Word feature that adds numbered labels like "Figure 1" under pictures: | Insert Caption | Footnote | Drop cap | Bookmark | References tab > Insert Caption.
+In PowerPoint, Alt + F5: | Starts the show in Presenter View | Inserts a slide | Ends the show | Opens Help | Presenter View shows notes and next slide to the presenter.
+In PowerPoint, Ctrl + G: | Groups the selected objects | Opens Go To | Inserts a graph | Changes grid | Ctrl + Shift + G ungroups.
+PowerPoint transition that smoothly animates objects between two similar slides: | Morph | Fade | Push | Wipe | Available in PowerPoint 2019 / 365.
+@ Artificial Intelligence
+The Chinese Room argument against strong AI was proposed by: | John Searle | Alan Turing | Marvin Minsky | Geoffrey Hinton | It argues symbol manipulation is not understanding.
+ELIZA (1966), an early chatbot that imitated a therapist, was created by: | Joseph Weizenbaum | Alan Turing | John McCarthy | Elon Musk | It used simple pattern matching.
+The perceptron, an early neural network model, was introduced by: | Frank Rosenblatt (1958) | Charles Babbage | Ada Lovelace | Steve Jobs | A single-layer network for binary classification.
+The 2024 Nobel Prize in Physics was given for foundational work on neural networks to Geoffrey Hinton and: | John Hopfield | Yann LeCun | Andrew Ng | Sam Altman | Hopfield networks and Boltzmann machines.
+OpenAI's AI that generates video from text prompts: | Sora | DALL-E | Whisper | Codex | DALL-E makes images; Whisper does speech recognition.
+Activation function that outputs values between 0 and 1, used for probability: | Sigmoid | ReLU | Linear | Step-down | Softmax extends this to many classes.
+Activation function that gives probabilities across many classes summing to 1: | Softmax | ReLU | Tanh | Linear | Used in the output layer of classifiers.
+The "attention mechanism" in transformers lets a model: | Focus on the most relevant parts of the input | Cool the GPU | Store files | Encrypt data | Introduced in the 2017 paper "Attention Is All You Need".
+Increasing the size and variety of training images by flipping or rotating them is: | Data augmentation | Data deletion | Data mining | Data masking | Helps reduce overfitting in vision models.
+Splitting data into training, validation and test sets: the validation set is used to: | Tune hyperparameters | Train weights | Deploy the model | Store backups | The test set is kept for the final evaluation.
+Model error from wrong assumptions that makes it too simple is called: | High bias | High variance | Low bias | Overfitting | High variance means overfitting.
+An AI model that learns only from data labelled "normal" to flag anything different is used for: | Anomaly/intrusion detection | Translation | Image generation | Typing | Common in network security.
+Teaching an LLM using human ratings of its answers is called: | RLHF (Reinforcement Learning from Human Feedback) | OCR | ETL | CNN | Used to make chatbots helpful and safe.
+Prompting an AI with a few examples in the prompt is: | Few-shot prompting | Zero-day prompting | Overfitting | Fine-tuning weights | Zero-shot means no examples.
+Breaking an image into regions of each object class pixel by pixel is: | Image segmentation | Image compression | OCR | Thumbnailing | Used in self-driving cars and medical imaging.
+Estimating the positions of a person's joints from video is: | Pose estimation | OCR | Speech synthesis | Translation | Can help detect fights or falls in CCTV.
+Counting people in a crowd from CCTV and warning of overcrowding is: | Crowd density analysis | Data entry | Phishing | Compression | A common safe city video analytics use.
+Detecting a vehicle driving the wrong way or jumping a red signal from cameras supports: | Automated traffic violation detection (e-challan) | Data mining only | Printing | Spell checking | Linked to ANPR for issuing e-challans.
+Matching a voice recording to a known speaker is: | Speaker recognition | Speech synthesis | OCR | Sentiment analysis | Different from speech recognition (what is said).
+Automatically turning a long report into a short version uses: | Text summarisation (NLP) | OCR | Image segmentation | Clustering | Can be extractive or abstractive.
+Identifying names of people, places and organisations in text is: | Named Entity Recognition (NER) | Tokenising only | Spell check | Translation | e.g. finding names and locations in FIR text.
+A technology that converts handwritten FIR pages into editable text is: | OCR / handwriting recognition | ANPR | GAN | Drone mapping | Handwriting recognition is a harder OCR task.
+Pakistan's National Artificial Intelligence Policy was approved by the federal cabinet in: | 2025 | 2018 | 2010 | 2022 | Approved in mid-2025 under the Ministry of IT & Telecom. [verify]
+Teaching robots or AI by having them copy human demonstrations is: | Imitation learning | Unsupervised clustering | Data cleaning | Overfitting | Also called learning from demonstration.
+AI law that classifies AI systems by risk level, adopted by the European Union in 2024: | EU AI Act | GDPR | PECA | HIPAA | Bans some uses such as social scoring.
+A key risk of using AI face recognition on crowds is: | Misidentifying innocent people and invading privacy | Faster networks | Cheaper cameras | Better lighting | Human review of matches is important.
+Model that learns to remove noise step by step to create images, as in Stable Diffusion: | Diffusion model | Decision tree | Linear regression | Apriori | Diffusion models replaced GANs for many image tasks.
+Robot that works alongside humans safely is called a: | Cobot (collaborative robot) | Botnet | Chatbot | Spybot | Used in factories and warehouses.
+Hardware chip designed by Google specially for machine learning: | TPU | CPU | PSU | NIC | TPU = Tensor Processing Unit.
+AI program that writes or completes computer code, such as GitHub Copilot, is an: | AI coding assistant | Antivirus | Compiler only | Database | It suggests code as you type.
+@ Data Sciences
+Data that has been scaled so that it has mean 0 and standard deviation 1 is: | Standardised (z-score scaled) | Min-max normalised | Encrypted | Aggregated | Different from min-max scaling (0 to 1).
+In statistics, the "weighted mean" gives: | More importance to some values than others | Equal importance to all values | Only the middle value | Only the largest value | e.g. CGPA weighted by credit hours.
+Mean of the first five natural numbers is: | 3 | 2.5 | 5 | 15 | (1+2+3+4+5)/5 = 3.
+If every value in a dataset is increased by 10, the standard deviation: | Stays the same | Increases by 10 | Doubles | Becomes zero | Adding a constant shifts data but not spread.
+Probability of rolling a 6 on a fair die is: | 1/6 | 1/2 | 1/3 | 6 | One outcome out of six.
+Two events that cannot happen at the same time are: | Mutually exclusive | Independent | Dependent | Random | e.g. a coin landing heads and tails at once.
+A bell curve that is tall and narrow has: | Low standard deviation | High standard deviation | No mean | Negative values only | Values cluster close to the mean.
+Statistical method that models the relationship between a dependent and independent variable: | Regression analysis | Data entry | Sorting | Encryption | e.g. predicting call volume from temperature.
+R-squared in regression shows: | How much of the variation the model explains | The error count | Sample size | The p-value | Ranges from 0 to 1; closer to 1 is better.
+Survey bias where people answer what sounds good rather than the truth: | Response (social desirability) bias | Sampling error | Outlier | Rounding error | Affects questionnaires.
+Choosing only easily available people for a survey is: | Convenience sampling | Random sampling | Stratified sampling | Systematic sampling | Quick but often biased.
+Selecting every 10th person from a list is: | Systematic sampling | Simple random sampling | Cluster sampling | Quota sampling | Uses a fixed interval.
+A data table with many columns per record (e.g. 500 features) is called: | High-dimensional data | Small data | Metadata | Time data | Can suffer from the "curse of dimensionality".
+Data that is collected continuously from sensors and processed as it arrives: | Streaming (real-time) data | Batch data | Archived data | Static data | e.g. live CCTV feeds and GPS of patrol vehicles.
+Processing large amounts of stored data in one go, e.g. nightly reports: | Batch processing | Stream processing | Real-time processing | Edge processing | Kafka is used for streaming; batch jobs run on schedules.
+Apache Kafka is used for: | Handling real-time data streams | Editing photos | Writing documents | Designing slides | A distributed event-streaming platform.
+NoSQL database type that stores data as nodes and relationships, useful for criminal networks: | Graph database (e.g. Neo4j) | Spreadsheet | Flat file | Key-value cache | Shows links between people, phones and places.
+Measure of how "peaked" or heavy-tailed a distribution is: | Kurtosis | Skewness | Mean | Range | Skewness measures lack of symmetry instead.
+In Excel, a quick way to see the sum, count and average of selected cells is the: | Status bar | Title bar | Formula bar | Name box | Right-click the status bar to choose stats.
+Visual that shows the flow of quantities between stages, e.g. calls received -> attended -> resolved: | Sankey / funnel chart | Pie chart | Scatter plot | Box plot | Funnel charts show drop-off at each stage.
+Chart that plots several variables on axes starting from the same centre: | Radar (spider) chart | Gantt chart | Histogram | Line chart | Good for comparing skill profiles.
+Chart that shows three variables using x, y and dot size: | Bubble chart | Pie chart | Bar chart | Area chart | Bubble size is the third value.
+Showing crime incidents as points on a map is: | Geospatial (GIS) visualisation | Pie chart | Word cloud | Gantt chart | GIS = Geographic Information System.
+Picture where the most frequent words appear largest: | Word cloud | Heat map | Histogram | Treemap | Used for quick text analysis.
+Plotting the same data in many small charts side by side is called: | Small multiples | Sparkline only | Infographic | Pivot table | Makes comparisons across groups easy.
+Data that is incorrect because it was typed wrongly, e.g. age 250, is a: | Data entry error | Valid outlier | Metadata | Sample | Validation rules help prevent it.
+Removing columns that do not help a model is: | Feature selection | Feature creation | Data augmentation | Encryption | Simplifies models and reduces overfitting.
+Creating new useful columns from existing data, e.g. "hour of day" from a timestamp: | Feature engineering | Data deletion | Sampling | Encryption | Often improves model accuracy.
+Pakistan's 2023 census was the country's first: | Digital census | Paper census | Census ever | Housing survey | Conducted by the Pakistan Bureau of Statistics (PBS).
+Pakistan's official body for national statistics: | Pakistan Bureau of Statistics (PBS) | NADRA | PTA | SECP | Conducts the census and labour force surveys.
