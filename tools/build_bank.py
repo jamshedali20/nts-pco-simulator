@@ -94,7 +94,11 @@ def topic_for(subject, text):
 
 def load_authored():
     items, skipped = [], Counter()
-    for fn in sorted(glob.glob(os.path.join(ROOT, "sources", "authored", "*.txt"))):
+    # batchN_* files are later additions: load them after the original files so that,
+    # on a near-duplicate, the older question is kept and the bank stays stable.
+    files = glob.glob(os.path.join(ROOT, "sources", "authored", "*.txt"))
+    order = lambda f: (re.match(r"batch(\d+)_", os.path.basename(f)) and int(re.match(r"batch(\d+)_", os.path.basename(f)).group(1)) or 0, f)
+    for fn in sorted(files, key=order):
         tag = "authored:" + os.path.basename(fn)
         subject = topic = None; diff = "medium"
         for line in open(fn, encoding="utf-8"):

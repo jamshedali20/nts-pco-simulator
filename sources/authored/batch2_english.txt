@@ -1,0 +1,144 @@
+# Batch 2 - English (written for this bank)
+@ english|Synonyms|medium
+Synonym of AMELIORATE: | Improve | Worsen | Ignore | Delay | To ameliorate is to make a bad situation better.
+Synonym of CANDID: | Frank | Secretive | Rude | Shy | Candid means honest and direct in speech.
+Synonym of DILIGENT: | Hardworking | Lazy | Careless | Clever | A diligent person works with steady care and effort.
+Synonym of EPHEMERAL: | Short-lived | Permanent | Ancient | Heavy | Ephemeral things last only a very short time.
+Synonym of FEASIBLE: | Practicable | Impossible | Costly | Hidden | Feasible means possible and practical to do.
+Synonym of GREGARIOUS: | Sociable | Lonely | Angry | Greedy | A gregarious person enjoys the company of others.
+Synonym of IMPETUOUS: | Rash | Careful | Patient | Slow | Impetuous means acting quickly without thinking.
+Synonym of LUCID: | Clear | Confusing | Lucky | Dark | Lucid writing or speech is clear and easy to understand.
+Synonym of METICULOUS: | Very careful | Careless | Quick | Noisy | Meticulous means paying great attention to detail.
+Synonym of NOVICE: | Beginner | Expert | Writer | Leader | A novice is someone new to an activity.
+Synonym of OBSOLETE: | Outdated | Modern | Useful | Rare | Obsolete means no longer used because something newer exists.
+Synonym of PRUDENT: | Wise | Foolish | Proud | Hasty | Prudent means acting with care and good judgement.
+Synonym of RESILIENT: | Quick to recover | Fragile | Stubborn | Silent | Resilient people or things recover quickly from difficulty.
+Synonym of TENACIOUS: | Persistent | Weak | Timid | Careless | Tenacious means holding firmly to a purpose and not giving up.
+Synonym of VERBOSE: | Wordy | Brief | Silent | Rude | Verbose means using more words than needed.
+Synonym of VINDICATE: | Clear of blame | Accuse | Punish | Forget | To vindicate is to show that someone was right or not guilty.
+Synonym of ZEAL: | Enthusiasm | Apathy | Anger | Fear | Zeal is great energy and enthusiasm for a cause.
+Synonym of BENEVOLENT: | Kind | Cruel | Selfish | Poor | Benevolent means well-meaning and kind.
+Synonym of COMPLY: | Obey | Refuse | Complain | Argue | To comply is to act according to a rule or request.
+Synonym of CURTAIL: | Reduce | Extend | Increase | Begin | To curtail is to cut short or reduce.
+Synonym of ADEPT: | Skilful | Clumsy | Lazy | Nervous | Adept means very skilled at something.
+Synonym of HOSTILE: | Unfriendly | Welcoming | Calm | Generous | Hostile means unfriendly or aggressive.
+@ english|Antonyms|medium
+Antonym of ADVERSITY: | Prosperity | Misfortune | Hardship | Trouble | Adversity is hardship; its opposite is prosperity (good fortune).
+Antonym of CONCEAL: | Reveal | Hide | Cover | Store | Conceal means hide; reveal means show.
+Antonym of EXPAND: | Contract | Enlarge | Spread | Grow | Expand means become larger; contract means become smaller.
+Antonym of IMMENSE: | Tiny | Huge | Vast | Large | Immense means extremely large; tiny is its opposite.
+Antonym of LENIENT: | Strict | Mild | Kind | Soft | Lenient means not strict; the opposite is strict.
+Antonym of OPTIMIST: | Pessimist | Idealist | Realist | Activist | An optimist expects good outcomes; a pessimist expects the worst.
+Antonym of PERMANENT: | Temporary | Lasting | Fixed | Stable | Permanent means lasting for ever; temporary means for a limited time.
+Antonym of TRANSPARENT: | Opaque | Clear | Thin | Bright | Transparent lets light through; opaque does not.
+Antonym of VAGUE: | Precise | Unclear | Hazy | Dim | Vague means not clear; precise means exact.
+Antonym of ACQUIT: | Convict | Release | Free | Pardon | A court acquits (declares not guilty) or convicts (declares guilty).
+Antonym of ARTIFICIAL: | Natural | Fake | Synthetic | Man-made | Artificial means made by people; natural is the opposite.
+Antonym of COWARDLY: | Brave | Timid | Afraid | Weak | Cowardly means lacking courage; brave is the opposite.
+Antonym of ABUNDANT: | Scarce | Plentiful | Rich | Ample | Abundant means plentiful; scarce means in short supply.
+Antonym of EXPLICIT: | Implicit | Clear | Direct | Definite | Explicit means stated clearly; implicit means suggested but not stated.
+Antonym of SUPERIOR: | Inferior | Senior | Better | Higher | Superior means higher in rank or quality; inferior means lower.
+Antonym of MAXIMUM: | Minimum | Most | Highest | Peak | Maximum is the largest amount; minimum is the smallest.
+@ english|Idioms|medium
+"A blessing in disguise" means: | Something good that first seemed bad | An obvious gift | A hidden enemy | A religious ceremony | A blessing in disguise is a misfortune that turns out to be helpful.
+"Once in a blue moon" means: | Very rarely | Every night | Every month | At midnight | Once in a blue moon means something happens very seldom.
+"To hit the nail on the head" means: | To describe exactly what is right | To work as a carpenter | To make a mistake | To hurt oneself | It means to say precisely the correct thing.
+"To beat around the bush" means: | To avoid the main point | To work in a garden | To speak directly | To win easily | It means talking indirectly instead of getting to the point.
+"Under the weather" means: | Feeling ill | Standing outdoors | Very happy | Soaking wet | Under the weather means slightly unwell.
+"To call it a day" means: | To stop working for now | To start work | To name a date | To celebrate | To call it a day is to decide to stop an activity.
+"A piece of cake" means: | Very easy | Very sweet | A small share | Very difficult | Something that is a piece of cake is very easy to do.
+"To break the ice" means: | To start a conversation in an awkward situation | To damage something | To cool a drink | To end a friendship | Breaking the ice relieves tension when people first meet.
+"The ball is in your court" means: | It is your turn to act or decide | You have won | You have lost | The game is over | It means the next move or decision is yours.
+"To turn a blind eye" means: | To deliberately ignore something | To lose one's sight | To look carefully | To wink | To turn a blind eye is to pretend not to notice.
+"In hot water" means: | In trouble | Taking a bath | Very busy | Successful | Being in hot water means being in trouble.
+"To see eye to eye" means: | To agree fully | To stare at someone | To argue | To meet face to face | People who see eye to eye share the same opinion.
+"To pull someone's leg" means: | To tease or joke with someone | To injure someone | To help someone walk | To insult someone | Pulling someone's leg means joking with them playfully.
+"Back to square one" means: | Back to the starting point | Winning a game | Going home | Finishing first | It means having to start again after a failed attempt.
+@ english|Prepositions|easy
+He was accused ___ theft. | of | for | with | about | We say "accused of" a crime.
+She is fond ___ music. | of | for | with | in | The fixed phrase is "fond of".
+He is good ___ mathematics. | at | in | on | with | We say "good at" a subject or skill.
+I prefer tea ___ coffee. | to | than | over | from | With "prefer", the comparison takes "to": prefer A to B.
+She has been ill ___ Monday. | since | for | from | by | "Since" is used with a point in time (Monday); "for" is used with a period.
+He insisted ___ paying the bill. | on | in | at | for | The fixed phrase is "insist on".
+This bag is different ___ that one. | from | with | at | by | The standard form is "different from".
+He apologised ___ being late. | for | of | about | on | We apologise "for" something.
+He was absent ___ the meeting. | from | of | at | in | We say "absent from" a place or event.
+The officer is capable ___ handling pressure. | of | for | in | at | The fixed phrase is "capable of".
+He agreed ___ my proposal. | to | with | on | at | We agree "to" a proposal or plan, and "with" a person.
+We discussed ___ the plan. (choose the correct option) | No preposition is needed | about | on | over | "Discuss" is transitive: we discuss the plan, not discuss about it.
+The thief was caught ___ the act. | in | on | at | by | The idiom is "caught in the act".
+She is senior ___ me in service. | to | than | from | over | Latin comparatives such as senior, junior and superior take "to".
+@ english|Grammar|medium
+Neither of the two answers ___ correct. | is | are | were | have | "Neither" is singular, so it takes a singular verb.
+Each of the officers ___ a radio. | has | have | are having | were having | "Each" is singular, so it takes "has".
+If I ___ you, I would accept the offer. | were | am | will be | have been | Imaginary conditions use the subjunctive "were" for all persons.
+By the time we reached the station, the train ___. | had left | has left | leaves | will leave | The earlier of two past actions takes the past perfect.
+She ___ to Lahore last week. | went | has gone | goes | had been going | "Last week" is a finished past time, so the simple past is used.
+I look forward to ___ you. | meeting | meet | met | have met | In "look forward to", "to" is a preposition, so it is followed by an -ing form.
+The news ___ good today. | is | are | were | have | "News" is an uncountable noun and takes a singular verb.
+Mathematics ___ my favourite subject. | is | are | were | have been | Subject names ending in -s (mathematics, physics) take singular verbs.
+She is ___ honest woman. | an | a | the | no article | "Honest" starts with a vowel sound (silent h), so "an" is used.
+He is ___ university student. | a | an | the | no article | "University" starts with a "yoo" consonant sound, so "a" is used.
+___ Indus is the longest river of Pakistan. | The | A | An | No article | Names of rivers take "the".
+This is the ___ of the two plans. | better | best | good | most good | When comparing two things, use the comparative "better".
+He runs ___ than his brother. | faster | fastest | more fast | most fast | Comparing two people uses the comparative "faster ... than".
+Hardly had he left ___ it started raining. | when | than | then | that | "Hardly" is paired with "when".
+No sooner had he arrived ___ the meeting began. | than | when | then | that | "No sooner" is paired with "than".
+The police ___ arrived at the scene. | have | has | is | was | "Police" is a plural noun and takes a plural verb.
+Scarcely ___ the alarm rung when everyone ran out. | had | has | did | was | After "scarcely" the past perfect is inverted: "Scarcely had ... when".
+I wish I ___ the answer. | knew | know | will know | am knowing | A wish about the present uses the past form: "I wish I knew".
+Unless you work hard, you ___ fail. | will | would | did | had | "Unless" works like a first conditional: present tense plus "will".
+He is a doctor, ___? | isn't he | is he | doesn't he | wasn't he | A positive statement with "is" takes the negative tag "isn't he".
+Let's go for a walk, ___? | shall we | will you | don't we | won't we | The question tag for "Let's" is "shall we".
+She hardly ever complains, ___? | does she | doesn't she | is she | isn't she | "Hardly" makes the sentence negative, so the tag is positive.
+The plural of "criterion" is: | criteria | criterions | criterias | criterium | Criterion is a Greek word; its plural is criteria.
+The plural of "phenomenon" is: | phenomena | phenomenons | phenomenas | phenomenon | Phenomenon (Greek) becomes phenomena in the plural.
+The plural of "analysis" is: | analyses | analysis | analysises | analysi | Nouns ending in -is change to -es: analysis becomes analyses.
+The plural of "mother-in-law" is: | mothers-in-law | mother-in-laws | mothers-in-laws | mother-ins-law | In compound nouns the main word (mother) takes the plural.
+Choose the correct sentence: | He doesn't know anything. | He doesn't know nothing. | He don't know anything. | He not know anything. | A double negative is wrong, and "he" takes "doesn't".
+Choose the correct sentence: | I have been living here for five years. | I am living here since five years. | I live here since five years. | I have been living here since five years. | An action continuing up to now uses the present perfect continuous with "for" and a period of time.
+Choose the correct sentence: | Between you and me, the plan will fail. | Between you and I, the plan will fail. | Among you and me, the plan will fail. | Between you and myself, the plan will fail. | After a preposition such as "between", the object pronoun "me" is used.
+Choose the correct sentence: | Please reply at your earliest convenience. | Please revert back at your earliest. | Please reply back at earliest convenient. | Please do the needful revert. | "Revert back" and "reply back" are redundant; the first sentence is standard.
+@ english|Voice & narration|medium
+Passive of "The officer is checking the cameras.": | The cameras are being checked by the officer. | The cameras were checked by the officer. | The cameras are checked by the officer. | The cameras have been checked by the officer. | Present continuous active becomes "is/are being + past participle" in the passive.
+Passive of "They will complete the project.": | The project will be completed by them. | The project would be completed by them. | The project is completed by them. | The project will have completed by them. | Future simple passive is "will be + past participle".
+Passive of "Someone has stolen my phone.": | My phone has been stolen. | My phone had been stolen. | My phone is stolen. | My phone has stolen. | Present perfect passive is "has/have been + past participle"; "by someone" is usually dropped.
+Active of "The letter was written by Ali.": | Ali wrote the letter. | Ali writes the letter. | Ali has written the letter. | Ali had written the letter. | "Was written" is simple past passive, so the active is the simple past "wrote".
+Passive of "Who wrote this report?": | By whom was this report written? | Who was written this report? | By whom this report was written? | Whom was this report written? | "Who" becomes "By whom" and the question order is kept: was + subject + past participle.
+Indirect speech: He said, "I am tired.": | He said that he was tired. | He said that I am tired. | He said that he is tired. | He told that he was tired. | With a past reporting verb, "am" changes to "was" and "I" becomes "he".
+Indirect speech: She said to me, "Where do you live?": | She asked me where I lived. | She asked me where do I live. | She said me where I lived. | She asked me where did I live. | A reported question uses statement order, and the tense moves back.
+Indirect speech: The officer said, "Close the door.": | The officer ordered them to close the door. | The officer said them to close the door. | The officer ordered that close the door. | The officer asked that they closed the door. | Commands are reported with "ordered/told + object + to-infinitive".
+Indirect speech: He said, "I will call you tomorrow.": | He said that he would call me the next day. | He said that he will call me tomorrow. | He said that I would call him tomorrow. | He said that he would call me yesterday. | "Will" changes to "would" and "tomorrow" to "the next day".
+Indirect speech: She said, "Alas! I have lost my purse.": | She exclaimed sadly that she had lost her purse. | She said alas that she lost her purse. | She exclaimed that she has lost her purse. | She told alas she had lost her purse. | Exclamations are reported with "exclaimed sadly/with sorrow", and the present perfect becomes past perfect.
+@ english|One-word substitution|easy
+A person who cannot read or write: | Illiterate | Ignorant | Innocent | Illegible | Illiterate means unable to read or write.
+A place where weapons and ammunition are stored: | Arsenal | Granary | Aviary | Archive | An arsenal stores weapons; a granary stores grain and an aviary houses birds.
+Government by the people: | Democracy | Monarchy | Autocracy | Aristocracy | In a democracy, power rests with the people, usually through elected representatives.
+A person travelling on foot: | Pedestrian | Pilgrim | Passenger | Vagabond | A pedestrian is a person walking, especially in a street.
+Fear of heights: | Acrophobia | Claustrophobia | Hydrophobia | Agoraphobia | Acrophobia is fear of heights; claustrophobia is fear of closed spaces.
+A speech made without preparation: | Extempore | Monologue | Soliloquy | Epilogue | An extempore speech is spoken without preparation.
+A person who saw a crime or accident happen: | Eyewitness | Accomplice | Suspect | Victim | An eyewitness saw the event with their own eyes.
+The killing of a king: | Regicide | Homicide | Genocide | Fratricide | Regicide is the killing of a king; fratricide is the killing of a brother.
+A list of items to be discussed at a meeting: | Agenda | Minutes | Memo | Index | The agenda is prepared before a meeting.
+The written record of what was said and decided at a meeting: | Minutes | Agenda | Notice | Circular | Minutes are recorded during or after a meeting.
+Handwriting that cannot be read: | Illegible | Illiterate | Ineligible | Invisible | Illegible means too unclear to read.
+A person who loves and defends his country: | Patriot | Traitor | Pilgrim | Refugee | A patriot loves his country; a traitor betrays it.
+A person who does not believe in God: | Atheist | Theist | Pilgrim | Missionary | An atheist does not believe in God; a theist does.
+A person who is new to a job or field: | Novice | Veteran | Expert | Mentor | A novice is a beginner; a veteran has long experience.
+@ english|Spelling & usage|easy
+Choose the correctly spelled word: | Accommodate | Acommodate | Accomodate | Acomodate | Accommodate has double c and double m.
+Choose the correctly spelled word: | Occurrence | Occurence | Ocurrence | Occurrance | Occurrence has double c, double r and ends in -ence.
+Choose the correctly spelled word: | Millennium | Millenium | Milennium | Millennum | Millennium has double l and double n.
+Choose the correctly spelled word: | Embarrass | Embarass | Embaras | Emberrass | Embarrass has double r and double s.
+Choose the correctly spelled word: | Conscience | Concience | Consience | Conscence | Conscience is "con" + "science".
+Choose the correctly spelled word: | Questionnaire | Questionaire | Questionnare | Quesstionnaire | Questionnaire has double n and ends in -aire.
+Choose the correctly spelled word: | Maintenance | Maintainance | Maintenence | Mantenance | The verb is "maintain" but the noun is spelled "maintenance".
+Choose the correctly spelled word: | Bureaucracy | Beaurocracy | Bureacracy | Burocracy | Bureaucracy comes from the French "bureau".
+@ english|Comprehension|medium
+Read: "Safe City cameras help police respond faster, but their value depends on trained staff who watch, report and follow up." The main idea is: | Cameras are useful only with trained people behind them | Cameras replace police officers | Cameras slow down response | Staff training is not needed | The sentence says the cameras' value "depends on trained staff".
+Read: "Despite the heavy rain, the officers completed the patrol on time." The word "despite" shows: | Contrast | Cause | Time | Purpose | "Despite" introduces something that might have stopped the action: a contrast.
+Read: "The report was concise; it covered every key point in a single page." Here "concise" means: | Brief but complete | Long and detailed | Unclear | Informal | The second clause explains it: all key points in a single page.
+Read: "Most complaints were resolved within an hour, yet a few took several days." Which statement is true? | Most complaints were resolved quickly | All complaints took days | No complaint was resolved | Every complaint took exactly an hour | "Most ... within an hour" means the majority were resolved quickly.
+Read: "Ali was not only punctual but also polite." Ali was: | Both punctual and polite | Punctual but rude | Polite but late | Neither punctual nor polite | "Not only ... but also" adds both qualities.
+Read: "The caller sounded calm, although her words suggested she was in danger." The officer should rely mainly on: | What she said | Her calm tone | The time of the call | The length of the call | The contrast ("although") shows her words carried the real information.

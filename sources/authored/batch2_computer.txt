@@ -1,0 +1,123 @@
+# Batch 2 - Basic Computer Knowledge / MS Office (Office 2016-365, Windows 10/11)
+@ computer|MS Word|medium
+In MS Word, Ctrl + K is used to: | Insert a hyperlink | Insert a comment | Cut text | Keep lines together | Ctrl + K opens the Insert Hyperlink dialog in Office programs.
+In MS Word, Ctrl + Enter inserts a: | Page break | Line break | Section break | Column break | Ctrl + Enter starts a new page at the cursor.
+In MS Word, Shift + Enter inserts a: | Line break within the same paragraph | Page break | New paragraph | Section break | Shift + Enter is a manual line break; the text stays in one paragraph.
+In MS Word, Shift + F3 is used to: | Change the case of selected text | Open the thesaurus | Check spelling | Insert a footnote | Shift + F3 cycles through lowercase, UPPERCASE and Capitalize Each Word.
+In MS Word, Shift + F7 opens the: | Thesaurus | Spelling checker | Word count | Find dialog | Shift + F7 opens the thesaurus for the selected word.
+In MS Word, Ctrl + D opens the: | Font dialog box | Paragraph dialog box | Document properties | Design tab | Ctrl + D opens the Font dialog in Word.
+In MS Word, Ctrl + M is used to: | Increase the left indent of a paragraph | Merge cells | Insert a new slide | Make text bold | Ctrl + M indents the paragraph; Ctrl + Shift + M reduces the indent.
+In MS Word, Ctrl + 2 sets the line spacing to: | Double | Single | 1.5 lines | 2.5 lines | Ctrl + 1 is single, Ctrl + 2 is double and Ctrl + 5 is 1.5 line spacing.
+In MS Word, Ctrl + 5 sets the line spacing to: | 1.5 lines | Double | Single | 5 points | Ctrl + 5 applies 1.5 line spacing.
+In MS Word, Ctrl + = (equals) formats text as: | Subscript | Superscript | Strikethrough | Small caps | Ctrl + = gives subscript, as in H2O; Ctrl + Shift + = gives superscript.
+In MS Word, Ctrl + Shift + = formats text as: | Superscript | Subscript | Bold | Double underline | Superscript is used for powers such as x squared.
+In MS Word, Ctrl + Shift + D applies: | Double underline | Bold | Strikethrough | Drop cap | Ctrl + Shift + D gives a double underline.
+In MS Word, Ctrl + Shift + K formats text as: | Small caps | All caps | Italic | Hidden text | Small caps shows lowercase letters as smaller capital letters.
+In MS Word, Ctrl + Space bar: | Removes manual character formatting | Inserts a non-breaking space | Selects a word | Opens search | Ctrl + Space clears character formatting such as bold or font colour.
+In MS Word, Ctrl + Q: | Removes paragraph formatting | Quits Word | Opens quick print | Inserts a quote | Ctrl + Q resets paragraph formatting such as indents and alignment.
+In MS Word, Alt + Shift + D inserts the: | Current date | Current time | Document title | Author's name | Alt + Shift + D inserts a date field; Alt + Shift + T inserts the time.
+In MS Word, Ctrl + Shift + E turns on: | Track Changes | Equation editor | Envelope tool | Endnote | Track Changes records insertions and deletions for review.
+In MS Word, Ctrl + Shift + G opens: | Word Count | Go To | Grammar check | Gridlines | Ctrl + Shift + G shows the Word Count dialog.
+In MS Word, Mail Merge is found on the: | Mailings tab | Insert tab | Review tab | References tab | Mail Merge combines a letter with a list of names and addresses.
+In MS Word, the Table of Contents command is on the: | References tab | Insert tab | Layout tab | View tab | References > Table of Contents builds it from heading styles.
+In MS Word, Drop Cap is found on the: | Insert tab | Home tab | Design tab | Layout tab | Insert > Drop Cap makes a large first letter at the start of a paragraph.
+In MS Word, page orientation (Portrait/Landscape) is set on the: | Layout tab | Insert tab | Design tab | View tab | Layout > Orientation changes the page direction.
+The file extension of a macro-enabled Word document is: | .docm | .docx | .dotx | .xlsm | The "m" means it can contain macros; .dotx is a template.
+The file extension of a Word template is: | .dotx | .docx | .docm | .xltx | Templates (.dotx) are used to create new documents with a fixed layout.
+In MS Word, a section break is used to: | Apply different page layout settings to parts of a document | Split a word | End a sentence | Delete a page | Section breaks allow different orientation, margins or headers in parts of a document.
+In MS Word, the Ruler can be shown or hidden from the: | View tab | Home tab | Insert tab | Review tab | View > Ruler toggles the horizontal and vertical rulers.
+@ computer|MS Excel|medium
+In MS Excel, Ctrl + ; (semicolon) inserts: | Today's date | The current time | A comment | A new row | Ctrl + ; enters the current date as a fixed value.
+In MS Excel, Ctrl + Shift + ; inserts: | The current time | Today's date | A new sheet | A formula | Ctrl + Shift + ; enters the current time.
+In MS Excel, F2 is used to: | Edit the active cell | Rename a sheet | Open Help | Save the file | F2 puts the active cell into edit mode.
+In MS Excel, pressing F4 while editing a cell reference: | Cycles between relative, absolute and mixed references | Repeats the last formula | Opens Find | Closes the workbook | F4 switches A1 to $A$1, A$1, $A1 and back.
+In MS Excel, the reference $A$1 is: | Absolute | Relative | Mixed | Circular | Both column and row are fixed with $, so it does not change when copied.
+In MS Excel, the reference A$1 is: | Mixed | Absolute | Relative | Invalid | Only the row is fixed, so it is a mixed reference.
+In MS Excel, Ctrl + Shift + L: | Turns filters on or off | Inserts a link | Locks cells | Opens the list of sheets | Ctrl + Shift + L adds or removes AutoFilter buttons.
+In MS Excel, Ctrl + T is used to: | Create a table from the selected data | Insert today's date | Open a new workbook | Apply italics | Ctrl + T converts a data range into an Excel Table.
+In MS Excel, Alt + = inserts: | AutoSum | An equals sign | A chart | A new sheet | Alt + = quickly adds a SUM formula for nearby numbers.
+In MS Excel, Ctrl + 1 opens the: | Format Cells dialog | First sheet | Font list | Print preview | Ctrl + 1 opens Format Cells (number, alignment, font, border, fill).
+In MS Excel, Ctrl + ` (grave accent) is used to: | Show or hide formulas in cells | Insert a comment | Copy a cell | Undo | Ctrl + ` toggles between showing values and showing formulas.
+In MS Excel, Ctrl + Home moves to: | Cell A1 | The last used cell | The next sheet | The end of the row | Ctrl + Home jumps to the start of the worksheet.
+In MS Excel, Ctrl + Page Down moves to: | The next worksheet | The bottom of the sheet | The next workbook | The next page in print preview | Ctrl + Page Down / Page Up move between sheets.
+In MS Excel, Ctrl + D: | Fills the cell below with the content of the cell above | Deletes the row | Duplicates the sheet | Opens the Font dialog | Ctrl + D is Fill Down; Ctrl + R is Fill Right.
+In MS Excel, Shift + F11: | Inserts a new worksheet | Inserts a chart | Opens VBA | Saves as | Shift + F11 adds a new worksheet.
+In MS Excel, F11 creates: | A chart on a new chart sheet | A new workbook | A pivot table | A macro | F11 creates a chart of the selected data on its own sheet.
+In MS Excel, Ctrl + 9: | Hides the selected rows | Hides the selected columns | Inserts 9 rows | Formats as percentage | Ctrl + 9 hides rows; Ctrl + 0 hides columns.
+In MS Excel, Shift + Space selects: | The entire row | The entire column | The whole sheet | One cell | Shift + Space selects a row; Ctrl + Space selects a column.
+In MS Excel, the maximum number of rows in a worksheet (Excel 2007 and later) is: | 1,048,576 | 65,536 | 16,384 | 1,000,000 | Modern Excel sheets have 1,048,576 rows and 16,384 columns.
+In MS Excel, the last column of a worksheet (Excel 2007 and later) is: | XFD | ZZZ | IV | XFZ | Column 16,384 is labelled XFD; older Excel ended at IV.
+In MS Excel, the error #DIV/0! appears when: | A number is divided by zero or an empty cell | A function name is misspelt | A lookup value is not found | A referenced cell was deleted | Division by zero is undefined.
+In MS Excel, the error #NAME? usually means: | Excel does not recognise a function or name in the formula | A number was divided by zero | The column is too narrow | A value was not found | Typing =SUMM(A1:A5) gives #NAME?.
+In MS Excel, the error #REF! appears when: | A formula refers to a cell that is no longer valid | Text is used in a maths formula | A value is not available | There is division by zero | Deleting a referenced row or column causes #REF!.
+In MS Excel, #### in a cell usually means: | The column is too narrow to show the value | The formula is wrong | The file is corrupt | The value is negative zero | Widening the column shows the number or date.
+The Excel function COUNTIF is used to: | Count cells that meet a condition | Add cells that meet a condition | Count all non-empty cells | Find the largest value | Example: =COUNTIF(B2:B50,"Lahore") counts cells equal to Lahore.
+The Excel function SUMIF is used to: | Add values that meet a condition | Count cells that meet a condition | Average all values | Join text | Example: =SUMIF(A2:A10,">100") adds values above 100.
+The Excel function COUNTA counts: | Non-empty cells | Only cells with numbers | Only blank cells | Cells meeting a condition | COUNTA counts cells that contain anything; COUNT counts only numbers.
+The Excel function COUNTBLANK counts: | Empty cells in a range | Cells with text | Cells with zero | Hidden rows | COUNTBLANK returns the number of blank cells.
+The Excel function TODAY() returns: | The current date | The current date and time | The day of the week | Today's sales | TODAY() returns the date only; NOW() returns the date and time.
+The Excel function TRIM is used to: | Remove extra spaces from text | Round a number | Cut cells | Shorten a column | TRIM removes leading, trailing and repeated spaces.
+The Excel function UPPER("pco") returns: | PCO | pco | Pco | P | UPPER converts text to capital letters.
+The Excel function PROPER("safe city") returns: | Safe City | SAFE CITY | safe city | Safe city | PROPER capitalises the first letter of each word.
+In MS Excel, the & operator in ="PCO"&"-"&"15" returns: | PCO-15 | PCO 15 | PCO&-&15 | An error | The ampersand joins (concatenates) text.
+In MS Excel, Freeze Panes is found on the: | View tab | Home tab | Data tab | Page Layout tab | View > Freeze Panes keeps headings visible while scrolling.
+In MS Excel, Data Validation is found on the: | Data tab | Home tab | Review tab | Formulas tab | Data Validation restricts what can be entered, such as a drop-down list.
+In MS Excel, Remove Duplicates is found on the: | Data tab | Home tab | Insert tab | View tab | Data > Remove Duplicates deletes repeated rows.
+In MS Excel, Goal Seek is part of: | What-If Analysis | Conditional Formatting | Sort & Filter | Text to Columns | Goal Seek finds the input value needed to reach a target result.
+In MS Excel, Flash Fill (Ctrl + E): | Fills data automatically by recognising a pattern | Fills cells with colour | Flashes the screen | Creates a chart | Flash Fill can, for example, split full names into first names.
+In MS Excel, Text to Columns is used to: | Split the text in one column into several columns | Convert numbers to text | Change the column width | Make text vertical | For example, it can split "Ali,Lahore" at the comma.
+A Sparkline in MS Excel is: | A tiny chart inside a single cell | A blinking cell | A spell checker | A type of border | Sparklines show trends next to data.
+The file extension of a macro-enabled Excel workbook is: | .xlsm | .xlsx | .xls | .csv | .xlsm workbooks can contain VBA macros.
+In MS Excel, the result of =ROUND(3.456,1) is: | 3.5 | 3.4 | 3.46 | 3 | ROUND to 1 decimal place: 3.456 becomes 3.5.
+In MS Excel, the result of =INT(7.9) is: | 7 | 8 | 7.9 | 0.9 | INT rounds down to the nearest whole number.
+In MS Excel, =AND(5>3, 2>4) returns: | FALSE | TRUE | 0 | #VALUE! | AND is TRUE only if every condition is true; 2>4 is false.
+In MS Excel, =OR(5>3, 2>4) returns: | TRUE | FALSE | 1 | #N/A | OR is TRUE if at least one condition is true.
+In MS Excel, =POWER(2,5) returns: | 32 | 10 | 25 | 7 | POWER(2,5) is 2 to the power 5 = 32.
+In MS Excel, =SQRT(81) returns: | 9 | 8.1 | 81 | 40.5 | SQRT returns the square root.
+@ computer|MS PowerPoint|medium
+In MS PowerPoint, F5 is used to: | Start the slide show from the first slide | Start from the current slide | Insert a new slide | Save the presentation | F5 starts from the beginning; Shift + F5 starts from the current slide.
+In MS PowerPoint, Shift + F5: | Starts the slide show from the current slide | Starts from the first slide | Ends the show | Opens Slide Master | Shift + F5 starts presenting from the selected slide.
+In MS PowerPoint, Ctrl + M inserts a: | New slide | New comment | Text box | Hyperlink | Ctrl + M adds a new slide after the current one.
+During a PowerPoint slide show, pressing B: | Turns the screen black | Goes back a slide | Shows bold text | Starts a blank presentation | B toggles a black screen; W toggles a white screen.
+During a PowerPoint slide show, pressing W: | Turns the screen white | Opens a web page | Writes on the slide | Goes to the last slide | W shows a blank white screen; press again to return.
+During a PowerPoint slide show, Esc: | Ends the slide show | Goes to the first slide | Hides the pointer | Opens notes | Esc stops the show and returns to editing.
+In MS PowerPoint, Slide Master is found on the: | View tab | Design tab | Insert tab | Transitions tab | View > Slide Master controls fonts, colours and layouts for all slides.
+In MS PowerPoint, Rehearse Timings is found on the: | Slide Show tab | Animations tab | Review tab | View tab | It records how long each slide is shown during practice.
+In MS PowerPoint, the Animation Pane shows: | All animations on the slide and their order | All slides | Speaker notes | The slide master | The Animation Pane lets you reorder and time animations.
+The difference between a transition and an animation in PowerPoint is: | A transition is between slides; an animation is on an object within a slide | They are the same | A transition is for text only | An animation changes the slide background | Transitions move from slide to slide; animations move objects on a slide.
+The file extension of a PowerPoint Show (opens directly in slide show) is: | .ppsx | .pptx | .potx | .pdf | A .ppsx file opens directly as a slide show.
+In MS PowerPoint, Slide Sorter view is used to: | See thumbnails of all slides and rearrange them | Edit speaker notes | Write text in outline form | Present the show | Slide Sorter shows every slide as a thumbnail for reordering.
+In MS PowerPoint, speaker notes are typed in the: | Notes pane below the slide | Title placeholder | Slide Master | Handout Master | The audience does not see the notes pane.
+In MS PowerPoint, Ctrl + D: | Duplicates the selected slide or object | Deletes the slide | Opens the Design tab | Starts a slide show | Ctrl + D makes a copy straight away.
+In MS PowerPoint, Hide Slide: | Keeps the slide in the file but skips it during the show | Deletes the slide | Locks the slide | Makes the slide transparent | Hidden slides are skipped in the slide show but can still be edited.
+@ computer|Windows & shortcuts|easy
+Windows key + D: | Shows or hides the desktop | Opens Downloads | Deletes a file | Opens Device Manager | Windows + D minimises all windows to show the desktop.
+Windows key + L: | Locks the computer | Logs off permanently | Opens the language bar | Opens Library | Windows + L locks the PC; use it when leaving your desk.
+Windows key + E opens: | File Explorer | Microsoft Edge | Excel | Event Viewer | Windows + E opens File Explorer.
+Windows key + R opens the: | Run dialog | Recycle Bin | Registry | Ribbon | Run lets you type commands such as cmd or notepad.
+Windows key + I opens: | Settings | Internet Explorer | Information panel | Ink workspace | Windows + I opens the Settings app.
+Windows key + V opens: | Clipboard history | Volume control | Video player | Virtual keyboard | Windows + V shows recently copied items (once clipboard history is turned on).
+Windows key + Shift + S: | Takes a screenshot of a selected area | Shuts down the PC | Saves the file | Opens Start search | It opens the Snipping Tool overlay for a screen clip.
+Windows key + P is used to: | Choose how to project the display to a second screen | Print | Open Paint | Pin an app | Windows + P chooses Duplicate, Extend or Second screen only.
+Ctrl + Shift + Esc opens: | Task Manager | Start menu | Settings | Command Prompt | It opens Task Manager directly.
+Alt + F4: | Closes the active window or program | Opens a new window | Refreshes the page | Minimises the window | On the desktop, Alt + F4 opens the shut-down dialog.
+In Windows File Explorer, F2 is used to: | Rename the selected file | Delete the file | Open the file | Search | F2 lets you edit the name of the selected file or folder.
+Shift + Delete on a file in Windows: | Deletes it permanently without the Recycle Bin | Moves it to the Recycle Bin | Copies it | Renames it | Shift + Delete skips the Recycle Bin, so the file cannot simply be restored.
+Ctrl + Y in most Windows programs: | Redoes the last undone action | Undoes the last action | Saves the file | Opens Help | Ctrl + Z undoes; Ctrl + Y redoes.
+In a web browser, Ctrl + Shift + T: | Reopens the last closed tab | Opens a new tab | Closes all tabs | Translates the page | Ctrl + Shift + T restores the most recently closed tab.
+In a web browser, F5 is used to: | Refresh (reload) the page | Go back | Open bookmarks | Print | F5 reloads the current page.
+Windows key + Ctrl + D: | Creates a new virtual desktop | Shows the desktop | Duplicates a window | Deletes a desktop | Virtual desktops separate groups of open windows.
+@ computer|Hardware & fundamentals|easy
+One byte is equal to: | 8 bits | 4 bits | 16 bits | 1024 bits | A byte is 8 bits; 4 bits are called a nibble.
+One kilobyte (KB), in binary terms, equals: | 1024 bytes | 1000 bits | 100 bytes | 1024 bits | In binary measurement, 1 KB = 2^10 = 1024 bytes.
+Which memory loses its contents when power is switched off? | RAM | ROM | Hard disk | Flash drive | RAM is volatile; ROM, hard disks and flash keep data without power.
+The device that reads magnetic ink characters on bank cheques is: | MICR | OMR | OCR | Barcode reader | Magnetic Ink Character Recognition is used to process cheques.
+The device used to check MCQ answer sheets automatically is: | OMR | MICR | Plotter | Webcam | Optical Mark Recognition detects filled bubbles.
+OCR software is used to: | Convert printed or scanned text into editable text | Read magnetic ink | Print large drawings | Recognise fingerprints | Optical Character Recognition turns images of text into text.
+A plotter is mainly used to: | Print large drawings such as maps and engineering plans | Scan photos | Store data | Play sound | Plotters produce large, precise vector drawings.
+Restarting a computer that is already on is called: | Warm booting | Cold booting | Shutting down | Hibernating | A cold boot starts from power off; a warm boot restarts a running system.
+The "Father of the Computer" is: | Charles Babbage | Alan Turing | Bill Gates | John von Neumann | Babbage designed the Analytical Engine in the 1830s.
+The first general-purpose electronic digital computer was: | ENIAC | UNIVAC | Analytical Engine | IBM PC | ENIAC was completed in 1945-46 in the USA.
+A touchscreen is an example of a device that is both: | Input and output | Input only | Output only | Storage | It shows output and accepts touch input.
+Software that translates the whole program into machine code before it runs is a: | Compiler | Interpreter | Assembler | Debugger | A compiler translates the whole program; an interpreter runs it line by line.
+Sleep mode compared with Hibernate in Windows: | Sleep keeps work in RAM; Hibernate saves it to disk and powers off | They are identical | Sleep turns the PC fully off | Hibernate uses more power | Hibernate uses no power and is useful on laptops.

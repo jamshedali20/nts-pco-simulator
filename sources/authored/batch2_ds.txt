@@ -1,0 +1,103 @@
+# Batch 2 - Data Sciences
+@ ds|Data science basics|medium
+Data organised in rows and columns, like a database table, is: | Structured data | Unstructured data | Semi-structured data | Metadata | Structured data fits a fixed schema.
+CCTV video, audio recordings and free-text complaints are examples of: | Unstructured data | Structured data | Metadata | Relational data | Unstructured data has no predefined table format.
+JSON and XML files are usually classed as: | Semi-structured data | Structured data | Unstructured data | Binary data | They have tags or keys but no rigid table schema.
+"Data about data", such as a photo's date, time and GPS location, is called: | Metadata | Big data | Raw data | Master data | Metadata describes other data.
+Analytics that answers "What happened?" is: | Descriptive analytics | Predictive analytics | Prescriptive analytics | Diagnostic analytics | Reports and dashboards of past numbers are descriptive.
+Analytics that answers "Why did it happen?" is: | Diagnostic analytics | Descriptive analytics | Predictive analytics | Prescriptive analytics | Diagnostic analytics drills down to find causes.
+Analytics that answers "What will happen?" is: | Predictive analytics | Descriptive analytics | Diagnostic analytics | Prescriptive analytics | Forecasting call volumes is predictive.
+Analytics that answers "What should we do?" is: | Prescriptive analytics | Descriptive analytics | Diagnostic analytics | Predictive analytics | Prescriptive analytics recommends actions, such as where to deploy patrols.
+Exploratory Data Analysis (EDA) mainly involves: | Summarising and visualising data to understand it before modelling | Deleting data | Deploying a model | Encrypting data | EDA uses statistics and charts to find patterns, errors and outliers.
+"Correlation does not imply causation" means: | Two variables moving together does not prove one causes the other | Correlation is always zero | Causation is impossible to study | Data is always wrong | Ice-cream sales and drowning both rise in summer, but one doesn't cause the other.
+Data with categories that have a natural order (e.g. low, medium, high) is: | Ordinal data | Nominal data | Ratio data | Interval data | Ordinal categories can be ranked.
+Data with categories and no order (e.g. city names, blood groups) is: | Nominal data | Ordinal data | Interval data | Ratio data | Nominal data are labels only.
+Temperature in Celsius, which has no true zero, is: | Interval data | Ratio data | Nominal data | Ordinal data | 0 degrees C does not mean "no temperature", so it is interval data.
+The number of calls received per hour is: | Discrete data | Continuous data | Nominal data | Qualitative data | Counts take whole-number values, so they are discrete.
+Height, weight and time taken are examples of: | Continuous data | Discrete data | Nominal data | Ordinal data | Continuous data can take any value within a range.
+Data collected first-hand by the researcher (e.g. a survey) is: | Primary data | Secondary data | Metadata | Big data | Secondary data was collected by someone else.
+The whole group being studied is the: | Population | Sample | Parameter | Statistic | A sample is a subset of the population.
+A number that describes a sample (e.g. sample mean) is a: | Statistic | Parameter | Population | Variable | A parameter describes the whole population.
+ETL stands for: | Extract, Transform, Load | Enter, Test, Launch | Edit, Transfer, Link | Export, Track, Log | ETL moves data from sources into a data warehouse.
+A data warehouse is designed mainly for: | Analysis and reporting on historical data | Live transaction processing | Storing videos only | Running websites | Warehouses hold cleaned, integrated data for business intelligence.
+A data lake stores: | Raw data of all types in its original format | Only cleaned tables | Only images | Only backups | Data lakes keep structured and unstructured raw data at low cost.
+A data mart is: | A subject-specific part of a data warehouse | A shop selling data | A raw data lake | A backup tape | For example, a data mart could hold only traffic-violation data.
+OLTP systems are optimised for: | Many short day-to-day transactions | Complex historical analysis | Image processing | Video streaming | OLTP runs operational systems such as call logging; OLAP is for analysis.
+CRISP-DM is a well-known: | Process model for data mining projects | Database engine | Programming language | Chart type | Its phases are business understanding, data understanding, preparation, modelling, evaluation and deployment.
+A KPI (Key Performance Indicator) is: | A measurable value showing progress towards a goal | A type of database key | A chart colour | A coding language | For example, average response time to a 15 call.
+Big data "Velocity" refers to: | The speed at which data is generated and processed | The size of data | Data accuracy | The variety of formats | Live CCTV feeds and sensor streams are high-velocity data.
+Big data "Veracity" refers to: | The trustworthiness and quality of data | The speed of data | The amount of data | The cost of storage | Noisy or inaccurate data has low veracity.
+@ ds|Statistics|medium
+In a perfectly normal distribution: | Mean, median and mode are equal | Mean is greater than median | Mode is always zero | There is no mean | The normal curve is symmetric and bell-shaped.
+In a normal distribution, about what percentage of values lie within 1 standard deviation of the mean? | 68% | 50% | 95% | 99.7% | The 68-95-99.7 rule covers 1, 2 and 3 standard deviations.
+In a normal distribution, about 95% of values lie within: | 2 standard deviations of the mean | 1 standard deviation | 3 standard deviations | 0.5 standard deviations | Under the 68-95-99.7 rule, about 95% lie within 2 standard deviations.
+The correlation coefficient (r) always lies between: | -1 and +1 | 0 and 1 | 0 and 100 | -100 and +100 | r = +1 is perfect positive, -1 perfect negative and 0 no linear relationship.
+A correlation coefficient of -0.9 shows: | A strong negative relationship | No relationship | A weak positive relationship | A perfect positive relationship | As one variable rises the other falls strongly.
+In a positively (right) skewed distribution, usually: | Mean > median | Mean < median | Mean = mode | There is no median | A long tail of high values pulls the mean to the right.
+The interquartile range (IQR) is: | Q3 minus Q1 | Maximum minus minimum | Mean minus median | Q2 minus Q1 | IQR measures the spread of the middle 50% of data.
+A box plot displays the: | Five-number summary (min, Q1, median, Q3, max) | Mean only | Frequencies of categories | Correlation | Box plots also show outliers as separate points.
+By the common 1.5 x IQR rule, a value is an outlier if it is: | Below Q1 - 1.5 IQR or above Q3 + 1.5 IQR | Equal to the median | Within the IQR | Exactly the mean | This rule is used to draw box plot whiskers.
+The 50th percentile of a dataset is the: | Median | Mean | Mode | Range | Half the values are below the 50th percentile.
+Variance is: | The average of squared deviations from the mean | The middle value | The most frequent value | The difference between max and min | Standard deviation is the square root of variance.
+If the variance of a dataset is 16, the standard deviation is: | 4 | 8 | 16 | 256 | Standard deviation = square root of 16 = 4.
+The mean of 4, 8, 6, 2 and 10 is: | 6 | 5 | 8 | 30 | (4 + 8 + 6 + 2 + 10) / 5 = 30 / 5 = 6.
+The mode of 3, 7, 7, 2, 9, 7, 3 is: | 7 | 3 | 2 | 9 | 7 appears three times, more than any other value.
+The range of 15, 4, 22, 9, 30 is: | 26 | 30 | 18 | 15 | Range = maximum - minimum = 30 - 4 = 26.
+The median of 12, 5, 9, 20 is: | 10.5 | 9 | 12 | 11.5 | Sorted: 5, 9, 12, 20; median = (9 + 12) / 2 = 10.5.
+The probability of getting a 6 on one roll of a fair die is: | 1/6 | 1/2 | 1/3 | 6/6 | There is one favourable outcome out of six.
+The probability of getting two heads when tossing two fair coins is: | 1/4 | 1/2 | 1/3 | 3/4 | Outcomes are HH, HT, TH, TT; only HH qualifies.
+The probability of drawing a red card from a standard 52-card deck is: | 1/2 | 1/4 | 1/13 | 1/52 | There are 26 red cards out of 52.
+A z-score tells you: | How many standard deviations a value is from the mean | The median of the data | The sample size | The probability of an event | z = (x - mean) / standard deviation.
+A value has z-score 0. This means it is: | Equal to the mean | An outlier | The maximum | Below the mean | z = 0 means no deviation from the mean.
+In hypothesis testing, the null hypothesis usually states that: | There is no effect or no difference | There is a large effect | The sample is wrong | The data is missing | We test evidence against the null hypothesis.
+A p-value below 0.05 is commonly taken to mean: | The result is statistically significant | The null hypothesis is true | The data is wrong | The sample is too small | Small p-values give evidence against the null hypothesis.
+A Type I error is: | Rejecting a true null hypothesis (false positive) | Accepting a false null hypothesis | A typing mistake | A missing value | A Type II error is failing to reject a false null hypothesis (false negative).
+Dividing a population into groups (e.g. by district) and randomly sampling from each group is: | Stratified sampling | Convenience sampling | Snowball sampling | Quota sampling | Stratified sampling ensures each group is represented.
+Selecting every 10th call from a log is: | Systematic sampling | Stratified sampling | Cluster sampling | Convenience sampling | Systematic sampling picks at a fixed interval.
+Randomly selecting whole groups (e.g. a few entire police stations) and studying everyone in them is: | Cluster sampling | Stratified sampling | Systematic sampling | Simple random sampling | Cluster sampling samples groups, not individuals.
+The weighted mean of scores 80 (weight 2) and 50 (weight 1) is: | 70 | 65 | 60 | 75 | (80 x 2 + 50 x 1) / 3 = 210 / 3 = 70.
+Calls increased from 200 to 250. The percentage increase is: | 25% | 50% | 20% | 125% | (250 - 200) / 200 x 100 = 25%.
+@ ds|Visualization|easy
+The best chart to show a trend over time is a: | Line chart | Pie chart | Scatter plot | Box plot | Line charts connect values in time order.
+The best chart to compare quantities across categories is a: | Bar chart | Line chart | Pie chart with 20 slices | Histogram | Bar charts make category comparisons easy.
+A pie chart is best used to show: | Parts of a whole | Change over time | Correlation | Distribution of continuous data | Pie charts work best with a few categories that add up to 100%.
+A histogram shows: | The distribution of numeric data in ranges (bins) | Categories compared | Parts of a whole | Geographical data | Histogram bars touch because the bins are continuous.
+A scatter plot is used to show: | The relationship between two numeric variables | Parts of a whole | A single total | A project timeline | Each point is one observation with x and y values.
+A Gantt chart is used for: | Project schedules and task timelines | Statistical distributions | Market share | Correlation | Gantt charts show tasks as bars on a timeline.
+A map shaded by region according to a value (e.g. crimes per district) is a: | Choropleth map | Scatter plot | Gantt chart | Radar chart | Choropleth maps use colour intensity for values.
+A Pareto chart combines: | Bars in descending order with a cumulative percentage line | Pie and map | Two scatter plots | A table and text | It highlights the "vital few" causes (80/20 rule).
+A waterfall chart is used to show: | How positive and negative changes build up to a final total | A geographic pattern | A distribution | A network | Waterfall charts are common for budgets and profit breakdowns.
+A funnel chart is used to show: | Values dropping through the stages of a process | A trend over time | A correlation | Survey ratings | For example: calls received, calls verified, cases registered.
+Matplotlib and Seaborn are: | Python libraries for data visualisation | Databases | Web browsers | Operating systems | Seaborn is built on top of Matplotlib.
+Microsoft's business intelligence and dashboard tool is: | Power BI | Tableau | Looker | Qlik | Power BI connects to many data sources and builds interactive reports.
+@ ds|Big data & tools|medium
+In Python, the pandas library is mainly used for: | Data manipulation and analysis with DataFrames | Making websites | 3D games | Operating system tasks | pandas provides tables (DataFrames) with filtering, grouping and joining.
+NumPy is a Python library mainly used for: | Fast numerical arrays and maths | Web scraping | Drawing maps | Email | NumPy arrays are the base of most scientific Python tools.
+scikit-learn is a Python library for: | Machine learning | Word processing | Video editing | Networking | It provides classification, regression and clustering algorithms.
+In pandas, df.head() shows: | The first 5 rows of the DataFrame | The column names only | The last row | A chart | df.head(n) shows the first n rows; df.tail() shows the last rows.
+In pandas, df.describe() gives: | Summary statistics such as count, mean, std, min and max | A chart | Column data types only | A copy of the data | describe() summarises numeric columns.
+In pandas, df.isnull().sum() tells you: | The number of missing values in each column | The total of each column | The number of rows | Duplicate rows | It is a quick check of missing data.
+In pandas, df.dropna() is used to: | Remove rows with missing values | Remove duplicate rows | Drop the whole table | Rename columns | dropna() removes rows (or columns) containing NaN.
+The R programming language is especially popular for: | Statistics and data analysis | Operating systems | Mobile games | Network routing | R has many packages for statistics and graphics.
+In SQL, GROUP BY is used with aggregate functions to: | Summarise rows by category | Sort rows | Delete rows | Join tables | Example: SELECT city, COUNT(*) FROM calls GROUP BY city.
+Hadoop's storage system is called: | HDFS | NTFS | SQL | S3 | HDFS (Hadoop Distributed File System) spreads files across many machines.
+Apache Spark is faster than classic MapReduce mainly because it: | Processes data in memory | Uses only one computer | Avoids all disks and networks | Uses spreadsheets | In-memory processing avoids repeated disk reads.
+Apache Kafka is mainly used for: | Real-time data streaming between systems | Drawing charts | Writing documents | Image editing | Kafka handles high-volume event streams such as sensor feeds.
+MongoDB is an example of a: | Document-oriented NoSQL database | Relational database | Spreadsheet | Data visualisation tool | MongoDB stores JSON-like documents.
+Jupyter Notebook is used to: | Combine live code, output, charts and notes in one document | Design databases | Send emails | Manage servers | Notebooks are popular for data exploration.
+A CSV file stores data as: | Plain text with values separated by commas | Images | Encrypted binary | Audio | CSV (Comma-Separated Values) opens in Excel and almost any tool.
+@ ds|Data preparation|medium
+Replacing missing values with the column mean or median is called: | Imputation | Normalisation | Encoding | Sampling | Imputation fills gaps so records are not lost.
+Min-max normalisation rescales values to the range: | 0 to 1 | -1 to 0 | 0 to 100 only | Mean to median | (x - min) / (max - min) maps values to 0-1.
+Standardisation (z-score scaling) transforms data to have: | Mean 0 and standard deviation 1 | Range 0 to 1 | Only positive values | Median 100 | Each value becomes (x - mean) / std.
+One-hot encoding converts a categorical column into: | Separate 0/1 columns for each category | A single number per category in order | Text | Images | For example, city = Lahore becomes Lahore=1, Multan=0, Karachi=0.
+Removing exact repeated records from a dataset is: | Deduplication | Imputation | Aggregation | Normalisation | Duplicate records give wrong counts and averages.
+Combining data from several sources into one consistent dataset is: | Data integration | Data deletion | Data encryption | Data sampling | Example: joining call logs with dispatch records.
+Data cleaning mainly involves: | Fixing errors, inconsistencies and missing values | Buying new data | Building dashboards | Deploying models | Clean data is essential for reliable analysis.
+Converting dates like "12/03/2026" and "2026-03-12" into one format is part of: | Data standardisation (cleaning) | Data mining | Visualisation | Encryption | Consistent formats prevent errors in sorting and joins.
+@ ds|Data ethics & quality|medium
+PII stands for: | Personally Identifiable Information | Public Internet Information | Private Integrated Index | Primary Information Item | Names, CNIC numbers, phone numbers and addresses are PII.
+Removing or masking personal details so individuals cannot be identified is: | Anonymisation | Normalisation | Aggregation | Indexing | Anonymised data can be shared more safely for analysis.
+Collecting only the data that is actually needed for a purpose is: | Data minimisation | Data mining | Data warehousing | Data augmentation | Data minimisation reduces privacy risk.
+Data "accuracy" as a quality dimension means: | Values correctly represent the real world | Data is available quickly | Data is in one format | Data is large | Other dimensions include completeness, consistency and timeliness.
+Data "completeness" means: | All required values are present | Data is correct | Data is recent | Data is encrypted | Missing CNIC or location fields reduce completeness.

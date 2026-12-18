@@ -1,0 +1,107 @@
+# Batch 2 - Artificial Intelligence
+@ ai|AI fundamentals|medium
+The Turing Test was proposed by Alan Turing in: | 1950 | 1936 | 1956 | 1966 | Turing described the "imitation game" in his 1950 paper "Computing Machinery and Intelligence".
+The term "Artificial Intelligence" was coined at the Dartmouth conference in: | 1956 | 1950 | 1943 | 1969 | John McCarthy used the term for the 1956 Dartmouth workshop.
+AI designed to do one specific task, such as playing chess or recognising faces, is called: | Narrow (weak) AI | General AI | Super AI | Symbolic AI | All AI in use today is narrow AI.
+AI that could perform any intellectual task a human can is called: | Artificial General Intelligence (AGI) | Narrow AI | Expert system | Reactive machine | AGI is a goal of research and does not yet exist.
+The two main parts of an expert system are: | Knowledge base and inference engine | CPU and RAM | Generator and discriminator | Encoder and decoder | The inference engine applies rules from the knowledge base to the facts.
+Reasoning that starts from known facts and applies rules to reach a conclusion is: | Forward chaining | Backward chaining | Backpropagation | Clustering | Backward chaining starts from a goal and works back to the facts.
+In AI, a heuristic is: | A rule of thumb that guides search towards a good solution | A guaranteed exact algorithm | A type of hardware | A database | Heuristics trade guaranteed optimality for speed.
+The A* search algorithm chooses paths using: | Path cost so far plus a heuristic estimate to the goal | Random choice | Only the heuristic | Only depth | A* uses f(n) = g(n) + h(n) and is used in route finding.
+Breadth-first search (BFS) uses which data structure? | Queue | Stack | Tree only | Hash table | BFS explores level by level using a FIFO queue; DFS uses a stack.
+In AI, an intelligent agent perceives its environment through: | Sensors | Actuators | Compilers | Databases | Agents sense through sensors and act through actuators.
+Fuzzy logic, which uses degrees of truth between 0 and 1, was introduced by: | Lotfi Zadeh | John McCarthy | Alan Turing | Geoffrey Hinton | Zadeh introduced fuzzy sets in 1965; fuzzy logic is used in washing machines and air conditioners.
+IBM's Deep Blue defeated world chess champion Garry Kasparov in: | 1997 | 1989 | 2005 | 2016 | Deep Blue won the 1997 rematch.
+DeepMind's AlphaGo defeated Go champion Lee Sedol in: | 2016 | 2010 | 2012 | 2020 | AlphaGo won 4-1 in March 2016.
+The "Chinese Room" argument against strong AI was proposed by: | John Searle | Alan Turing | Marvin Minsky | Noam Chomsky | Searle (1980) argued that symbol manipulation is not understanding.
+The minimax algorithm is mainly used in: | Two-player games such as chess | Image compression | Database indexing | Speech synthesis | Minimax picks the move that maximises the worst-case result; alpha-beta pruning speeds it up.
+Prolog is a programming language based on: | Logic | Objects | Spreadsheets | Assembly | Prolog (logic programming) was popular in early AI and expert systems.
+Explainable AI (XAI) aims to: | Make AI decisions understandable to humans | Make models bigger | Hide how models work | Remove the need for data | XAI matters in policing, health and finance, where decisions must be justified.
+When a large language model gives a confident but false answer, it is called: | Hallucination | Overfitting | Tokenisation | Pruning | Outputs from an LLM should be verified against reliable sources.
+"Human-in-the-loop" in AI systems means: | A person reviews or approves the AI's decisions | A human is replaced by AI | Robots control humans | Training without data | Human review reduces the harm caused by wrong AI decisions.
+Bias in an AI system most often comes from: | Unrepresentative or biased training data | Too much electricity | Slow internet | A large screen | Models learn the patterns, including unfair ones, in their data.
+@ ai|Machine learning|medium
+Learning from data that already has the correct answers (labels) is: | Supervised learning | Unsupervised learning | Reinforcement learning | Rule-based learning | Spam detection trained on emails labelled spam or not spam is supervised.
+Finding groups in data that has no labels is: | Unsupervised learning | Supervised learning | Reinforcement learning | Transfer learning | Clustering customers by behaviour is unsupervised.
+Learning by trial and error using rewards and penalties is: | Reinforcement learning | Supervised learning | Unsupervised learning | Deductive learning | Game-playing and robot control often use reinforcement learning.
+Predicting a category, such as "fraud" or "not fraud", is a: | Classification task | Regression task | Clustering task | Sorting task | Classification outputs a class label.
+Predicting a number, such as tomorrow's call volume, is a: | Regression task | Classification task | Clustering task | Search task | Regression predicts continuous values.
+In k-means clustering, k is the: | Number of clusters | Number of features | Learning rate | Number of layers | k-means splits data into k groups around centroids.
+The k-nearest neighbours (KNN) algorithm classifies a new point by: | The majority class of the closest training points | Drawing a tree | Using a neural network | Random guessing | KNN is simple and is called a "lazy learner" because it has no training phase.
+A random forest is: | An ensemble of many decision trees | A single large tree | A clustering algorithm | A neural network | Averaging many trees (bagging) reduces overfitting.
+A Support Vector Machine (SVM) classifies data by finding: | The boundary with the maximum margin between classes | The average of all points | The nearest neighbour | A random split | SVM picks the hyperplane farthest from both classes' nearest points.
+The Naive Bayes classifier assumes that features are: | Independent of each other given the class | Always correlated | Images | Normally distributed | Despite this "naive" assumption, it works well for spam filtering.
+Logistic regression is mainly used for: | Binary classification | Predicting house prices | Clustering | Image generation | Despite its name it outputs a probability for a yes/no class.
+A model that does very well on training data but poorly on new data is: | Overfitting | Underfitting | Generalising well | Regularised | Overfitting means it memorised the training data.
+A model too simple to capture the pattern even in training data is: | Underfitting | Overfitting | Converging | Bagging | Underfitting gives poor results on both training and test data.
+The purpose of keeping a separate test set is to: | Measure performance on unseen data | Train faster | Increase the data size | Remove labels | The test set estimates real-world accuracy.
+In k-fold cross-validation, the data is: | Split into k parts, each used once for testing | Used once for training only | Copied k times | Reduced to k rows | Averaging over k runs gives a more reliable estimate.
+Precision is calculated as: | TP / (TP + FP) | TP / (TP + FN) | (TP + TN) / total | FP / (FP + TN) | Precision is the share of predicted positives that were really positive.
+Recall (sensitivity) is calculated as: | TP / (TP + FN) | TP / (TP + FP) | TN / (TN + FP) | FP / total | Recall is the share of actual positives that the model found.
+A model finds 40 true positives and makes 10 false positives. Its precision is: | 0.8 | 0.4 | 0.25 | 0.9 | Precision = 40 / (40 + 10) = 0.8.
+A model finds 30 of 40 actual positives (30 TP, 10 FN). Its recall is: | 0.75 | 0.3 | 0.25 | 0.4 | Recall = 30 / (30 + 10) = 0.75.
+The F1 score is the: | Harmonic mean of precision and recall | Average of accuracy and loss | Number of errors | Square of recall | F1 balances precision and recall in one number.
+Gradient descent is used to: | Minimise the loss function by updating model parameters | Sort data | Remove outliers | Encrypt data | It moves parameters step by step in the direction that reduces error.
+The learning rate controls: | How big each parameter update step is | The number of layers | The amount of data | The test set size | Too large a learning rate overshoots; too small a rate trains slowly.
+A hyperparameter is: | A setting chosen before training, such as learning rate | A weight learned during training | An output label | A data row | Weights are learned; hyperparameters are set by the developer.
+Principal Component Analysis (PCA) is used for: | Dimensionality reduction | Classification | Data encryption | Labelling data | PCA combines features into fewer components that keep most of the variance.
+L1 (Lasso) and L2 (Ridge) regularisation help to: | Reduce overfitting by penalising large weights | Increase training speed only | Add more data | Label data | Regularisation keeps the model simpler.
+One epoch in training means: | One full pass through the entire training dataset | One single prediction | One layer | One hour of training | Models are usually trained for many epochs.
+Using a model trained on one task as the starting point for a related task is: | Transfer learning | Reinforcement learning | Data mining | Clustering | For example, an ImageNet model can be fine-tuned to recognise number plates.
+Creating extra training images by flipping, rotating or cropping existing ones is: | Data augmentation | Data deletion | Normalisation | Labelling | Augmentation helps vision models generalise.
+The ROC curve plots: | True positive rate against false positive rate | Accuracy against time | Loss against epochs | Precision against data size | The area under it (AUC) summarises classifier quality.
+The bias-variance trade-off means: | Simpler models have more bias, complex models more variance | Bias and variance are always zero | More data always increases bias | Variance only affects databases | Good models balance underfitting (bias) and overfitting (variance).
+@ ai|Deep learning & GenAI|medium
+Convolutional Neural Networks (CNNs) are mainly used for: | Images and video | Spreadsheets | Sorting numbers | Text encryption | Convolution layers detect visual features such as edges and shapes.
+In a CNN, the pooling layer: | Reduces the size of feature maps | Adds colour | Labels images | Stores the dataset | Max pooling keeps the strongest values and reduces computation.
+Recurrent Neural Networks (RNNs) are designed for: | Sequential data such as text and time series | Static images only | Database queries | Hardware control | RNNs keep a hidden state from one step to the next.
+LSTM networks were designed to solve: | The difficulty of learning long-term dependencies | Image resolution | Slow internet | Data storage | LSTM (Hochreiter and Schmidhuber, 1997) uses gates to keep information over long sequences.
+The Transformer architecture was introduced in the 2017 paper: | "Attention Is All You Need" | "Deep Residual Learning" | "ImageNet Classification" | "Computing Machinery and Intelligence" | Google researchers introduced the Transformer, the basis of modern LLMs.
+GPT stands for: | Generative Pre-trained Transformer | General Purpose Technology | Graphical Processing Tool | Global Prediction Tree | GPT models are pre-trained on large text corpora and then fine-tuned.
+BERT, a Transformer language model released in 2018, was developed by: | Google | OpenAI | Meta | Microsoft | BERT (Bidirectional Encoder Representations from Transformers) is encoder-only.
+A Generative Adversarial Network (GAN) has two parts: | Generator and discriminator | Encoder and database | Sender and receiver | Input and output layer only | The generator makes fake samples and the discriminator tries to spot them.
+GANs were introduced in 2014 by: | Ian Goodfellow | Yann LeCun | Andrew Ng | Geoffrey Hinton | Goodfellow and colleagues proposed GANs in 2014.
+The ReLU activation function outputs: | max(0, x) | 1 / (1 + e^-x) | x squared | Always 1 | ReLU passes positive values and sets negative values to 0.
+Backpropagation is used to: | Calculate gradients to update neural network weights | Collect data | Display results | Compress images | It sends the error backwards through the layers.
+Dropout in a neural network: | Randomly switches off neurons during training to reduce overfitting | Deletes the dataset | Removes the output layer | Speeds up the internet | Dropout forces the network to learn robust features.
+Layers between the input and output layers of a neural network are called: | Hidden layers | Visible layers | Data layers | Physical layers | "Deep" learning means many hidden layers.
+GPUs are widely used for deep learning because they: | Perform many calculations in parallel | Have bigger screens | Store more files | Use less code | Matrix operations in neural networks parallelise well on GPUs.
+TensorFlow, a deep learning framework, was released by: | Google | Meta | Apple | Amazon | Google released TensorFlow in 2015; PyTorch came from Meta (Facebook).
+PyTorch, a popular deep learning framework, was developed by: | Meta (Facebook) AI Research | Google | Microsoft | IBM | PyTorch is widely used in research and industry.
+In an LLM, "temperature" controls: | How random or creative the output is | The speed of the GPU | The size of the model | The number of users | Lower temperature gives more predictable answers.
+The "context window" of an LLM is: | The maximum amount of text (tokens) it can consider at once | Its user interface | The training time | The screen size | Text beyond the context window cannot be used by the model in that request.
+Fine-tuning an LLM means: | Training a pre-trained model further on a specific dataset | Building a model from scratch | Deleting parameters | Writing prompts only | Fine-tuning adapts a general model to a particular task or style.
+Diffusion models generate images by: | Gradually removing noise from random noise | Copying existing images | Drawing with vectors | Searching the internet | Models like Stable Diffusion learn to reverse a noising process.
+A multimodal AI model can: | Work with more than one type of data, such as text and images | Only process text | Only run on phones | Only speak Urdu | Multimodal models can, for example, describe an image in words.
+A deepfake is: | Realistic fake audio or video made with AI | A deep network layer | A secure password | A type of firewall | Deepfakes can be used for fraud, so verification of media is important.
+AlexNet, which won the ImageNet competition in 2012, was a: | Convolutional neural network | Decision tree | Expert system | Rule-based chatbot | AlexNet's win started the modern deep learning boom.
+@ ai|NLP & speech|medium
+Splitting text into words or sub-word units is called: | Tokenisation | Stemming | Parsing | Encryption | Tokenisation is the first step in most NLP pipelines.
+Reducing words to their dictionary base form (e.g. "better" to "good") is: | Lemmatisation | Stemming | Tokenisation | Translation | Lemmatisation uses vocabulary rules; stemming just chops word endings.
+Cutting words to a crude root (e.g. "running" to "run") by removing suffixes is: | Stemming | Lemmatisation | Tagging | Chunking | Stemmers such as Porter remove common suffixes.
+Common words like "the", "is" and "and" that are often removed in NLP are: | Stop words | Key words | Tokens | Entities | Removing stop words keeps the more meaningful words.
+Identifying names of people, places and organisations in text is: | Named Entity Recognition (NER) | Sentiment analysis | Stemming | Text-to-speech | NER can extract names and locations from incident reports.
+Labelling each word as noun, verb, adjective, etc. is: | Part-of-speech (POS) tagging | Sentiment analysis | Tokenisation | Topic modelling | POS tagging helps machines understand sentence structure.
+Converting spoken words into text is called: | Automatic Speech Recognition (ASR) | Text-to-speech | Machine translation | OCR | ASR can transcribe emergency calls.
+Converting written text into spoken audio is: | Text-to-speech (TTS) | Speech recognition | Speaker identification | OCR | TTS powers voice assistants and screen readers.
+TF-IDF gives a high score to words that are: | Frequent in one document but rare across others | Common in every document | Very short | Spelled wrongly | TF-IDF highlights words that characterise a particular document.
+Word2Vec, released by Google in 2013, creates: | Word embeddings (vectors) | Images | Databases | Translations only | Words with similar meaning get similar vectors.
+Bag-of-words represents text as: | Word counts, ignoring word order | Images | Audio | A grammar tree | Bag-of-words is simple but loses word order.
+A "wake word" such as "Hey Siri" is used to: | Activate a voice assistant | Lock a phone | Translate speech | Delete data | The device listens locally for the wake word before processing speech.
+Automatically detecting the language of a text is called: | Language identification | Sentiment analysis | Summarisation | Stemming | Language ID is useful for routing multilingual complaints.
+@ ai|AI in policing & vision|medium
+ANPR cameras are used to: | Read vehicle number plates automatically | Measure air quality | Count trees | Recognise voices | ANPR (Automatic Number Plate Recognition) uses OCR on vehicle images.
+Matching one face against a large database of faces (1:N) is: | Face identification | Face verification | Face detection | Face blurring | Verification (1:1) checks if two faces are the same person, as when unlocking a phone.
+Face detection means: | Finding where faces are in an image | Identifying whose face it is | Changing a face | Ageing a face | Detection locates faces; recognition then identifies them.
+Object detection models such as YOLO output: | Object classes with bounding boxes | Only one label per image | Audio | Text summaries | YOLO (You Only Look Once) is fast enough for real-time video.
+Following the same object across video frames is called: | Object tracking | Object detection | Classification | Compression | Tracking assigns an ID to the object and follows its path.
+Video analytics that raises an alert when a person stays too long in one area is: | Loitering detection | Crowd counting | Line crossing | Face blurring | Loitering detection flags suspicious lingering near sensitive sites.
+An alert when someone crosses a virtual line drawn on a camera view is: | Line-crossing (tripwire) detection | Loitering detection | Abandoned object detection | Heat mapping | Virtual tripwires protect restricted boundaries.
+Video analytics that flags a bag left unattended is: | Abandoned object detection | Crowd counting | ANPR | Speaker recognition | It detects objects that appear and stay without an owner.
+Estimating the number of people in a crowd from video is: | Crowd counting | Face verification | Lip reading | Gait coding | Crowd counting helps manage events and prevent stampedes.
+A false positive in a face recognition alert means: | An innocent person was wrongly matched | A wanted person was missed | The camera was off | The system was correct | Human review before action protects innocent people.
+A false negative in a weapon detection system means: | A real weapon was not detected | A harmless object was flagged | The alarm worked correctly | The video was deleted | False negatives are missed threats.
+Running AI analytics on the camera itself instead of a central server is: | Edge AI | Cloud AI | Batch AI | Manual AI | Edge AI reduces bandwidth use and response time.
+Thermal cameras detect: | Heat (infrared radiation) | Visible colours only | Sound | Radio signals | Thermal cameras see people and vehicles in darkness or smoke.
+Using past crime data to forecast where crime is likely is: | Predictive policing (hotspot analysis) | Face recognition | ANPR | Speech synthesis | It must be watched for bias from historic data.
+Image classification differs from object detection because classification: | Gives a label for the whole image without locating objects | Draws boxes around every object | Tracks objects | Reads number plates | Detection locates each object; classification labels the image as a whole.

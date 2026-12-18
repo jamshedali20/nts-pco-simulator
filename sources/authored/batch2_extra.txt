@@ -1,0 +1,122 @@
+# Batch 2 top-up (after removing near-duplicates of existing questions)
+@ english|Synonyms|hard
+Synonym of ARDUOUS: | Difficult | Easy | Pleasant | Short | An arduous task needs a lot of effort.
+Synonym of BREVITY: | Shortness | Length | Clarity | Bravery | Brevity means using few words or lasting a short time.
+Synonym of CAJOLE: | Coax | Threaten | Ignore | Punish | To cajole is to persuade someone gently with flattery.
+Synonym of DEBILITATE: | Weaken | Strengthen | Delay | Discuss | Debilitate means to make weak.
+Synonym of ERRONEOUS: | Incorrect | Accurate | Careful | Ancient | Erroneous means containing errors.
+Synonym of FORTITUDE: | Courage | Fear | Wealth | Luck | Fortitude is strength of mind in facing pain or danger.
+Synonym of IMPECCABLE: | Flawless | Faulty | Rough | Ordinary | Impeccable means without any fault.
+Synonym of JUBILANT: | Joyful | Gloomy | Angry | Tired | Jubilant means feeling great happiness, especially after success.
+Synonym of LETHARGIC: | Sluggish | Energetic | Alert | Cheerful | Lethargic means lacking energy.
+Synonym of OSTENTATIOUS: | Showy | Modest | Simple | Quiet | Ostentatious means designed to impress through display.
+Synonym of PLACATE: | Pacify | Provoke | Accuse | Abandon | To placate is to make someone less angry.
+Synonym of RECTIFY: | Correct | Damage | Ignore | Repeat | To rectify is to put something right.
+Synonym of SUCCINCT: | Concise | Lengthy | Vague | Rude | Succinct means briefly and clearly expressed.
+Synonym of UBIQUITOUS: | Found everywhere | Rare | Hidden | Unique | Ubiquitous things seem to be everywhere, like mobile phones.
+@ english|Antonyms|medium
+Antonym of BENEFICIAL: | Harmful | Useful | Helpful | Profitable | Beneficial means helpful; harmful is the opposite.
+Antonym of COMPULSORY: | Optional | Mandatory | Required | Necessary | Compulsory means required; optional means by choice.
+Antonym of GENUINE: | Fake | Real | Authentic | Original | Genuine means real; fake is the opposite.
+Antonym of MAGNIFY: | Diminish | Enlarge | Increase | Expand | Magnify means make larger; diminish means make smaller.
+Antonym of OBEDIENT: | Defiant | Dutiful | Loyal | Humble | Obedient people follow orders; defiant people resist them.
+Antonym of INFLATE: | Deflate | Expand | Swell | Raise | Inflate means fill with air; deflate means let the air out.
+Antonym of PROHIBIT: | Permit | Ban | Forbid | Prevent | Prohibit means forbid; permit means allow.
+@ gk|Pakistan Affairs|medium
+The first Governor of the State Bank of Pakistan was: | Zahid Hussain | Ghulam Muhammad | Mahbub ul Haq | Ishaq Dar | Zahid Hussain led the State Bank from 1948.
+Pakistan's first Finance Minister was: | Ghulam Muhammad | Liaquat Ali Khan | Chaudhry Muhammad Ali | Zahid Hussain | Ghulam Muhammad later became Governor-General.
+Pakistan's first Foreign Minister was: | Sir Muhammad Zafarullah Khan | Liaquat Ali Khan | Khawaja Nazimuddin | Sardar Abdur Rab Nishtar | Zafarullah Khan later served as a judge and President of the International Court of Justice.
+Pakistan's first Law Minister was: | Jogendra Nath Mandal | Sir Zafarullah Khan | A. K. Brohi | Abdur Rab Nishtar | Jogendra Nath Mandal was a member of the first federal cabinet.
+The first President of Pakistan (under the 1956 Constitution) was: | Iskander Mirza | Ayub Khan | Ghulam Muhammad | Fazal Ilahi Chaudhry | Iskander Mirza became President on 23 March 1956.
+Liaquat Ali Khan was assassinated in 1951 in: | Rawalpindi | Karachi | Lahore | Dhaka | He was shot at Company Bagh, now named Liaquat Bagh.
+Quaid-e-Azam Muhammad Ali Jinnah died on: | 11 September 1948 | 14 August 1948 | 25 December 1948 | 16 October 1951 | He died in Karachi on 11 September 1948.
+The first Pakistani Commander-in-Chief of the Pakistan Army was: | General Ayub Khan | General Frank Messervy | General Douglas Gracey | General Yahya Khan | Ayub Khan took over from General Gracey in January 1951.
+Pakistan Television (PTV) began transmission in 1964 from: | Lahore | Karachi | Islamabad | Peshawar | PTV's first broadcast was from Lahore on 26 November 1964.
+Pakistan's first satellite, Badr-1, was launched in: | 1990 | 1981 | 2001 | 2011 | Badr-1 was launched from China on 16 July 1990.
+Pakistan's national space agency is: | SUPARCO | PAEC | PCSIR | NESCOM | SUPARCO is the Space and Upper Atmosphere Research Commission.
+Sukkur Barrage, completed in 1932, is built on the river: | Indus | Chenab | Jhelum | Sutlej | Sukkur Barrage irrigates large parts of Sindh.
+The Khewra Salt Mine is located in: | Jhelum District, Punjab | Thar, Sindh | Chagai, Balochistan | Swat, KP | It is in the Salt Range and is one of the largest salt mines in the world.
+Natural gas was discovered at Sui in 1952 in the province of: | Balochistan | Sindh | Punjab | Khyber Pakhtunkhwa | Gas from Sui is still often called "Sui gas".
+The Reko Diq copper and gold deposit is located in: | Chagai, Balochistan | Thar, Sindh | Gilgit-Baltistan | Kohistan, KP | Reko Diq is one of the world's largest undeveloped copper-gold deposits.
+Large lignite coal reserves in Pakistan are found in: | Thar, Sindh | Cholistan, Punjab | Kohat, KP | Gwadar, Balochistan | The Thar coalfield is among the largest in the world.
+The Neelum-Jhelum hydropower project is located in: | Azad Jammu and Kashmir | Gilgit-Baltistan | Punjab | Balochistan | It diverts Neelum River water through a tunnel to the Jhelum.
+Pakistan's first Chief Justice was: | Sir Abdul Rashid | Muhammad Munir | A. R. Cornelius | Hamoodur Rahman | Sir Abdul Rashid was the first Chief Justice of the Federal Court.
+@ gk|Islamic Studies|medium
+The first month of the Islamic (Hijri) calendar is: | Muharram | Ramadan | Shawwal | Rabi-ul-Awwal | The Hijri year begins with Muharram.
+Eid-ul-Fitr is celebrated on the first day of: | Shawwal | Ramadan | Muharram | Dhul Hijjah | Eid-ul-Fitr comes after the fasting month of Ramadan.
+Eid-ul-Adha is celebrated on the 10th of: | Dhul Hijjah | Shawwal | Ramadan | Muharram | It marks the sacrifice during the Hajj season.
+Laylat al-Qadr falls in the month of: | Ramadan | Shaban | Rajab | Muharram | It is usually sought in the last ten nights of Ramadan.
+The first person to accept Islam was: | Hazrat Khadijah (RA) | Hazrat Abu Bakr (RA) | Hazrat Ali (RA) | Hazrat Zaid (RA) | Hazrat Khadijah (RA), the Prophet's wife, was the first to believe.
+The first adult free man to accept Islam was: | Hazrat Abu Bakr (RA) | Hazrat Umar (RA) | Hazrat Uthman (RA) | Hazrat Hamza (RA) | Hazrat Ali (RA) was the first child and Hazrat Zaid (RA) the first freed slave.
+@ gk|International affairs|easy
+The headquarters of OPEC is in: | Vienna | Riyadh | Geneva | Dubai | OPEC moved its headquarters to Vienna in 1965.
+The headquarters of the African Union is in: | Addis Ababa | Cairo | Nairobi | Lagos | The AU is based in Addis Ababa, Ethiopia.
+The headquarters of the Arab League is in: | Cairo | Riyadh | Damascus | Doha | The Arab League was founded in Cairo in 1945.
+The Paris Agreement on climate change was adopted in: | 2015 | 1997 | 2009 | 2021 | It aims to keep global warming well below 2 degrees C.
+The Kyoto Protocol, an earlier climate treaty, was adopted in: | 1997 | 2015 | 1987 | 2005 | Kyoto set emission targets for developed countries.
+@ computer|MS Excel|medium
+The Excel function COUNTIFS is used to: | Count cells that meet several conditions | Count all cells | Add values | Find text | Example: =COUNTIFS(A:A,"Lahore",B:B,">10").
+The Excel function IFERROR is used to: | Return a chosen value if a formula gives an error | Find errors in spelling | Delete error cells | Count errors | Example: =IFERROR(A1/B1,0) shows 0 instead of #DIV/0!.
+In =VLOOKUP(A2,D:F,3,FALSE), FALSE means: | Find an exact match | Find an approximate match | Ignore case | Return the first column | TRUE (or omitted) allows an approximate match on sorted data.
+The Excel function LARGE(A1:A10,2) returns: | The second largest value | The two largest values | The largest value times 2 | The value in row 2 | LARGE(range,k) returns the k-th largest value; SMALL does the reverse.
+The Excel function NETWORKDAYS returns: | The number of working days between two dates | The number of network users | Days in a month | Weekend days only | It excludes weekends and optional holidays.
+The Excel function EOMONTH(date,0) returns: | The last day of that month | The first day of the month | The month number | Today's date | EOMONTH = End Of MONTH.
+The Excel function RANK is used to: | Show a number's position in a list | Sort a list | Round a number | Count values | RANK(A2,A$2:A$20) gives the position of A2 in the list.
+The Excel function ISBLANK(A1) returns TRUE when: | A1 is empty | A1 is zero | A1 has text | A1 has an error | IS functions return TRUE or FALSE.
+@ computer|MS Word|medium
+In MS Word, Ctrl + Shift + N applies the: | Normal style | New document | Numbered list | Next page | Ctrl + Shift + N resets the paragraph to the Normal style.
+In MS Word, Ctrl + Shift + 8 (Ctrl + *) is used to: | Show or hide formatting marks | Insert a bullet | Multiply numbers | Insert a symbol | It shows paragraph marks, spaces and tabs.
+In MS Word, F12 opens the: | Save As dialog | Print dialog | Help | Find dialog | F12 opens Save As in Word, Excel and PowerPoint.
+In MS Word, Ctrl + Shift + L applies: | A bulleted list style | Left alignment | A line break | Lowercase | In Word, Ctrl + Shift + L applies the List Bullet style.
+@ ai|AI fundamentals|medium
+The Turing Award, often called the "Nobel Prize of computing", was given in 2018 for deep learning to: | Hinton, LeCun and Bengio | Turing, McCarthy and Minsky | Gates, Jobs and Wozniak | Page, Brin and Ng | The three were honoured for breakthroughs in deep neural networks.
+MYCIN, an early expert system from the 1970s, was used to: | Diagnose bacterial blood infections and suggest antibiotics | Play chess | Translate languages | Recognise faces | MYCIN was developed at Stanford University.
+An "AI winter" refers to: | A period of reduced funding and interest in AI research | A cold data centre | An AI weather forecast | A frozen model | AI winters followed over-hyped expectations in the 1970s and late 1980s.
+A single-layer perceptron cannot learn the XOR function because XOR is: | Not linearly separable | Too large | A text problem | Random | Minsky and Papert pointed this out in 1969; multi-layer networks solve it.
+Genetic algorithms are inspired by: | Natural selection and evolution | The human eye | Computer viruses | Weather systems | They use selection, crossover and mutation to evolve solutions.
+Swarm intelligence, as in ant colony optimisation, is based on: | The collective behaviour of simple agents | One powerful central computer | Human language | Expert rules | Ants and bird flocks inspire these algorithms.
+@ ai|Machine learning|medium
+A model makes 90 correct predictions out of 100. Its accuracy is: | 90% | 10% | 0.09 | 9% | Accuracy = correct predictions / total = 90 / 100.
+In reinforcement learning, the strategy an agent uses to choose actions is called its: | Policy | Label | Feature | Kernel | The policy maps states to actions to maximise reward.
+Q-learning is a type of: | Reinforcement learning | Clustering | Supervised regression | Data cleaning | Q-learning learns the value of actions in each state.
+Mean Squared Error (MSE) is a common loss function for: | Regression | Clustering | Image segmentation only | Data storage | MSE averages the squared differences between predictions and actual values.
+Cross-entropy loss is commonly used for: | Classification | Regression of prices | Sorting | Compression | It measures how far predicted probabilities are from the true class.
+A confusion matrix for a yes/no classifier is a: | 2 x 2 table of TP, FP, FN and TN | List of features | Chart of loss over time | Database index | It shows exactly which kinds of errors the model makes.
+@ ai|Deep learning & GenAI|medium
+The sigmoid activation function outputs values between: | 0 and 1 | -1 and 1 | 0 and 100 | -infinity and +infinity | Sigmoid is used for probabilities in binary outputs.
+The tanh activation function outputs values between: | -1 and 1 | 0 and 1 | 0 and infinity | -10 and 10 | tanh is centred at zero.
+The attention mechanism in neural networks allows a model to: | Focus on the most relevant parts of the input | Run without data | Delete layers | Store files | Attention is the core idea of Transformers.
+RLHF, used to align chatbots, stands for: | Reinforcement Learning from Human Feedback | Rapid Learning with High Frequency | Recurrent Layer Hidden Function | Rule-based Logic for Human Facts | Human ratings of answers train the model to respond more helpfully.
+Asking an AI to do a task with no examples in the prompt is: | Zero-shot prompting | Few-shot prompting | Fine-tuning | Overfitting | Few-shot prompting includes a few examples.
+Pre-training a model to predict masked or next words from raw text is: | Self-supervised learning | Reinforcement learning | Manual labelling | Clustering | The labels come from the text itself, so no human labelling is needed.
+@ ds|Statistics|medium
+The mean of 15, 25 and 35 is: | 25 | 75 | 20 | 30 | (15 + 25 + 35) / 3 = 75 / 3 = 25.
+The median of 7, 3, 9, 1, 5 is: | 5 | 7 | 3 | 25 | Sorted: 1, 3, 5, 7, 9; the middle value is 5.
+The mode of 4, 4, 5, 6, 6, 6, 7 is: | 6 | 4 | 5 | 7 | 6 occurs three times.
+The range of 3, 18, 7, 12 is: | 15 | 18 | 9 | 21 | 18 - 3 = 15.
+If the mean of 5 numbers is 20, their sum is: | 100 | 25 | 4 | 20 | Sum = mean x count = 20 x 5.
+The probability of rolling an even number on a fair die is: | 1/2 | 1/6 | 1/3 | 2/3 | Even outcomes are 2, 4 and 6: 3 out of 6.
+The probability of drawing an ace from a standard 52-card deck is: | 1/13 | 1/52 | 1/4 | 4/13 | There are 4 aces: 4/52 = 1/13.
+The probability that two fair dice add up to 7 is: | 1/6 | 1/12 | 7/36 | 1/36 | Six of the 36 outcomes sum to 7.
+The expected value of one roll of a fair six-sided die is: | 3.5 | 3 | 4 | 6 | (1 + 2 + 3 + 4 + 5 + 6) / 6 = 21 / 6 = 3.5.
+45 out of 60 calls were answered within 10 seconds. The percentage is: | 75% | 45% | 60% | 80% | 45 / 60 x 100 = 75%.
+Response time fell from 80 seconds to 60 seconds. The percentage decrease is: | 25% | 20% | 33% | 60% | (80 - 60) / 80 x 100 = 25%.
+The standard error of the mean is calculated as: | Standard deviation divided by the square root of n | Mean divided by n | Variance times n | Range divided by 2 | Larger samples give a smaller standard error.
+The Law of Large Numbers says that as a sample grows: | The sample mean gets closer to the population mean | Errors always grow | Variance becomes zero immediately | The median disappears | Toss a coin many times and the share of heads approaches 0.5.
+The Central Limit Theorem states that the distribution of sample means: | Approaches a normal distribution as sample size grows | Is always uniform | Equals the population data | Has no mean | This holds for most population shapes, which is why the normal curve is so widely used.
+A 95% confidence interval means: | The method captures the true value in about 95% of repeated samples | The data is 95% correct | 95% of values are equal | The sample is 95% of the population | It expresses the uncertainty of an estimate.
+R-squared in regression measures: | The share of variation in the outcome explained by the model | The number of predictors | The error count | The slope | R-squared = 0.8 means 80% of the variance is explained.
+The least squares method fits a regression line by: | Minimising the sum of squared errors | Joining the first and last points | Using the median only | Maximising the error | It finds the line closest to all points overall.
+Simpson's paradox occurs when: | A trend in separate groups reverses when the groups are combined | Mean equals median | All data is missing | Correlation is exactly 1 | Hidden group differences can mislead combined statistics.
+Survivorship bias happens when: | Only the "survivors" or successes are analysed and failures are ignored | All data is analysed | Samples are random | Data is encrypted | Studying only successful businesses gives a misleading picture.
+@ ds|Data science basics|medium
+The main components of a time series are: | Trend, seasonality and random variation | Mean, median and mode | Rows and columns | Keys and indexes | For example, calls rise in the evening (seasonal) and grow yearly (trend).
+A moving average is used in time series to: | Smooth short-term fluctuations | Delete data | Encrypt values | Count categories | A 7-day moving average smooths daily ups and downs.
+In a star schema, the central table holding measurements (e.g. number of incidents) is the: | Fact table | Dimension table | Lookup list | Index table | Dimension tables (date, location, type) surround the fact table.
+In a data warehouse, tables describing context such as date, location or category are: | Dimension tables | Fact tables | Log tables | Temporary tables | Facts are measured; dimensions describe the facts.
+Drill-down in a dashboard means: | Moving from summary data to more detailed data | Deleting data | Printing a report | Exporting to CSV | For example, going from province to district to police station.
+A data dictionary documents: | The meaning, type and rules of each data field | Words for a spell checker | User passwords | Network cables | It helps everyone interpret the data the same way.
+Data profiling means: | Examining data to understand its structure, content and quality | Creating user profiles | Encrypting data | Drawing charts only | Profiling finds missing values, odd formats and outliers.
+DAX is the formula language used in: | Power BI | Python | Hadoop | MySQL | DAX (Data Analysis Expressions) is also used in Excel Power Pivot.
+A slicer in Power BI or Excel is: | A visual filter control for reports | A chart type | A data source | A formula | Slicers let users filter by clicking buttons, e.g. by district.
+Data governance refers to: | Policies and roles for managing data quality, security and use | A government database | A type of chart | A backup schedule | Governance defines who owns data and how it is used.
